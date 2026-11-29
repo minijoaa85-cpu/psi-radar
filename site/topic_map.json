@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_generated_at": "2026-11-22T21:32:26.105696+00:00",
+  "source_generated_at": "2026-11-29T21:37:05.202999+00:00",
   "benchmark_reviewed_on": "2026-11-12",
   "topics": [
     {
@@ -11,12 +11,12 @@
       "why": "트랩·버퍼 영향으로 도통 손실이 달라질 수 있습니다. 제품의 정적 Ron 값만으로 판단하지 않습니다.",
       "article_candidates": [
         {
-          "id": "f4c33ed5652c",
+          "id": "b61d1b8fad2a",
           "title": "미쓰비시 전기, GaN 기판을 이용한 GaN 트랜지스터 주파수 분산 억제 세계 최초 시연",
-          "date": "2026-11-08",
+          "date": "2026-11-09",
           "kind": "news_title_candidate",
-          "publisher": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSFVIeUpoNG1BS1daNDlVQ0VPVW10N25FZTNDdW5KZkpvVGc1eFNlWk10M3BmMUx0MURxZldFQUJUUlp4ZTdBRE1udHREb1l2VXpRRjFpSXE5OWZwLVpPMG0wb2dJdVRrVERlR2JfWTJnZm51SHhNVUt4WVhFY1NudG5FR3ZLak4xcGNzbWZiUnRYdEFrWHR6M2V6M2hUb2h3V2FN?oc=5",
+          "publisher": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU2lIbEdQN3E1SFktY2NLOGgwbVRCc0t3V1JpZkdKdUxtQ09MSTI4THJKMjV1ZE5ScWUwbTdxclRNZzhKYWJXUlItanJtcmh5REgzcE9wcDdrejd2OVdydXFKWW5GS190N2lNV0NBRlMzZ3NhNEFKLV9kWlUzOGVQQWtyQXZ2R3JpMGVJOWR3eksyMXJnbm5rSmExYmpESExwMXBrRmdOTUIwem5OcUtpRWt6Ul95Ukp0MmVFdEVaYlBvUjE0amNySTNWcVg1eDQ0TTBYaHZiZWJFa2t2cmlBTDJLRU1IYU1ubjdDdWZzMEdYSzRXaW1zUnhyVjg3bXVTWHZjMlc0VlVwTUpsLWxZS1E0UEZOQm1zd3Y4?oc=5",
           "confidence": "title_keyword_match",
           "matched_terms": [
             "frequency dispersion",
@@ -45,6 +45,18 @@
           "confidence": "title_keyword_match",
           "matched_terms": [
             "dynamic ron"
+          ]
+        },
+        {
+          "id": "ab39e89288ec",
+          "title": "Si 기판 기반 1200 V E-mode GaN Schottky 게이트 HEMT의 동적 온저항 열화 메커니즘",
+          "date": "2026-06-01",
+          "kind": "paper_metadata",
+          "publisher": "Semiconductor Science and Technology",
+          "url": "https://doi.org/10.1088/1361-6641/ae753c",
+          "confidence": "title_keyword_match",
+          "matched_terms": [
+            "동적 온저항"
           ]
         }
       ],
@@ -509,7 +521,20 @@
       "name": "Short Circuit · Body Diode",
       "simple": "단락 내량과 다이오드 동작",
       "why": "단락 시험조건·바디다이오드 전류·열 조건이 비교의 핵심입니다.",
-      "article_candidates": [],
+      "article_candidates": [
+        {
+          "id": "b678a901006f",
+          "title": "Short-Circuit Failure Mechanisms and Reliability Challenges of Silicon Carbide Power MOSFETs: A Comprehensive Review of Electrical, Thermal, Mechanical Degradation and Failure Analysis Techniques",
+          "date": "2026-11-19",
+          "kind": "paper_metadata",
+          "publisher": "International Journal of Advanced Multidisciplinary Research and Studies",
+          "url": "https://doi.org/10.62225/2583049x.2026.6.6.7191",
+          "confidence": "title_keyword_match",
+          "matched_terms": [
+            "short-circuit"
+          ]
+        }
+      ],
       "products": [
         {
           "id": "sic-rohm-4036",
@@ -886,7 +911,7 @@
         },
         {
           "id": "c20ea9d7d2e7",
-          "title": "Physical origin and mitigation of output-capacitance hysteresis in superjunction devices",
+          "title": "슈퍼정션 소자의 출력 커패시턴스 히스테리시스의 물리적 기원과 완화 방안",
           "date": "2026-11-01",
           "kind": "paper_metadata",
           "publisher": "Semiconductor Science and Technology",
@@ -1111,18 +1136,6 @@
           "kind": "paper_metadata",
           "publisher": "Engineering Research Express",
           "url": "https://doi.org/10.1088/2631-8695/ae5509",
-          "confidence": "title_keyword_match",
-          "matched_terms": [
-            "split gate"
-          ]
-        },
-        {
-          "id": "7a72ee21ed37",
-          "title": "A split gate double-channel asymmetric SiC trench MOSFET for improved gate oxide reliability and dynamic characteristics",
-          "date": "2025-11-26",
-          "kind": "paper_metadata",
-          "publisher": "Scientific Reports",
-          "url": "https://doi.org/10.1038/s41598-025-27655-w",
           "confidence": "title_keyword_match",
           "matched_terms": [
             "split gate"
