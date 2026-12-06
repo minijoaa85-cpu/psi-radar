@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_generated_at": "2026-11-29T21:37:05.202999+00:00",
+  "source_generated_at": "2026-12-06T21:37:40.775357+00:00",
   "benchmark_reviewed_on": "2026-11-12",
   "topics": [
     {
@@ -11,25 +11,24 @@
       "why": "트랩·버퍼 영향으로 도통 손실이 달라질 수 있습니다. 제품의 정적 Ron 값만으로 판단하지 않습니다.",
       "article_candidates": [
         {
-          "id": "b61d1b8fad2a",
-          "title": "미쓰비시 전기, GaN 기판을 이용한 GaN 트랜지스터 주파수 분산 억제 세계 최초 시연",
-          "date": "2026-11-09",
-          "kind": "news_title_candidate",
-          "publisher": "Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU2lIbEdQN3E1SFktY2NLOGgwbVRCc0t3V1JpZkdKdUxtQ09MSTI4THJKMjV1ZE5ScWUwbTdxclRNZzhKYWJXUlItanJtcmh5REgzcE9wcDdrejd2OVdydXFKWW5GS190N2lNV0NBRlMzZ3NhNEFKLV9kWlUzOGVQQWtyQXZ2R3JpMGVJOWR3eksyMXJnbm5rSmExYmpESExwMXBrRmdOTUIwem5OcUtpRWt6Ul95Ukp0MmVFdEVaYlBvUjE0amNySTNWcVg1eDQ0TTBYaHZiZWJFa2t2cmlBTDJLRU1IYU1ubjdDdWZzMEdYSzRXaW1zUnhyVjg3bXVTWHZjMlc0VlVwTUpsLWxZS1E0UEZOQm1zd3Y4?oc=5",
-          "confidence": "title_keyword_match",
-          "matched_terms": [
-            "frequency dispersion",
-            "주파수 분산"
-          ]
-        },
-        {
           "id": "f09744534d74",
           "title": "Polarization engineered AlPN barriers for suppression of current collapse in p-GaN gate GaN HEMTs",
           "date": "2026-09-01",
           "kind": "paper_metadata",
           "publisher": "Materials Today Communications",
           "url": "https://doi.org/10.1016/j.mtcomm.2026.116188",
+          "confidence": "title_keyword_match",
+          "matched_terms": [
+            "current collapse"
+          ]
+        },
+        {
+          "id": "e65d855831b6",
+          "title": "Proton-induced current collapse in Al0.17Ga0.83N/GaN HEMTs on Si substrates",
+          "date": "2026-07-06",
+          "kind": "paper_metadata",
+          "publisher": "Results in Physics",
+          "url": "https://doi.org/10.1016/j.rinp.2026.108725",
           "confidence": "title_keyword_match",
           "matched_terms": [
             "current collapse"
@@ -692,18 +691,6 @@
           "kind": "paper_metadata",
           "publisher": "Microelectronics Reliability",
           "url": "https://doi.org/10.1016/j.microrel.2025.115952",
-          "confidence": "title_keyword_match",
-          "matched_terms": [
-            "trench igbt"
-          ]
-        },
-        {
-          "id": "63b295de36ae",
-          "title": "SiC trench IGBT with n-barrier layer to enhance conductivity modulation",
-          "date": "2025-12-01",
-          "kind": "paper_metadata",
-          "publisher": "Microelectronics Journal",
-          "url": "https://doi.org/10.1016/j.mejo.2025.106919",
           "confidence": "title_keyword_match",
           "matched_terms": [
             "trench igbt"

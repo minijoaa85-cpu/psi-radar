@@ -1,492 +1,24 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-11-29T21:37:05.202999+00:00",
-  "window_start": "2026-11-21",
-  "paper_window_start": "2026-10-15",
-  "focused_paper_window_start": "2025-11-29",
+  "generated_at": "2026-12-06T21:37:40.775357+00:00",
+  "window_start": "2026-11-28",
+  "paper_window_start": "2026-10-22",
+  "focused_paper_window_start": "2025-12-06",
   "mode": "live_metadata",
   "records": [
     {
-      "id": "6d1b294d2e34",
-      "kind": "paper",
-      "category": "GaN",
-      "title": "Investigation on Threshold Voltage Instability of 200V p-GaN HEMTs Under Different Biasing Schemes",
-      "date": "2026-11-27",
-      "source": "Semiconductor Science and Technology",
-      "url": "https://doi.org/10.1088/1361-6641/aec784",
-      "doi": "10.1088/1361-6641/aec784",
-      "topics": [
-        "재무·시장"
-      ],
-      "score": 58,
-      "abstract": "In this work, the threshold voltage instability of Schottky-type p-GaN HEMTs under the combined effects of high drain voltage and elevated temperature is investigated. Two stress application schemes are designed in the experiments. Under continuous biasing conditions, the threshold voltage exhibits a non-monotonic variation with temperature. This behavior originates from the competition between two mechanisms: continuous high drain stress promotes electron trapping and high-temperature thermal excitation facilitates electron detrapping. These two competing mechanisms collectively dominate the threshold voltage shift evolution. Comparative tests with segmented stress application are further conducted to analyze the characteristics of threshold voltage variation under single-variable control. With the drain voltage fixed, an increase in temperature induces a positive shift of the threshold voltage. Overall, the threshold voltage instability under synergistic high drain bias and high temperature is governed by multiple microscopic physical mechanisms. For practical applications, circuit and device designers must reserve sufficient voltage margin to mitigate system failures induced by threshold voltage drift.",
-      "summary_ko": "본 연구에서는 고전압 드레인과 고온 조건에서 Schottky형 p-GaN HEMTs의 문턱전압 불안정성을 분석하였다. 문턱전압 변화는 전자 트래핑과 열적 전자 탈착이라는 두 경쟁 메커니즘에 의해 결정되며, 설계 시 충분한 전압 여유가 필요함을 제안한다.",
-      "summary_status": "AI 초록 기반·원문 미검증",
-      "lookback_days": 365,
-      "evidence": "OpenAlex journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "OpenAlex",
-      "relevance_score": 57,
-      "relevance_level": "보통",
-      "technical_relevance_score": 57,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Reliability"
-      ],
-      "relevance_reasons": [
-        "Reliability"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN"
-      ],
-      "title_ko": "200V p-GaN HEMTs의 문턱전압 불안정성에 대한 바이어스 조건별 조사",
-      "physics_ko": "문턱전압 변동은 고드레인 전압 스트레스에 의한 전자 트래핑과 고온에서의 전자 탈착 간 상호작용에 의해 지배된다."
-    },
-    {
-      "id": "e4df2aa03014",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Infineon marks innovation milestone with world’s first 300mm power SiC wafer - DQ",
-      "date": "2026-11-27",
-      "source": "DQ",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVl3V2xwN0IyLU9nNVBjV01ZY0wtUVA1a0F0UkExdWFnNWwwbWF1ZVpfQzYtLWJmV3BiaEFqQkdEOGpUS1VmQTBZdFVfZ1hVdDc4T0sxS29hTGtzOGFER2pHdHp3V2xTVjZqTzB0YVc2eVRjUklVVTFCYjRlZ05FZTlkUEk1cS0yRnEtRlJSbkc3UW1XYUpoSXVxQmwxaFBScnVTMXhpQkxtT25kRzREemY2d0N5NTBBb3hOZ3M5bDjSAcABQVVfeXFMT2VZd1dscDdCMi1PZzVQY1dNWWNMLVFQNWtBdFJBMXVhZzVsMG1hdWVaX0M2LS1iZldwYmhBakJHRDhqVEtVZkEwWXRVX2dYVXQ3OE9LMUtvYUxrczhhREdqR3R6d1dsU1Y2ak8wdGFXNnlUY1JJVVUxQmI0ZWdORWU5ZFBJNXEtMkZxLUZSUm5HN1FtV2FKaEl1cUJsMWhQUnJ1UzF4aUJMbU9uZEc0RHpmNndDeTUwQW94TmdzOWw4?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: 인피니언이 세계 최초로 300mm 크기의 전력용 SiC 웨이퍼를 개발했다는 혁신 이정표를 기록했다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "relevance_score": 27,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 27,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 23,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "title_ko": "인피니언, 세계 최초 300mm 전력 SiC 웨이퍼 혁신 이정표 달성",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "fbc97b5e1727",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Researchers Review Methods to Suppress GaN Switching Noise - AZoM",
-      "date": "2026-11-27",
-      "source": "AZoM",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tNC1TZzVydWtRTVhIcnhJcTlqNk1fd19pbjVMYVZWbk1EN1RnWWNab24ySGFFTDlDQ2xLdmk0WjM0UXFOQlBtdlBRQXRnSllNTHNhaVJR?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 50,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: 연구진이 GaN 스위칭 노이즈를 억제하는 다양한 방법을 검토했다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN"
-      ],
-      "title_ko": "연구진, GaN 스위칭 노이즈 억제 방법 검토",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "daf42fee8d21",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Nexperia Expands SiC Portfolio with 750 V Trench MOSFETs for High-efficiency Power Conversion Applications - NewswireToday",
-      "date": "2026-11-26",
-      "source": "NewswireToday",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnQ1TjFaLVdmNFo3QnJKMDBkb3Q1NVFZMXNpTDRTOHNtY25Jbkt4azhzelNLakxPZ281c0EwT19zOXBDS0xnM2tfaDkxUHFPYnVoMXRvdl83Y2d4WWdHOW0tUEVTT216cTFrVk1VYWZtRnBMMTVpUU1WbW1JMGx6QXlBcmJRaUZnVE9CRWhrYmo4Xy1zODdHNHdFczJFd2dfZVU3bWdnX2Y3SGxxMDY2MWlKcFpIRTA0YWRpRnJXNEFVWHZvSkFlb3o2TktEWnBsdW1tVXluTnhXck82QXZtNFQydw?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 50,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 33,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 33,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Device Structure",
-        "Data Center / Power Conversion"
-      ],
-      "relevance_reasons": [
-        "Device Structure",
-        "Data Center / Power Conversion"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "시장·시스템 적용 후보",
-      "monitoring_priority_score": 35,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "b5a8b2105be9",
-      "kind": "news",
-      "category": "GaN",
-      "title": "GaN Semiconductor Market to Reach US$5.08 Billion by 2035 | Where - openPR.com",
-      "date": "2026-11-26",
-      "source": "openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmlmTzlMc2lEbWtCWGZvQzMxdFBEbXg5R2VPbmxQQ0pBdkVUay13TU5vSnctV3ZaS1dRd2J3VXF1S25KRzVmLUNmSHEtZDM5VW9fVFlBRDFNcXFGcDhlVGFGY0w3YXdrWnd1UDF6LWZxOXZJbnBjdkFaanNUbjhNTUszeS1xUVJRaUJuYkpWQzA0STFlbzBVYjV6eHJLMjhZ?oc=5",
-      "topics": [
-        "재무·시장"
-      ],
-      "score": 50,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN"
-      ]
-    },
-    {
-      "id": "18679d9517d4",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Should 800V GaN Sampling Require Action From Monolithic Power Systems Stock Investors? - Yahoo Finance",
-      "date": "2026-11-25",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONnVXZFVtTXdHOGlqM2Q1UjVtU3ZyejdObFRneVBPcjdZdXJpcloyc3JfWjdrSWF2c091bkw3NzltRVNjMGF1TXlWakN0Q1B6OUNOR2Q4bUdBd1hfWU9BeVhJRUNXUEJIbzdyVG9MQk5NaHhDWUFfbUo1a25sWUlTN1ZMb09VZTNYWmZoUWRZYXlCdnVGN081WlFUOS0?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 65,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: 800V GaN 샘플링과 관련하여 Monolithic Power Systems 주주들의 대응 여부에 관한 내용이다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN"
-      ],
-      "title_ko": "800V GaN 샘플링이 Monolithic Power Systems 주주에게 영향을 미칠까?",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "f862806f818c",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Power Integrations IMX2353F InnoMux2-EP 1700 V GaN Switcher IC Power Essentials - TechInsights",
-      "date": "2026-11-25",
-      "source": "TechInsights",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTkxReEQ2X2tiMF9OWnJveFk5SFljd1IwZmJYWjJoZlFPaFlNejVQZUFuZDNTOGNQa3p6V01mU2NsSHFHMER0UjFvbnhOM192UXJPM3lIal9ITXYxRThaODFkVWtaeTF2RkZzY2xSQ1Q4R1FNVWlGcUxWYXY3MWtuMWZsUWVHOUdhR1otRFQwOXkxanBNVkFORTJkejBrdGE5ZjFPOTJXdDFhS1ROMzZWSS1Naw?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 50,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN"
-      ]
-    },
-    {
-      "id": "0cddfda0d871",
-      "kind": "news",
-      "category": "SiC",
-      "title": "UnitedSiC Takes the Road Less Travelled with their SiC JFET Technology - Power Semiconductor TechStream Blog - TechInsights",
-      "date": "2026-11-25",
-      "source": "TechInsights",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0VNZ2dTNkRvRUpjaE0zdnNyLTU5UHlEbnN6YTNwSWkycmlVc1VobnFwcVA1VEV5YUp5b016bDVtcEhfa1dmZ0hqbzNpZ0VHVzVWZDRxSnNnLXNaNTQ2eFd0N29TRWJCSGNsQ3NTaVo0Q3ZIQVN4cTVCdVlhOF9mdGRFOW5PWTFoRjFuOWJ6cVhreDlrZElSY0RDdUk5WWNYMlZ5c29uTUFMYzZWWFZwRUl3QlF1MzNPZlhKLTZCMU5YUElv?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "29dcddaa37e0",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Cree and Arrow Electronics Sign Distribution Agreement to Serve Global Adoption of Silicon Carbide-Based Power Electronics - LEDinside",
-      "date": "2026-11-24",
-      "source": "LEDinside",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40d0dDX2ZRd012VWJMLVpqaWN3M1REXzBud2VickF5b215MXZqLWQ0S0lyYU9mOERfU2JMYU83c1lUbmo2dGFiR2kxbkVqZDFCVndyV042dThVTlg3djBJTk9HVWJrcDR4TVE?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 40,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 40,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 45,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "c4a0ef61a0e9",
-      "kind": "news",
-      "category": "SiC",
-      "title": "ROHM Unveils Fifth-Generation SiC Chip Roadmap - Wisevoter",
-      "date": "2026-11-24",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQS1iLWZhOHV2cGd5Z0RCQ2VDdlh3RGpNNkdMeWJFRHRQQmkxUWlVcE8tLXpmVElMdUpldkNtV0ZjTDlPRV9hbDgtdHJZUTdUNVJzdUw5UjgyeWdiM28xWkY3Z1NwQTJJRGxNQXgxZFpNOFNHbjd0cDJVcFVQdFZrWFJyQQ?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: 로옴이 5세대 SiC 칩 개발 로드맵을 발표하였다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "rohm"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "rohm": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 40,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "title_ko": "로옴, 5세대 SiC 칩 로드맵 공개",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "b585d27abf3b",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Infineon Marks Innovation Milestone With World’s First 300-millimeter Power Silicon Carbide (SiC) Wafer - NewswireToday",
-      "date": "2026-11-23",
-      "source": "NewswireToday",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2t0cS1UTEE1SXdBUW13UjZmR0FSVXlyUXNSYjJNR0s4a21TcWljOGFYYVprc1ZRc3NNOVlzM2phdVk3TmRqZDhISEJLZDNPVW5wX1Y5dUtfZy1XSERtckFxWVFiS0Z5elhXZ01NN0xpR1UzSUt2WlNTdjJQeW1sVzVHZDZmR1QwajZNNTVUUld1YngxcFp2TE9qTzVWaWFxZ3FkVkRXOGx3LUViQkVpX1REVHlRZmpBLXJfektyWlJBNmpaU2M4RGFldHhidUVLWTFNZUx6dHRKWEk?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "31c3d67e61ef",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Gallium Nitride (GaN) Semiconductor Market to Reach US$ - openPR.com",
-      "date": "2026-11-23",
-      "source": "openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDJfbGJpd3ZBY3JlZnowb1k2ZGktYlpoX0NOd1JoWlowQThHV2ZwY0NtLXR3T0Q5WXYwUnFhRnNNQzZISE1Wc0FKbkp4RHVMa3hRYnc0d0ZBY1B4dXpNWVE3YnBGY1AxSlJDcDRtcEJWc2RLV09EaGU4emxwT252bE4tNnNEdFZhdVgtdGcwRjBHZw?oc=5",
-      "topics": [
-        "재무·시장"
-      ],
-      "score": 50,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 40,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 40,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 45,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN"
-      ]
-    },
-    {
-      "id": "9613c7eba322",
+      "id": "871d4fcee03c",
       "kind": "news",
       "category": "IGBT",
-      "title": "DESAT Protection | Desaturation Detection in IGBT | Gate Driver | Power Electronics - YouTube",
-      "date": "2026-11-21",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Y0ZTRkRsWjBHTk53ZlNNdVN1dHJRTWs1RWxZU0EwTkUwOEFwVE9Xanh6ZHFJbmU3d1BseV9Wc3E0TnlfanFLSGtpZG8wZ1Z5eHdhT1FyWmlFaldK?oc=5",
+      "title": "IGBT Module Supplier Ranking: A Ranked Comparison for Industrial Buyers - EIN News",
+      "date": "2026-12-04",
+      "source": "EIN News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjZDX1IxRUNFZDI2MGlaWnQ3c0lpQVdIOTZ5dVpNbGFTUHlFWFhFTkdSTi0tUjlxZXJuMjhpQWVHcllJMGYtSXN6cy16S3JPRjI5RHc0M19NWmdzb0FhTXBReHlaZjdadXB4WW02UDFsQnU1clk0ZjdJV3puSGNrUGRGSnBtV3p3cTVkdVB6a09YUDdYdFFoNjgySG5SMnlZQl9MaDJUcUJ4ZEpPcnRqZTFn?oc=5",
       "topics": [
         "일반 기술"
       ],
       "score": 30,
-      "lookback_days": 30,
+      "lookback_days": 7,
       "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
       "summary_status": "제목 기반·검증 전",
       "evidence": "Google News RSS index",
@@ -509,6 +41,768 @@
       "device_mentions": [
         "IGBT"
       ]
+    },
+    {
+      "id": "de3d4a4e1e8c",
+      "kind": "news",
+      "category": "GaN",
+      "title": "HEMT: How High Electron Mobility Transistors Work (2DEG, GaN) - CASRAI",
+      "date": "2026-12-04",
+      "source": "CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE04cHBwV3Z1U0FBS2l0Q0xtcWt2Y1o2OEg3RVFXYVVEb2dPTXBIU3hIR2dydUhpX2kwVGhBcG1IUVVOdG5E?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 본 문서는 2DEG와 GaN 소재를 이용한 HEMT의 작동 원리에 대해 설명하고 있다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ],
+      "title_ko": "HEMT: 고전자이동도 트랜지스터 작동 원리 (2DEG, GaN) - CASRAI",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "2d67e03e96ff",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Mitsubishi Electric (TSE:6503) Launches High Frequency GaN Amplifiers For Radar Systems - Yahoo Finance",
+      "date": "2026-12-04",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXVVeV95bDBWNzBkdmgxcXhrS2txSEQzN1NwcGRZQWNIY2xjazFJcE9OZUZrbkJrTzFZd2t6WW12WGwxUDVROENkbmVMejFOQ1ZnUWVyXzJYcWRNV3dZWWhNbS1qdTJSZ0IzdlhEdjU0SlBJTHZ3WDZrenlEWmRZNFlySWxjWnlhUVlEV0RMRmxPV3NlcVM4a19Sb0FYbmM?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 미쓰비시 전기가 레이더 시스템용 고주파 GaN 증폭기를 출시했다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "mitsubishi"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "mitsubishi": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 40,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "미쓰비시 전기, 레이더 시스템용 고주파 GaN 증폭기 출시",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "111aa738abcf",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Mitsubishi Electric Ships Samples of 200W S-Band and 20W L/S-Band GaN Radar Amplifiers - EEHerald",
+      "date": "2026-12-04",
+      "source": "EEHerald",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2dUel9VbF9Cb0plTEV2UWZ5cFhzZ01JX2ljX3lrRE94ZVVBY0gtNlRhX0JvcnU3UmluOWFtUkVQUE9FMG5NdUFmTHZPeVRSajRhU2czOUxfUk4xTDZIM2NCNkJIaGdpam56bjNhOU5oRnNTejFIV2d4cmxrTHdDc3pxRi1XSklvZUhtOEtVR1J2NG5rdnFMLThFbUJxd24zZ2hIbnFibkw5U25D?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 미쓰비시전기가 200W S-밴드와 20W L/S-밴드용 GaN 레이더 증폭기 샘플을 출하했다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "mitsubishi"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "mitsubishi": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "미쓰비시전기, 200W S-밴드 및 20W L/S-밴드 GaN 레이더 증폭기 샘플 출하",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "0115a56885f9",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Nexperia GANC050: 650V GaN transistors with MOSFET-compatible gate - Foro3D",
+      "date": "2026-12-03",
+      "source": "Foro3D",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzRpc2ZiMkhyNEl2OGJoSmxVLTFZNmxkZ0d0YWw5cE1VSlhOc0NtREl4eG45cTZ3VHI3U2tXcFJIcllGcTRYblZCQ3Q5UzZua2RSdERVbzdPaUhteld4OFFLRVRDZXUyRHRObU1hUWh0RWUzUmZuSThRQzZ6VWZidzIzdjhDUGdDUF9UWk5vRkdlM1FsQTU0SlVTbjkxSkhJSnM1MllzV0U1b0hqY1VYdldB?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: Nexperia가 MOSFET 호환 게이트를 적용한 650V GaN 트랜지스터 GANC050을 발표하였다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ],
+      "title_ko": "Nexperia GANC050: MOSFET 호환 게이트를 갖춘 650V GaN 트랜지스터",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "8dedbc6b7eb3",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Top GaN and GaAs Semiconductor Manufacturers in 2027: Customers, 5G Projects and AI Chip Investments - TelecomLead",
+      "date": "2026-12-03",
+      "source": "TelecomLead",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQmVCMjMxWkptU2xNTjhWUDNtdzBVbFptR3FKeXpKcjhhRlQ3SXZLd1AtYVg5YUZOanc4V1pnQUtuTEhRcmVkOTdZVWoyWTktWXNUdFFVZTVYZzY5RmQ2Vm92dHV0Skx4Yy1tNzlWY3BtQURrSGI0OXh0dlgtenMzQS1KTWk5VVVRc1ZCdkVhaGItaWdwdTBjMTFUdHhKYVhBYjJIUWhOb1ZEWEdfZlZ5THh5Q044SUhGamU0eXY0WGMzWVduYlZFTk9vUVVsZDRKRVNJdmpKN2VCNEnSAeMBQVVfeXFMT3JFX09fU1R4d1dDNU9ROGFkNk14STdVTklzZU10OXh2cm1zRGFCSktFQ3dyMElNMkIxWGllVld2WThRQm9vOU9zbmlVWUduOGxrZF9qNWFlc3RSaThEcHVuX1A5WjRFR2pObkpEMnhSdllJSHpFazV0Vm5NQkFMb1EtWkVzR2hVeUJfRV9mMUtuYzIwQzRDWm92ZWF1c2ZtTzR4dWhyREFoMkRjLVZNLXRoZnZEQTZBZGdZdEk4MHhPZlNWdS16c3Q2NDVzSmtuUVN0dTJoUWhpLXVta1FMN0FRLXM?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 2027년을 목표로 한 주요 GaN 및 GaAs 반도체 제조사와 이들의 고객, 5G 프로젝트, AI 칩 투자 현황에 관한 내용이다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "시장·시스템 적용 후보",
+      "monitoring_priority_score": 27,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ],
+      "title_ko": "2027년 주요 GaN 및 GaAs 반도체 제조사: 고객, 5G 프로젝트 및 AI 칩 투자",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "b2668a0eefcf",
+      "kind": "news",
+      "category": "IGBT",
+      "title": "IGBT Shortage Returns: Delivery Lead Times Extended to 52 Weeks - eu.36kr.com",
+      "date": "2026-12-02",
+      "source": "eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWOHVXRkRadW5mc0piSlV1SmIyMkJSaXEydFdEY0FuMFlDM0dhbDQ4c2tJbk1KV3RLelJiUE5lekpueDE4Qm9UelhWT3U5eHQ0SHo0?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 30,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "IGBT"
+      ]
+    },
+    {
+      "id": "ecf8e2b7711c",
+      "kind": "news",
+      "category": "IGBT",
+      "title": "Chittaranjan Loco Works Orders ₹458.64 Crore Worth of IGBT-Based Propulsion Systems from MV Electrosystems and Hirect - https://smallcapspotlight.in/",
+      "date": "2026-12-02",
+      "source": "https://smallcapspotlight.in/",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSjgzX3IxN1RQXzZ4LTVHRWdtM2l0RnRsVU9XcWZ5c0dHR0tLMy0ta2VnU1NOVlhnaEY4LUJRWGQ0SzBmQ2JWSjkweFVaM0V0WExFMzhJT0k2MVc2Q1lfYlBueTE0UWlZNWVtTmFjVUJPOE5QWEdwZFVMSFVZdVByeVJSdUtOOVotN3BjaFlaVG1HSlVHYVVVdG9tTUlCZzlNNlZXTUp6ZFNoNi1YQU1IMHNJYi1xTTRTY1pkUTZjUEJzbEdWN182QWc2X3ZCTk1Nbk5HUzV3VXE3LTAwVl9XSkplUDhINk9mVDZ2YnljLXAyUQ?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 30,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "IGBT"
+      ]
+    },
+    {
+      "id": "76f74f1f5c2a",
+      "kind": "paper",
+      "category": "GaN",
+      "title": "Selective Gate Pad Dielectric Engineering for Low-Leakage p-GaN Enhancement-Mode HEMTs on Engineered Substrates",
+      "date": "2026-12-02",
+      "source": "ECS Journal of Solid State Science and Technology",
+      "url": "https://doi.org/10.1149/2162-8777/aec98c",
+      "doi": "10.1149/2162-8777/aec98c",
+      "topics": [
+        "공정·구조"
+      ],
+      "score": 50,
+      "abstract": "P-GaN enhancement-mode high electron mobility transistors (HEMTs) represent a next-generation technology for high-frequency, high-power energy conversion systems. However, suppressing forward-bias gate leakage with a gate dielectric shifts the threshold voltage and introduces interface-trap instability. Here, we decouple these effects by confining a 30 nm SiO₂ layer to only the passive gate pad, leaving the active gate finger in direct contact with the p-GaN cap. Fabricated on 650 V Qromis Substrate Technology wafers, the resulting devices suppress gate leakage by two orders of magnitude while shifting the threshold voltage only 0.08 V (2.02 to 2.10 V) relative to the dielectric-free control.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 33,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 33,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Process / Materials"
+      ],
+      "relevance_reasons": [
+        "Process / Materials"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 23,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
+      "id": "fb904529baac",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Wolfspeed launches premium 200mm SiC substrates as shares rise - scanx.trade",
+      "date": "2026-12-02",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ1lra0FLaGJ2Zk8zUlRwT09uc05TTHkxZmptX3BuZWJRMkVaVUVuc1VWR1N4djRWUHE5QTNkOGVBN3ZWRkZvSV80Z2pvWEhZaFNmRlFvSjlxczhjakJhNFQ4UDgyRUsyQWJLZVRGd0Z6Z3NJX08wMDlRVXJ2RHdsU3dWYXpySTFOY0E4a0tRY21udkQ2V2JDYnJ6R1BmQm5nZnQ3bTVJejctR3RrYUJoMkY3S1dHQmM?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
+      "summary_status": "뉴스 색인·원문 검증 전",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "wolfspeed"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "wolfspeed": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 27,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 27,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Process / Materials"
+      ],
+      "relevance_reasons": [
+        "Process / Materials"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 48,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
+    },
+    {
+      "id": "4faadcbc9c06",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Tech Forum 2027: 800V HVDC rises as SiC and GaN target 92% data center efficiency - digitimes",
+      "date": "2026-12-02",
+      "source": "digitimes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdTAzYUFhU0gzVlpFcUM5b1NUYXQ0SjAyX0tJN0pNcEYzeHM0ZDlxYkcwTkpvVUF1V2ZMUDlyYTd5Uld4RjRGVnkxT0w3cHJ3VUY2RDEzXzFaS21sb1ppdWtmb1kwN3dERmF6MXhpNkRKRnZaeGRCa1ZPMkpLMTNTNTViR0FEdUM0NGtxcHFXZw?oc=5",
+      "topics": [
+        "데이터센터"
+      ],
+      "score": 65,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: Tech Forum 2027에서 SiC와 GaN 전력반도체가 800V HVDC 시스템을 통해 데이터 센터의 92% 효율 달성을 목표로 한다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "relevance_score": 22,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 22,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_reasons": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "시장·시스템 적용 후보",
+      "monitoring_priority_score": 27,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN",
+        "SiC"
+      ],
+      "title_ko": "Tech Forum 2027: SiC와 GaN이 92% 데이터 센터 효율 목표로 800V HVDC 부상",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "6b611b95d954",
+      "kind": "paper",
+      "category": "SiC",
+      "title": "Research of the development of characteristics of SiC MOSFET in the third quadrant",
+      "date": "2026-12-01",
+      "source": "Advances in Engineering Innovation",
+      "url": "https://doi.org/10.54254/2977-3903/2026.39675",
+      "doi": "10.54254/2977-3903/2026.39675",
+      "topics": [
+        "신뢰성",
+        "공정·구조"
+      ],
+      "score": 40,
+      "abstract": "A Silicon carbide (SiC) vertical double-diffused metal-oxide-semiconductor field-effect transistors (VDMOS) exhibit significant advantages in high-voltage and high-power applications such as new energy vehicles, aerospace, and industrial motor drives, owing to their wide bandgap, high breakdown electric field, excellent thermal conductivity, and high-frequency characteristics. However, in third-quadrant operation, problems arising from body diode conduction—such as bipolar degradation, high forward voltage drop (approximately 2.8V), and poor reverse recovery performance—severely limit their reliability in high-frequency and high-power systems. This paper introduces several current approaches to improving third-quadrant characteristics: integration of a Schottky barrier diode (SBD), integration of a channel diode (including the MOS channel diode, MCD, and the low barrier diode, LBD), and integration of a heterojunction diode (HJD). The development status and the advantages and disadvantages of each method are described, providing a reference for addressing the third-quadrant issues in SiC VDMOS.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 79,
+      "relevance_level": "높음",
+      "technical_relevance_score": 79,
+      "technical_relevance_level": "높음",
+      "relevance_topics": [
+        "Dynamic / Switching",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Dynamic / Switching",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "6fd713d4212b",
+      "kind": "paper",
+      "category": "IGBT",
+      "title": "Hybrid Model- and Data-Driven Diagnosis of Sensor Faults and IGBT Open-Circuit Faults in a PMSM Drive for eVTOL Propulsion",
+      "date": "2026-12-01",
+      "source": "Sensors",
+      "url": "https://doi.org/10.3390/s26237594",
+      "doi": "10.3390/s26237594",
+      "topics": [
+        "공정·구조"
+      ],
+      "score": 30,
+      "abstract": "Reliable fault diagnosis is essential for the electric propulsion system of electric vertical takeoff and landing (eVTOL) aircraft, where mission-dependent speed and load variations complicate fault discrimination. This study proposes a lightweight hybrid model- and data-driven fault diagnosis framework for permanent-magnet synchronous motor (PMSM) propulsion drives. A speed-adaptive extended state observer (SA-ESO) is developed to generate current residuals for fault detection with adaptive thresholding and transient-condition suppression. Furthermore, common signal features and physically meaningful phase-current features are normalized against pre-fault baselines and fused into a 338-dimensional representation. A bagged-tree ensemble is employed to classify the fused features, providing robust nonlinear discrimination with low computational complexity for unified multi-fault diagnosis. The proposed method identifies 46 categories covering normal operation, sensor faults, and IGBT open-circuit faults. A 416-run development dataset covering multiple operating conditions is evaluated using an operating-condition-grouped validation protocol. Within the 232-sample mission-derived real-condition subset, the proposed method achieves 99.57% unified diagnosis accuracy, with sensor-fault and IGBT-fault accuracies of 98.96% and 100.00%, respectively. All tested faults across the 45 predefined fault categories were detected within 1 ms under the evaluated operating conditions. On the tested HIL configuration, host-side fault-identification processing averages 1.17 ms per update, with a maximum observed time of 7.24 ms. These results demonstrate the diagnostic accuracy, cross-condition robustness within the evaluated operating domain, and computational feasibility of the proposed",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "IGBT"
+      ]
+    },
+    {
+      "id": "5b200bdf2d0e",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Sumitomo Metal Mining Confirms Up to 11% Reduction in Power Loss in Power Semiconductor Using SiCkrest Bonded SiC Substrate - markets.businessinsider.com",
+      "date": "2026-12-01",
+      "source": "markets.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaUNxeEJkM05WWFhZVDRUSW02d0VZbk1hRFNOMUp5VE1ETUotTGhZdzkzVmdtdXBBLUtVRHhIRWNBWkc0aThBT1FtTEwwbEItQ0dQbkZwSDZFUm1SS094ZDI5d1RGMTdudUZ2WjlicnQ4YWtpXzlvOXh1QTYyUm50M2x3cnhkSVlmaHQtUzFPNmFITkFKVUEyY1BwZm5nSHZ5MThoaE5jV3F6N1dJTkNOaWVIMXg0b3Y2dS1LaU9jLWxwSUZiOWJtZl9wWkpoQ0FubzNxSlV2Q1JFUklMdldZYmNjU1FCM3BxUjc1NUhfOGlTQUpPT1ljTGljbEg3blZVd0Y2aXBRNHYtUEp0MlE?oc=5",
+      "topics": [
+        "재무·시장"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 27,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 27,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Process / Materials"
+      ],
+      "relevance_reasons": [
+        "Process / Materials"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 23,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "4215a7e46ca1",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Nidec Mobility selects onsemi SiC JFETs for hybrid-vehicle DC-DC converters - Charged EVs",
+      "date": "2026-12-01",
+      "source": "Charged EVs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTElWSE5iMlhwMzRQN0lmLWRLUl9RZkdHRkw1b2ZEOEtTWjF3bmJmT21XOTZLZm1TQTBaN3FzdGhQUXItRkJaeXdwSnh3UUlaa2ozaWg1M0UtWk90ZnpMdXotWGNaRkhYWlJoWjhtWVM3dDdDTG9TWWJnb0h3WDNoUzhqYXRMSWo1VmlQN01fNDVia1BWakYwU2NPcmtCVWZHYy1FSm9CbWpPVVN5?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 니덱 모빌리티가 하이브리드 차량용 DC-DC 컨버터에 onsemi의 SiC JFET를 선택했다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "onsemi"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "onsemi": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "니덱 모빌리티, 하이브리드 차량 DC-DC 컨버터에 onsemi SiC JFET 채택",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "db48951a7919",
+      "kind": "paper",
+      "category": "SiC",
+      "title": "Radio-frequency reflectometry in silicon carbide large-area transistors",
+      "date": "2026-11-30",
+      "source": "Quantum Science and Technology",
+      "url": "https://doi.org/10.1088/2058-9565/aec479",
+      "doi": "10.1088/2058-9565/aec479",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "abstract": "Radio-frequency (RF) reflectometry is widely used for high-bandwidth readout of semiconductor quantum devices at cryogenic temperatures, but its application has mainly been limited to nanoscale structures with relatively small capacitances. Here, we investigate RF readout in a different regime by applying gate-based reflectometry to a large-area silicon carbide transistor with parasitic capacitances orders of magnitude larger than those of typical quantum devices, conditions normally expected to hinder RF readout. We observe a gate-dependent RF response which degrades and eventually becomes unresolved as temperature is lowered, although DC transport measurements continue to provide evidence of channel formation down to deep cryogenic temperatures. We attribute this behaviour to impedance changes introduced by carrier freeze-out in the transistor drift region, and examine a modified circuit configuration designed to recover sensitivity to changes in channel resistance under these conditions. These results establish how parasitic pathways and device geometry can limit RF readout, providing insight into the design of scalable cryogenic-CMOS quantum systems.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "4ba076d70f8c",
+      "kind": "news",
+      "category": "SiC",
+      "title": "The Science Behind SiC-Based Chargers: Why They are 10 Years Ahead of Time - EVreporter",
+      "date": "2026-11-30",
+      "source": "EVreporter",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmRkTk94eVc3R3JOWjhnR0Rxdjd4bXNGaUVQR1ZrUVBvcElJVWh3SlhTX05HMHVnTjZ2aHlnTHlLMkRSREdkNEtLckpTZEh5M0RyWmhnSDluZ0dZOXdDRzViOFl0R3hsNTJTVnFsclFybVU4bElGWm4tQVhOb3ZsdHZac3lUQ1NaaTdBVUNhU1NOTzU5UzdwaTN4ZU93Zw?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "82af3611b274",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Nidec Mobility Picks onsemi SiC JFET for EV Converters - Wisevoter",
+      "date": "2026-11-30",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHFqM0VGNEFCTk1lbVNLV1Jad2dMdVJVVkRRd1VuQmY3ODVBNm1uQXJLZVg3aW9IcVBBZ3FnS2s4WFVPbGg4WFpHc2dCRkMzdVNHTDJ0c1o5NDBiOGh5dWRka0FWcGVKWGVoX2JuMzd4UTNlY2FMczR0amF1NU9JUFlhdTk4eGxXYU9FRnNNUnM?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
+      "summary_status": "뉴스 색인·원문 검증 전",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "onsemi"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "onsemi": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
+    },
+    {
+      "id": "6d1b294d2e34",
+      "kind": "paper",
+      "category": "GaN",
+      "title": "Investigation on Threshold Voltage Instability of 200V p-GaN HEMTs Under Different Biasing Schemes",
+      "date": "2026-11-27",
+      "source": "Semiconductor Science and Technology",
+      "url": "https://doi.org/10.1088/1361-6641/aec784",
+      "doi": "10.1088/1361-6641/aec784",
+      "topics": [
+        "재무·시장"
+      ],
+      "score": 58,
+      "abstract": "In this work, the threshold voltage instability of Schottky-type p-GaN HEMTs under the combined effects of high drain voltage and elevated temperature is investigated. Two stress application schemes are designed in the experiments. Under continuous biasing conditions, the threshold voltage exhibits a non-monotonic variation with temperature. This behavior originates from the competition between two mechanisms: continuous high drain stress promotes electron trapping and high-temperature thermal excitation facilitates electron detrapping. These two competing mechanisms collectively dominate the threshold voltage shift evolution. Comparative tests with segmented stress application are further conducted to analyze the characteristics of threshold voltage variation under single-variable control. With the drain voltage fixed, an increase in temperature induces a positive shift of the threshold voltage. Overall, the threshold voltage instability under synergistic high drain bias and high temperature is governed by multiple microscopic physical mechanisms. For practical applications, circuit and device designers must reserve sufficient voltage margin to mitigate system failures induced by threshold voltage drift.",
+      "summary_ko": "본 연구에서는 고전압 드레인과 고온 조건에서 Schottky형 p-GaN HEMTs의 문턱전압 불안정성을 분석하였다. 문턱전압 변화는 전자 트래핑과 열적 전자 탈착이라는 두 경쟁 메커니즘에 의해 결정되며, 설계 시 충분한 전압 여유가 필요함을 제안한다.",
+      "summary_status": "AI 초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "title_ko": "200V p-GaN HEMTs의 문턱전압 불안정성에 대한 바이어스 조건별 조사",
+      "physics_ko": "문턱전압 변동은 고드레인 전압 스트레스에 의한 전자 트래핑과 고온에서의 전자 탈착 간 상호작용에 의해 지배된다.",
+      "relevance_score": 57,
+      "relevance_level": "보통",
+      "technical_relevance_score": 57,
+      "technical_relevance_level": "보통",
+      "relevance_topics": [
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
+      "id": "21db67360e49",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Toshiba Integrated Diode into SiC MOSFET - Power TechStream Blog - TechInsights",
+      "date": "2026-11-25",
+      "source": "TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjgxRjhaTG4tQWo0TGVzYzBIRzV1eGVLS2FKZERwSFBRT2F1cUQxYVMzTkVDdF92LUxfYkI1WW1sTWxJdjZrMW5aTVBWNFJXaURFVWRiTy11MENVVXdNZEV3QTNhSTFUb1lmaVBMV0Qzc0h5bDhrTW4tZktsaW1IV202LXVqTEJhU2h2M2NQYWJrNDJvanc?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 30,
+      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
+      "summary_status": "뉴스 색인·원문 검증 전",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "toshiba"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "toshiba": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
     },
     {
       "id": "b678a901006f",
@@ -560,64 +854,34 @@
       ]
     },
     {
-      "id": "db48951a7919",
-      "kind": "paper",
-      "category": "SiC",
-      "title": "Radio-frequency reflectometry in silicon carbide large-area transistors",
+      "id": "e6c0e1dd48e4",
+      "kind": "news",
+      "category": "GaN",
+      "title": "ROHM Develops TP-PFC Controller IC for GaN High-Frequency Switching - GlobeNewswire",
       "date": "2026-11-19",
-      "source": "Quantum Science and Technology",
-      "url": "https://doi.org/10.1088/2058-9565/aec479",
-      "doi": "10.1088/2058-9565/aec479",
+      "source": "GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUWlZelBnTnhSbGpiTVFJcC1RZ1lNNWd4Qkh4UnZLQVhvTEFHYllSS3FTQTFCV2Q3ekI2UTNneVR2akdHb2VWM2tmaTRBV2lnLUZIWXV5MUJpYW80LWUzUUc2NVlzXzh5NVlfSWctXzhDcVVROHNXcUhzd3FyZ2ZSNEpwci1YZHBfd3ZIUnVpMy1vVEJ6WGR1bUtLWFh2VmtmUExQTVFnaTFwbWY1WDFySWd0bFpQSzB1aDhsbzhXcmVLQ1JjMGRWV242SEFMel9ERFI5bjRB?oc=5",
       "topics": [
         "일반 기술"
       ],
-      "score": 40,
-      "abstract": "Radio-frequency (RF) reflectometry is widely used for high-bandwidth readout of semiconductor quantum devices at cryogenic temperatures, but its application has mainly been limited to nanoscale structures with relatively small capacitances. Here, we investigate RF readout in a different regime by applying gate-based reflectometry to a large-area silicon carbide transistor with parasitic capacitances orders of magnitude larger than those of typical quantum devices, conditions normally expected to hinder RF readout. We observe a gate-dependent RF response which degrades and eventually becomes unresolved as temperature is lowered, although DC transport measurements continue to provide evidence of channel formation down to deep cryogenic temperatures. We attribute this behavior to impedance changes introduced by carrier freeze-out in the transistor drift region, and examine a modified circuit configuration designed to recover sensitivity to changes in channel resistance under these conditions. These results establish how parasitic pathways and device geometry can limit RF readout, providing insight into the design of scalable cryogenic-CMOS quantum systems.",
-      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
-      "summary_status": "초록 기반·원문 미검증",
-      "lookback_days": 365,
-      "evidence": "OpenAlex journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "OpenAlex",
-      "relevance_score": 40,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 40,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 45,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "42fe5ffc99c1",
-      "kind": "news",
-      "category": "IGBT",
-      "title": "The Press-Pack Insulated Gate Bipolar Transistor (IGBT) Market Expected to Grow Steadily at an 11.1% CAGR Until 2030 - EIN News",
-      "date": "2026-11-17",
-      "source": "EIN News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSTU5NktVQmJ0LTdJY1ROLWt3elVPMVB2NnlldFBvRmJEVVFBcXlKTUE4cHRkVEJvTENnNV85TTVyTUJTS0Z4QW5lZGR2ekR0RFFPbS1ZM3N0TjdvdF84bWtqRC16ZEd2TENkTmEzX0RsUEljUG9veU1XLW9jWXg1Um5XYkItT0k2RE15S0V5Rkx0UzFxOUNwY0VyUVR3VFhvdGZLNldhZFplZnMtU295MnRmTVIzZnZfZkx0YTBaSjJWM2JfSlBRN1JkR0wxX3VzSVZaWnhKVFJwV0NKRFRfbXBvdEM4c0V2dmtN?oc=5",
-      "topics": [
-        "재무·시장"
-      ],
-      "score": 30,
+      "score": 50,
       "lookback_days": 30,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
+      "summary_ko": "제목에서 확인되는 정보: 로옴이 GaN 기반 고주파 스위칭용 TP-PFC 컨트롤러 IC를 개발했다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
       "evidence": "Google News RSS index",
-      "relevance_score": 40,
+      "companies": [
+        "rohm"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "rohm": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ],
+      "relevance_score": 16,
       "relevance_level": "낮음",
-      "technical_relevance_score": 40,
+      "technical_relevance_score": 16,
       "technical_relevance_level": "낮음",
       "relevance_topics": [],
       "relevance_reasons": [
@@ -625,15 +889,11 @@
       ],
       "relevance_method": "metadata-rule-v2",
       "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 45,
+      "monitoring_priority_score": 15,
       "monitoring_method": "title-signal-v1",
       "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "IGBT"
-      ]
+      "title_ko": "로옴, GaN 고주파 스위칭용 TP-PFC 컨트롤러 IC 개발",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
     },
     {
       "id": "d345e6aba306",
@@ -681,127 +941,6 @@
       "stale_reused": true
     },
     {
-      "id": "b61d1b8fad2a",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Mitsubishi Electric Achieves World’s First Demonstration of Suppression of Frequency Dispersion in GaN Transistors Using GaN Substrates - Business Wire",
-      "date": "2026-11-09",
-      "source": "Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU2lIbEdQN3E1SFktY2NLOGgwbVRCc0t3V1JpZkdKdUxtQ09MSTI4THJKMjV1ZE5ScWUwbTdxclRNZzhKYWJXUlItanJtcmh5REgzcE9wcDdrejd2OVdydXFKWW5GS190N2lNV0NBRlMzZ3NhNEFKLV9kWlUzOGVQQWtyQXZ2R3JpMGVJOWR3eksyMXJnbm5rSmExYmpESExwMXBrRmdOTUIwem5OcUtpRWt6Ul95Ukp0MmVFdEVaYlBvUjE0amNySTNWcVg1eDQ0TTBYaHZiZWJFa2t2cmlBTDJLRU1IYU1ubjdDdWZzMEdYSzRXaW1zUnhyVjg3bXVTWHZjMlc0VlVwTUpsLWxZS1E0UEZOQm1zd3Y4?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 50,
-      "lookback_days": 30,
-      "summary_ko": "제목에서 확인되는 정보: 미쓰비시 전기가 GaN 기판을 사용하여 GaN 트랜지스터의 주파수 분산 억제에 세계 최초로 성공했다는 내용이다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "mitsubishi"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "mitsubishi": "news_index_unverified"
-      },
-      "device_mentions": [
-        "GaN"
-      ],
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "title_ko": "미쓰비시 전기, GaN 기판을 이용한 GaN 트랜지스터 주파수 분산 억제 세계 최초 시연",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "77a91d5c9b4a",
-      "kind": "news",
-      "category": "IGBT",
-      "title": "Insulated Gate Bipolar Transistor Market Size & Share, 2034 - Fortune Business Insights",
-      "date": "2026-11-09",
-      "source": "Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUotbUpQUE11aFZyQUJPLWJWc1lvSlRrdl9RN1czYWRXbUhtVlI0RURHRld1NkFIdHhvOUQ5LWVsZW1NYmRhMVZXMmM1Y3JyeGJTdjZ2aTAzSmVKZnZpY0ZmTmwwMWtjZHpBd3dsSE5xdmxmLTZjMVpDVkVaVTlHUW5wQmlUSHI1ZkE?oc=5",
-      "topics": [
-        "재무·시장"
-      ],
-      "score": 30,
-      "lookback_days": 30,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 20,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 20,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족",
-        "시장·유통 정보 포함 가능성"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 25,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "IGBT"
-      ]
-    },
-    {
-      "id": "8c7f7b4f3fe3",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Mitsubishi Electric claims world-first GaN advance to reduce power consumption - Yahoo Tech",
-      "date": "2026-11-09",
-      "source": "Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3dFVV84S1lfMTh2LUJ0R3YzS0dFX2hpanB6RnhrWG54bW42SjhHNEthZjBfNUhUc0lGOTBFYUF3NGsybnR6ZVM3clFvMFVQUDVkaTZGLVNzWDlYcGFtWlVnN2pJX3BoQUF6UDAwYVdpczN4OVRQanJ4VldLRlRXbUpiT1JMN1Q4S012ZFZGLVZ6aGxEejkydQ?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 50,
-      "lookback_days": 30,
-      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
-      "summary_status": "뉴스 색인·원문 검증 전",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "mitsubishi"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "mitsubishi": "news_index_unverified"
-      },
-      "device_mentions": [
-        "GaN"
-      ],
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
-    },
-    {
       "id": "289a1a8f4321",
       "kind": "paper",
       "category": "IGBT",
@@ -847,48 +986,6 @@
       "device_mentions": [
         "IGBT"
       ]
-    },
-    {
-      "id": "c15f11fa3c3e",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Innoscience INN650D080BS 650 V 60 mΩ GaN - TechInsights",
-      "date": "2026-11-05",
-      "source": "TechInsights",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kazBWSF8xZ1NWSkFIMmZXNkFzTmNDVUJlVmc4bkNTMWdPcDIycVczU2ZUYWFJajhYeWwtNGI3SUw4V19QX19raXlHcmdkX2h1VFJFTGpZQkl4YWE1c1ZNRFhQN1Iwd3R1bFcwQkF0Nm1tc0hFeDFSMExaOXlFSHc?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 50,
-      "lookback_days": 30,
-      "summary_ko": "제목에서 확인되는 정보: Innoscience의 INN650D080BS는 650 V 정격 전압과 60 mΩ RDS(on)를 가진 GaN 전력반도체임을 알 수 있다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "innoscience"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "innoscience": "news_index_unverified"
-      },
-      "device_mentions": [
-        "GaN"
-      ],
-      "title_ko": "Innoscience INN650D080BS 650 V 60 mΩ GaN - TechInsights",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가",
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
     },
     {
       "id": "bf009c09363e",
@@ -1115,6 +1212,52 @@
       ]
     },
     {
+      "id": "eb09caff2614",
+      "kind": "paper",
+      "category": "GaN",
+      "title": "Simultaneous extraction of multiple buffer-trap parameters in GaN HEMTs via measurement-window sweeping: a TCAD study",
+      "date": "2026-11-01",
+      "source": "Semiconductor Science and Technology",
+      "url": "https://doi.org/10.1088/1361-6641/aec0c4",
+      "doi": "10.1088/1361-6641/aec0c4",
+      "topics": [
+        "공정·구조"
+      ],
+      "score": 58,
+      "abstract": "The duration of the measurement window strongly affects the observed current collapse in GaN high-electron-mobility transistors and can obscure the individual contributions of buffer traps. Using TCAD simulations of output measurements following off-state stress, this work tracks trap emission and recapture and develops a multi-exponential time-domain deconvolution method based on measurement-window sweeping. The drain current sampled at the knee voltage is analyzed as a function of the measurement-window duration to extract characteristic time constants and recovery-current amplitudes. Two-trap tests resolve the distinct recovery steps associated with Fe and deeper trap components and quantify their individual contributions. For multi-component responses, the root-mean-square error and time-constant-collapse criteria are used jointly to determine the number of resolvable components and identify overfitting. In the uniform-profile multi-trap test, the fitted time constants of the dominant recovery components agree with the prescribed values within approximately 16%. A further test with a nonuniform Fe profile resolves distinct fast E1 and slow Fe recovery components, with time-constant deviations of −0.85% and −29.3%, respectively. By simultaneously extracting characteristic time constants and relative contributions to the recoverable current-collapse amplitude, the method provides a quantitative basis for assessing the impact of individual trap components and guiding epitaxial and process optimization.",
+      "summary_ko": "측정 창의 지속 시간은 GaN HEMT에서 관찰되는 전류 붕괴에 큰 영향을 미치며, 버퍼 트랩의 개별 기여를 가릴 수 있다. 본 연구는 TCAD 시뮬레이션과 다중 지수 시간 영역 디컨볼루션 방법을 통해 Fe 및 심층 트랩 구성 요소의 회복 단계를 분리하고 각 기여도를 정량화하였다.",
+      "summary_status": "AI 초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 68,
+      "relevance_level": "보통",
+      "technical_relevance_score": 68,
+      "technical_relevance_level": "보통",
+      "relevance_topics": [
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ],
+      "title_ko": "측정 창 스위핑을 통한 GaN HEMT 다중 버퍼 트랩 파라미터 동시 추출: TCAD 연구",
+      "physics_ko": "드레인 전류의 시간 상수와 회복 전류 진폭을 동시에 추출하여 개별 트랩 구성 요소가 전류 붕괴에 미치는 영향을 정량적으로 평가할 수 있다."
+    },
+    {
       "id": "c20ea9d7d2e7",
       "kind": "paper",
       "category": "SJ MOSFET",
@@ -1134,6 +1277,8 @@
       "evidence": "OpenAlex journal metadata",
       "source_type": "journal",
       "metadata_provider": "OpenAlex",
+      "title_ko": "슈퍼정션 소자의 출력 커패시턴스 히스테리시스의 물리적 기원과 완화 방안",
+      "physics_ko": "출력 커패시턴스 히스테리시스는 공핍 영역 경계에서 전계 의존적 캐리어 수송에 의해 지배되어, 이동 가능한 캐리어의 제거 및 보충 속도를 결정한다.",
       "relevance_score": 68,
       "relevance_level": "보통",
       "technical_relevance_score": 68,
@@ -1156,9 +1301,7 @@
       "company_source_status": {},
       "device_mentions": [
         "SJ MOSFET"
-      ],
-      "title_ko": "슈퍼정션 소자의 출력 커패시턴스 히스테리시스의 물리적 기원과 완화 방안",
-      "physics_ko": "출력 커패시턴스 히스테리시스는 공핍 영역 경계에서 전계 의존적 캐리어 수송에 의해 지배되어, 이동 가능한 캐리어의 제거 및 보충 속도를 결정한다."
+      ]
     },
     {
       "id": "61aa55dac433",
@@ -1202,6 +1345,47 @@
       "company_source_status": {},
       "device_mentions": [
         "GaN"
+      ]
+    },
+    {
+      "id": "fae2f782c259",
+      "kind": "paper",
+      "category": "IGBT",
+      "title": "Synergistic Optimization of IGBT Modules Based on Thermal-Bottleneck Mitigation and Thermal-Shortcut Enhancement",
+      "date": "2026-11-01",
+      "source": "Applied Sciences",
+      "url": "https://doi.org/10.3390/app162110829",
+      "doi": "10.3390/app162110829",
+      "topics": [
+        "신뢰성",
+        "재무·시장"
+      ],
+      "score": 30,
+      "abstract": "To address the thermal bottlenecks in high-power-density liquid-cooled IGBT modules, a synergistic optimization method integrating thermal-bottleneck mitigation and thermal-shortcut enhancement is proposed. The thermal conductivity and thickness of the DBC ceramic layer, solder-layer thickness, pin-fin configuration, and coolant flow rate are selected as design variables, and eight staged optimization cases are constructed. The thermal performance of the IGBT module is evaluated using the maximum junction temperature, total equivalent thermal resistance, thermal bottleneck index, thermal shortcut index, and pressure drop. A BP neural-network surrogate model is further developed for rapid prediction and screening of candidate parameter combinations. The results show that the DBC ceramic layer is the dominant internal thermal bottleneck and that its optimization provides the largest contribution to junction-temperature reduction. Enhancement of the external pin-fin structure and coolant flow rate strengthens the thermal shortcut, although a clear diminishing marginal effect is observed. CFD verification demonstrates that, compared with the baseline design O0, the engineering trade-off design O9 reduces the maximum junction temperature by 28.26 K and the total equivalent thermal resistance by 37.6%. Moreover, the junction-temperature swing of the target chip is reduced by 23.85%, and the predicted lifetime of the IGBT chip is approximately 2.83 times that of the baseline design. These results demonstrate that the synergistic integration of internal thermal-bottleneck mitigation, external thermal-shortcut enhancement, and single-objective screening can effectively improve both the thermal performance and reliability of liquid-cooled IGBT modules.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "IGBT"
       ]
     },
     {
@@ -1429,7 +1613,8 @@
       "company_source_status": {},
       "device_mentions": [
         "SiC"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "bf11b3ee4e40",
@@ -2783,7 +2968,8 @@
         "SiC"
       ],
       "title_ko": "H-ANPC 인버터용 SiC MOSFET의 실시간 신뢰성 중심 제어",
-      "physics_ko": "전기열 및 Gate Oxide 열화 모델을 활용한 잔여 수명 예측을 통해 SiC MOSFET의 신뢰성 향상을 실현한다."
+      "physics_ko": "전기열 및 Gate Oxide 열화 모델을 활용한 잔여 수명 예측을 통해 SiC MOSFET의 신뢰성 향상을 실현한다.",
+      "stale_reused": true
     },
     {
       "id": "c178529379b2",
@@ -3286,6 +3472,50 @@
       ]
     },
     {
+      "id": "e65d855831b6",
+      "kind": "paper",
+      "category": "GaN",
+      "title": "Proton-induced current collapse in Al0.17Ga0.83N/GaN HEMTs on Si substrates",
+      "date": "2026-07-06",
+      "source": "Results in Physics",
+      "url": "https://doi.org/10.1016/j.rinp.2026.108725",
+      "doi": "10.1016/j.rinp.2026.108725",
+      "topics": [
+        "신뢰성"
+      ],
+      "score": 50,
+      "abstract": "The electrical and transient characteristics of Al 0.17 Ga 0.83 N/GaN high-electron-mobility transistors (HEMTs) on Si were investigated after proton irradiation. Comprehensive electrical characterization, including the transmission line method (TLM), DC I - V measurements, and pulsed transient gate-lag and drain-lag analyses, was conducted to identify the dominant degradation mechanisms. Proton irradiation-induced damage was primarily localized near the metal–semiconductor (MS) contact region rather than within the channel. Moreover, degradation under gate-lag conditions was significantly more pronounced than that under drain-lag conditions, indicating a dominant contribution from surface traps located in the AlGaN barrier layer compared to bulk traps formed in the GaN buffer layer after irradiation. These findings demonstrate that surface traps play a key role in the transient reliability degradation of AlGaN/GaN HEMTs under radiation environments and provide valuable insights for the design of radiation-hardened GaN-based devices.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 68,
+      "relevance_level": "보통",
+      "technical_relevance_score": 68,
+      "technical_relevance_level": "보통",
+      "relevance_topics": [
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
       "id": "5af33bd60ae5",
       "kind": "paper",
       "category": "SiC",
@@ -3342,7 +3572,7 @@
         "신뢰성"
       ],
       "score": 48,
-      "abstract": "Gate oxide degradation is one of the dominant chip-level failure mechanisms in silicon carbide (SiC) mosfets and poses a major challenge for the long-term reliability of power electronic converters. Conventional precursors such as threshold-voltage shift, Miller plateau variation, and gate leakage current provide useful information about oxide health but typically require intrusive measurements or dedicated test intervals. This article, for the first time, investigates common-mode (CM) conducted noise as a nonintrusive, system-level precursor for gate oxide degradation in SiC mosfets. An analytical framework is first developed to link trap-induced shifts in threshold and Miller plateau voltages to changes in the switching transients and the resulting CM displacement current. The model predicts an asymmetric evolution of the drain-source voltage slopes, with a faster turn-offtransition and a slower turn-on transition as degradation progresses. These effects are shown to reshape both the time-domain CM waveform and the envelope of its frequency spectrum. The analysis in this article is validated experimentally using two discrete SiC mosfets from different manufacturers. Devices are aged by the high-electric-field-stress method, while the gate waveforms, switching transients, and CM noise are measured through a line impedance stabilization network setup. The results confirm that the CM noise amplitude and spectral content exhibit clear, monotonic trends with degradation and are consistent across both device technologies. These findings establish CM noise as a practical, nonintrusive precursor for online condition monitoring of SiC mosfet gate-oxide degradation.",
+      "abstract": "Gate oxide degradation is one of the dominant chip-level failure mechanisms in silicon carbide (SiC)mosfets and poses a major challenge for the long-term reliability of power electronic converters. Conventional precursors such as threshold-voltage shift, Miller plateau variation, and gate leakage current provide useful information about oxide health but typically require intrusive measurements or dedicated test intervals. This article, for the first time, investigates common-mode (CM) conducted noise as a nonintrusive, system-level precursor for gate oxide degradation in SiCmosfets. An analytical framework is first developed to link trap-induced shifts in threshold and Miller plateau voltages to changes in the switching transients and the resulting CM displacement current. The model predicts an asymmetric evolution of the drain–source voltage slopes, with a faster turn-offtransition and a slower turn-ontransition as degradation progresses. These effects are shown to reshape both the time-domain CM waveform and the envelope of its frequency spectrum. The analysis in this article is validated experimentally using two discrete SiCmosfets from different manufacturers. Devices are aged by the high-electric-field-stress method, while the gate waveforms, switching transients, and CM noise are measured through a line impedance stabilization network setup. The results confirm that the CM noise amplitude and spectral content exhibit clear, monotonic trends with degradation and are consistent across both device technologies. These findings establish CM noise as a practical, nonintrusive precursor for online condition monitoring of SiCmosfetgate-oxide degradation.",
       "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
       "summary_status": "초록 기반·원문 미검증",
       "lookback_days": 365,
@@ -3395,6 +3625,8 @@
       "evidence": "OpenAlex journal metadata",
       "source_type": "journal",
       "metadata_provider": "OpenAlex",
+      "title_ko": "페로전기 HfO2/ZrO2 게이트 유전체와 부분 배리어 에칭을 이용한 AlGaN/GaN HEMT의 문턱전압 상승 시너지 효과",
+      "physics_ko": "배리어층 박리는 채널 전자 가스에 대한 유전체 분극 조절을 용이하게 하며, 고유전율 오버레이어의 적절한 두께는 페로전기층 내 전압을 증가시켜 양의 문턱전압 이동을 촉진한다.",
       "relevance_score": 68,
       "relevance_level": "보통",
       "technical_relevance_score": 68,
@@ -3417,9 +3649,7 @@
       "company_source_status": {},
       "device_mentions": [
         "GaN"
-      ],
-      "title_ko": "페로전기 HfO2/ZrO2 게이트 유전체와 부분 배리어 에칭을 이용한 AlGaN/GaN HEMT의 문턱전압 상승 시너지 효과",
-      "physics_ko": "배리어층 박리는 채널 전자 가스에 대한 유전체 분극 조절을 용이하게 하며, 고유전율 오버레이어의 적절한 두께는 페로전기층 내 전압을 증가시켜 양의 문턱전압 이동을 촉진한다."
+      ]
     },
     {
       "id": "ed247f99f04f",
@@ -3461,7 +3691,8 @@
       "company_source_status": {},
       "device_mentions": [
         "GaN"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "official-500b632deffbbfb9",
@@ -3552,7 +3783,8 @@
       "company_source_status": {},
       "device_mentions": [
         "GaN"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "3c0c54288ed6",
@@ -3774,7 +4006,8 @@
         "GaN"
       ],
       "title_ko": "Si 기판 기반 1200 V E-mode GaN Schottky 게이트 HEMT의 동적 온저항 열화 메커니즘",
-      "physics_ko": "Si3N4/AlGaN 계면에 존재하는 깊은 레벨 트랩이 게이트-드레인 간 캐패시턴스 변화를 유발하여 스위칭 시간과 동적 RDS(on)를 증가시킨다."
+      "physics_ko": "Si3N4/AlGaN 계면에 존재하는 깊은 레벨 트랩이 게이트-드레인 간 캐패시턴스 변화를 유발하여 스위칭 시간과 동적 RDS(on)를 증가시킨다.",
+      "stale_reused": true
     },
     {
       "id": "0dd979b335b2",
@@ -4083,6 +4316,46 @@
       "device_mentions": [
         "SiC",
         "SJ MOSFET"
+      ]
+    },
+    {
+      "id": "4b1086fbfa86",
+      "kind": "paper",
+      "category": "IGBT",
+      "title": "Design and Optimization of a Dynamic Test Platform for Automotive-Grade IGBT Module",
+      "date": "2026-05-19",
+      "source": "Electronics",
+      "url": "https://doi.org/10.3390/electronics15102188",
+      "doi": "10.3390/electronics15102188",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 30,
+      "abstract": "In the field of dynamic characteristic testing of automotive grade IGBT modules, high-frequency noise interference and stray inductance are universal technical challenges faced by the industry. High frequency noise and stray inductance can interfere with signal integrity, seriously reducing the testing accuracy of the platform and causing deviations in the dynamic characteristic evaluation of IGBT modules. To address this issue, this paper proposes a software hardware collaborative optimization strategy and designs a high-precision dynamic characteristic testing platform for automotive grade IGBT modules. At the software level, Savitzky–Golay filters are introduced and designed to process the test data, filter out high-frequency noise interference. After filtering, the noise mean square error and peak to peak value of the platform are generally reduced by 48–68%, and the switch ringing or peak value is reduced by about 45–53%. In terms of hardware optimization, an improved PCB laminated busbar was designed to reduce the overall stray inductance of the platform through simulation analysis of the structural parameters and via factors of the laminated busbar using ANSYS 2023 R1. The test results verification shows that the stray inductance of the testing platform is only 23 nH. The absolute error between the parameters measured by the testing platform and the reference values of the tested module is within 5%.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "IGBT"
       ]
     },
     {
@@ -4924,7 +5197,8 @@
       "device_mentions": [
         "GaN",
         "SiC"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "98dc860601aa",
@@ -4968,7 +5242,8 @@
         "GaN",
         "SiC",
         "IGBT"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "8b6d00c94515",
@@ -5802,7 +6077,8 @@
       "company_source_status": {},
       "device_mentions": [
         "IGBT"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "f3c595dbe358",
@@ -5846,8 +6122,7 @@
       "company_source_status": {},
       "device_mentions": [
         "SiC"
-      ],
-      "stale_reused": true
+      ]
     },
     {
       "id": "442ff5f80ebe",
@@ -5862,7 +6137,7 @@
         "신뢰성"
       ],
       "score": 40,
-      "abstract": "In power electronics, silicon carbide (SiC) MOSFETs can experience ultra-high gate voltage pulses during electrostatic events, yet their reliability under such extreme conditions remains insufficiently explored. In this work, we fabricate SiC MOSFETs and present systematic reliability evaluation under ultra-high gate pulse stress. Our results reveal that hole-related charge trapping dominates the degradation for both positive and negative gate stress. Under high positive pulses, the threshold voltage ( V th ) exhibits a non-monotonic shift driven by hole injection, whereas under high negative pulses, V th decreases rapidly due to hole capture and the formation of additional donor-like traps. Moreover, the time and field dependence of V th degradation demonstrates that oxide breakdown is primarily caused by electric field stress. Overall, this study provides new insight into the degradation pathways of SiC MOSFETs under extreme electrical stress and offers practical guidance for improving device robustness in power applications.",
+      "abstract": "In power electronics, silicon carbide (SiC) MOSFETs can experience ultra-high gate voltage pulses during electrostatic events, yet their reliability under such extreme conditions remains insufficiently explored. In this work, we fabricate SiC MOSFETs and present systematic reliability evaluation under ultra-high gate pulse stress. Our results reveal that hole-related charge trapping dominates the degradation for both positive and negative gate stress. Under high positive pulses, the threshold voltage (Vth) exhibits a non-monotonic shift driven by hole injection, whereas under high negative pulses,Vthdecreases rapidly due to hole capture and the formation of additional donor-like traps. Moreover, the time and field dependence ofVthdegradation demonstrates that oxide breakdown is primarily caused by electric field stress. Overall, this study provides new insight into the degradation pathways of SiC MOSFETs under extreme electrical stress and offers practical guidance for improving device robustness in power applications.",
       "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
       "summary_status": "초록 기반·원문 미검증",
       "lookback_days": 365,
@@ -5891,8 +6166,7 @@
       "company_source_status": {},
       "device_mentions": [
         "SiC"
-      ],
-      "stale_reused": true
+      ]
     },
     {
       "id": "d3a425f8b7a5",
@@ -6029,7 +6303,8 @@
       "company_source_status": {},
       "device_mentions": [
         "IGBT"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "522744dc5fa9",
@@ -6120,6 +6395,48 @@
       "device_mentions": [
         "GaN",
         "SJ MOSFET"
+      ]
+    },
+    {
+      "id": "4d52bcfb991e",
+      "kind": "paper",
+      "category": "IGBT",
+      "title": "An Accurate On‐State Voltage Measurement Circuit for Chip‐Level Junction Temperature Monitoring of Press‐Pack IGBT",
+      "date": "2026-01-01",
+      "source": "IET Power Electronics",
+      "url": "https://doi.org/10.1049/pel2.70265",
+      "doi": "10.1049/pel2.70265",
+      "topics": [
+        "신뢰성"
+      ],
+      "score": 30,
+      "abstract": "Junction temperature monitoring for multiple chips inside a press‐pack insulated gate bipolar transistor (PP IGBT) is essential to evaluate the temperature uniformity and operational reliability of the device. The low‐current collector–emitter on‐state voltage (V ce) is the most promising method for chip‐level junction temperature monitoring owing to its high measurement accuracy. However, for conventional on‐state voltage measurement circuits (OVMCs), the temperature difference occurs between the dual diodes during long‐term operation, leading to errors in the online V ce measurement. This paper proposes a novel OVMC for accurately extracting V ce online. By adopting a power‐balanced differential diode topology, the temperature of the dual diodes is equalised, thereby minimising the error of V ce measurement. Comparative experiments with the conventional circuits indicate that the proposed OVMC reduces the temperature difference between the dual diodes from approximately 5°C in the conventional circuits to 0.3°C, and the maximum V ce measurement error is within 1 mV. Furthermore, the proposed circuit is applied to the Buck operating condition to monitor the junction temperature of chips inside the PP IGBT. The maximum temperature monitoring error is only 2.0°C compared with that of the contact thermocouple measurements, demonstrating the accuracy of the proposed OVMC for online junction temperature monitoring.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 57,
+      "relevance_level": "보통",
+      "technical_relevance_score": 57,
+      "technical_relevance_level": "보통",
+      "relevance_topics": [
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "IGBT"
       ]
     },
     {
@@ -6250,7 +6567,8 @@
       "device_mentions": [
         "SiC",
         "IGBT"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "4af8199f030d",
@@ -6517,398 +6835,6 @@
         "SiC",
         "SJ MOSFET"
       ]
-    },
-    {
-      "id": "320547552433",
-      "kind": "paper",
-      "category": "SJ MOSFET",
-      "title": "Analysis of Superjunction MOSFET (CoolMOSTM) Concept Limitations—Part II: Simulations",
-      "date": "2025-12-04",
-      "source": "Materials",
-      "url": "https://doi.org/10.3390/ma18235468",
-      "doi": "10.3390/ma18235468",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 30,
-      "abstract": "The CoolMOSTM (Infineon Technologies AG, Munich, Germany) has been regarded as a device that alleviates high-voltage limitations of unipolar power devices. However, although the theoretical considerations seem to confirm this possibility, this expectation has not been fulfilled to date. It appears that there are some limitations in the CoolMOSTM concept, and the paper deals with their identification. Part I concentrated on the theory of high-voltage superjunction and its implementation into a power VDMOS transistor, which resulted in the CoolMOSTM structure. This part is aimed at the physical and technological limitations that have been identified, taking advantage of numerical investigations of CoolMOSTM structures developed on the basis of a typical VDMOS one.",
-      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
-      "summary_status": "초록 기반·원문 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "relevance_score": 57,
-      "relevance_level": "보통",
-      "technical_relevance_score": 57,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Device Structure"
-      ],
-      "relevance_reasons": [
-        "Device Structure"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SJ MOSFET"
-      ]
-    },
-    {
-      "id": "171f2e011d6b",
-      "kind": "paper",
-      "category": "SJ MOSFET",
-      "title": "Analysis of Superjunction MOSFET (CoolMOS™) Concept Limitations—Part I: Theory",
-      "date": "2025-12-03",
-      "source": "Materials",
-      "url": "https://doi.org/10.3390/ma18235451",
-      "doi": "10.3390/ma18235451",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 30,
-      "abstract": "The CoolMOS™ (Infineon Technologies AG, Munich, Germany) has been considered a device that alleviates high-voltage limitations of unipolar power devices, but although the theoretical considerations seem to confirm such a possibility, this expectation has not been fulfilled until now. This paper identifies limitations of the CoolMOS™ concept. The analysis was carried out in two steps. The first step aimed at the theory of high-voltage superjunction and its implementation into a power VDMOS transistor, which resulted in the modified construction called CoolMOS™. The investigations have shown that the superjunction effect is not an inherent feature of high voltage junctions formed as a characteristic meander-like p-n junction. Such a junction starts to work in SuperJunction Mode (SJM) just when the electric field strength reaches the magnitude of the threshold electric field Eth. Also, other theoretical constraints concerning the SJ diode and CoolMOS™ design have been presented. The second step aimed at the physical and technological limitations that have been identified, taking advantage of numerical investigations for CoolMOS™ structures developed on the basis of a typical VDMOS one.",
-      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
-      "summary_status": "초록 기반·원문 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "relevance_score": 57,
-      "relevance_level": "보통",
-      "technical_relevance_score": 57,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Device Structure"
-      ],
-      "relevance_reasons": [
-        "Device Structure"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SJ MOSFET"
-      ]
-    },
-    {
-      "id": "cf93e40771fa",
-      "kind": "paper",
-      "category": "IGBT",
-      "title": "Analysing the Effects of Switching, Conduction and Thermal Losses on IGBT Performance in Boost DC–DC Converters for Photovoltaic Systems",
-      "date": "2025-12-01",
-      "source": "Al-Khwarizmi Engineering Journal",
-      "url": "https://doi.org/10.22153/kej.2025.10.003",
-      "doi": "10.22153/kej.2025.10.003",
-      "topics": [
-        "신뢰성"
-      ],
-      "score": 30,
-      "abstract": "This study examines the thermal and electrical characteristics of insulated gate bipolar transistors (IGBTs) in boost direct current (DC)–DC converters used in photovoltaic systems with respect to how switching and conduction losses vary under different operating conditions. The behaviour of IKWH70N65WR6 IGBT was measured (PLECS software) with load resistances of 5, 10 and 20 Ω at switching frequencies of 1–100 kHz. Important results are as follows: conduction losses prevail at low frequencies and load currents and switching losses increase towards high frequencies. Thermal stress is the highest at mid-range frequencies (50–60 kHz) and IGBT junction temperatures peak to 123 °C. Reduced load resistance leads to increased power consumption and total losses, and the value of load matching must be optimised. This study offers critical data regarding the choice and optimisation of IGBTs to improve efficiency and reliability within the uses of renewable energies.",
-      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
-      "summary_status": "초록 기반·원문 미검증",
-      "lookback_days": 365,
-      "evidence": "OpenAlex journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "OpenAlex",
-      "relevance_score": 68,
-      "relevance_level": "보통",
-      "relevance_topics": [
-        "Dynamic / Switching",
-        "Reliability"
-      ],
-      "relevance_reasons": [
-        "Dynamic / Switching",
-        "Reliability"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "IGBT"
-      ],
-      "stale_reused": true,
-      "technical_relevance_score": 68,
-      "technical_relevance_level": "보통",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)"
-    },
-    {
-      "id": "b61dfcf719fd",
-      "kind": "paper",
-      "category": "SJ MOSFET",
-      "title": "Optimization of superjunction MOSFET dynamic performance using Si1−Ge strained silicon",
-      "date": "2025-12-01",
-      "source": "Micro and Nanostructures",
-      "url": "https://doi.org/10.1016/j.micrna.2025.208341",
-      "doi": "10.1016/j.micrna.2025.208341",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 30,
-      "abstract": "",
-      "summary_ko": "서지 메타데이터만 확인됐으며 결론은 검증되지 않았습니다.",
-      "summary_status": "서지 기반·결론 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Device Structure"
-      ],
-      "relevance_reasons": [
-        "Device Structure",
-        "초록 미확보 — 제목 기반"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SJ MOSFET"
-      ]
-    },
-    {
-      "id": "63b295de36ae",
-      "kind": "paper",
-      "category": "IGBT",
-      "title": "SiC trench IGBT with n-barrier layer to enhance conductivity modulation",
-      "date": "2025-12-01",
-      "source": "Microelectronics Journal",
-      "url": "https://doi.org/10.1016/j.mejo.2025.106919",
-      "doi": "10.1016/j.mejo.2025.106919",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "abstract": "",
-      "summary_ko": "서지 메타데이터만 확인됐으며 결론은 검증되지 않았습니다.",
-      "summary_status": "서지 기반·결론 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "relevance_topics": [
-        "Device Structure"
-      ],
-      "relevance_reasons": [
-        "Device Structure",
-        "초록 미확보 — 제목 기반"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC",
-        "IGBT"
-      ],
-      "stale_reused": true,
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)"
-    },
-    {
-      "id": "e6527cec905f",
-      "kind": "paper",
-      "category": "IGBT",
-      "title": "Experimental Study on 650-V Trench-FS CS-SJ-IGBT Based on 45-μm Multi-Epi SJ-Pillar",
-      "date": "2025-12-01",
-      "source": "IEEE Transactions on Electron Devices",
-      "url": "https://doi.org/10.1109/ted.2025.3618520",
-      "doi": "10.1109/ted.2025.3618520",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 48,
-      "abstract": "",
-      "summary_ko": "서지 메타데이터만 확인됐으며 결론은 검증되지 않았습니다.",
-      "summary_status": "서지 기반·결론 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "relevance_topics": [
-        "Device Structure"
-      ],
-      "relevance_reasons": [
-        "Device Structure",
-        "초록 미확보 — 제목 기반"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "IGBT"
-      ],
-      "stale_reused": true,
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)"
-    },
-    {
-      "id": "659479493e28",
-      "kind": "paper",
-      "category": "IGBT",
-      "title": "A Practical IGBT Junction Temperature Monitoring Method Based on IGBT Equivalent Turn-Off Time",
-      "date": "2025-12-01",
-      "source": "IEEE Transactions on Electron Devices",
-      "url": "https://doi.org/10.1109/ted.2025.3624713",
-      "doi": "10.1109/ted.2025.3624713",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 38,
-      "abstract": "",
-      "summary_ko": "서지 메타데이터만 확인됐으며 결론은 검증되지 않았습니다.",
-      "summary_status": "서지 기반·결론 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "relevance_topics": [
-        "Dynamic / Switching"
-      ],
-      "relevance_reasons": [
-        "Dynamic / Switching",
-        "초록 미확보 — 제목 기반"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "IGBT"
-      ],
-      "stale_reused": true,
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)"
-    },
-    {
-      "id": "ff5d33007370",
-      "kind": "paper",
-      "category": "SJ MOSFET",
-      "title": "First Experimental Demonstration of Spiral Resistive Field Plate Termination With Strong Process Robustness for 700 V Silicon Super Junction MOSFET",
-      "date": "2025-12-01",
-      "source": "IEEE Electron Device Letters",
-      "url": "https://doi.org/10.1109/led.2025.3617045",
-      "doi": "10.1109/led.2025.3617045",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 30,
-      "abstract": "",
-      "summary_ko": "서지 메타데이터만 확인됐으며 결론은 검증되지 않았습니다.",
-      "summary_status": "서지 기반·결론 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "stale_reused": true,
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "relevance_topics": [
-        "Device Structure"
-      ],
-      "relevance_reasons": [
-        "Device Structure",
-        "초록 미확보 — 제목 기반"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SJ MOSFET"
-      ],
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)"
-    },
-    {
-      "id": "ab55a4ef29bd",
-      "kind": "paper",
-      "category": "IGBT",
-      "title": "Switching Characteristics of Hybrid Multi-Parallel Connected Si IGBT / SiC MOSFET",
-      "date": "2025-12-01",
-      "source": "IEEJ Transactions on Fundamentals and Materials",
-      "url": "https://doi.org/10.1541/ieejfms.145.380",
-      "doi": "10.1541/ieejfms.145.380",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 30,
-      "abstract": "",
-      "summary_ko": "서지 메타데이터만 확인됐으며 결론은 검증되지 않았습니다.",
-      "summary_status": "서지 기반·결론 미검증",
-      "lookback_days": 365,
-      "evidence": "Crossref journal metadata",
-      "source_type": "journal",
-      "metadata_provider": "Crossref",
-      "stale_reused": true,
-      "relevance_score": 40,
-      "relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족",
-        "초록 미확보 — 제목 기반"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC",
-        "IGBT"
-      ],
-      "technical_relevance_score": 40,
-      "technical_relevance_level": "낮음",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 45,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "학술 서지 메타데이터(본문 미검증)"
     }
   ],
   "research_coverage": {
@@ -6934,9 +6860,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 26,
+      "published_papers": 29,
       "fresh_papers": 24,
-      "reused_papers": 2,
+      "reused_papers": 5,
       "result_state": "searched_with_results"
     },
     "SiC": {
@@ -6961,9 +6887,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 27,
+      "published_papers": 28,
       "fresh_papers": 24,
-      "reused_papers": 3,
+      "reused_papers": 4,
       "result_state": "searched_with_results"
     },
     "IGBT": {
@@ -6988,9 +6914,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 58,
+      "published_papers": 57,
       "fresh_papers": 24,
-      "reused_papers": 34,
+      "reused_papers": 33,
       "result_state": "searched_with_results"
     },
     "SJ MOSFET": {
@@ -6999,7 +6925,7 @@
       "successful": 4,
       "failed": 0,
       "skipped": 0,
-      "accepted_candidates": 18,
+      "accepted_candidates": 15,
       "search_state": "searched",
       "providers": {
         "Crossref": {
@@ -7015,9 +6941,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 20,
-      "fresh_papers": 16,
-      "reused_papers": 4,
+      "published_papers": 16,
+      "fresh_papers": 13,
+      "reused_papers": 3,
       "result_state": "searched_with_results"
     },
     "SGT": {
@@ -7055,18 +6981,18 @@
       "name": "Infineon",
       "region": "Europe",
       "tier": "core",
-      "items": 2,
-      "news": 2,
+      "items": 0,
+      "news": 0,
       "papers": 0,
       "official": 0,
       "by_device": {
         "GaN": 0,
-        "SiC": 2,
+        "SiC": 0,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": "2026-11-27"
+      "last_date": ""
     },
     "st": {
       "id": "st",
@@ -7091,18 +7017,18 @@
       "name": "onsemi",
       "region": "US",
       "tier": "core",
-      "items": 0,
-      "news": 0,
+      "items": 2,
+      "news": 2,
       "papers": 0,
       "official": 0,
       "by_device": {
         "GaN": 0,
-        "SiC": 0,
+        "SiC": 2,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": ""
+      "last_date": "2026-12-01"
     },
     "rohm": {
       "id": "rohm",
@@ -7114,13 +7040,13 @@
       "papers": 0,
       "official": 4,
       "by_device": {
-        "GaN": 0,
-        "SiC": 3,
+        "GaN": 1,
+        "SiC": 2,
         "IGBT": 1,
         "SGT": 0,
         "SJ MOSFET": 1
       },
-      "last_date": "2026-11-24"
+      "last_date": "2026-11-19"
     },
     "mitsubishi": {
       "id": "mitsubishi",
@@ -7138,7 +7064,7 @@
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": "2026-11-09"
+      "last_date": "2026-12-04"
     },
     "fuji": {
       "id": "fuji",
@@ -7163,36 +7089,36 @@
       "name": "Toshiba",
       "region": "Japan",
       "tier": "priority",
-      "items": 0,
-      "news": 0,
+      "items": 1,
+      "news": 1,
       "papers": 0,
       "official": 0,
       "by_device": {
         "GaN": 0,
-        "SiC": 0,
+        "SiC": 1,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": ""
+      "last_date": "2026-11-25"
     },
     "innoscience": {
       "id": "innoscience",
       "name": "Innoscience",
       "region": "China",
       "tier": "priority",
-      "items": 2,
-      "news": 1,
+      "items": 1,
+      "news": 0,
       "papers": 0,
       "official": 1,
       "by_device": {
-        "GaN": 2,
+        "GaN": 1,
         "SiC": 0,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": "2026-11-05"
+      "last_date": "2026-10-28"
     },
     "sanan": {
       "id": "sanan",
@@ -7289,28 +7215,29 @@
       "name": "Wolfspeed",
       "region": "US",
       "tier": "priority",
-      "items": 0,
-      "news": 0,
+      "items": 1,
+      "news": 1,
       "papers": 0,
       "official": 0,
       "by_device": {
         "GaN": 0,
-        "SiC": 0,
+        "SiC": 1,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": ""
+      "last_date": "2026-12-02"
     }
   },
   "counts": {
-    "GaN": 37,
-    "SiC": 35,
-    "IGBT": 62,
-    "SJ MOSFET": 21,
+    "GaN": 39,
+    "SiC": 36,
+    "IGBT": 61,
+    "SJ MOSFET": 17,
     "SGT": 2
   },
   "errors": [
+    "AI summary failure: Invalid/short JSON",
     "AI summary failure: Invalid/short JSON",
     "AI summary failure: Invalid/short JSON"
   ],
@@ -7327,16 +7254,17 @@
     "enabled": true,
     "model": "gpt-4.1-mini",
     "calls": 12,
-    "successes": 10,
-    "failures": 2,
+    "successes": 9,
+    "failures": 3,
     "failure_reasons": {
-      "Invalid/short JSON": 2
+      "Invalid/short JSON": 3
     },
-    "cache_hits": 24,
-    "input_tokens": 5403,
-    "output_tokens": 2530,
-    "estimated_cost_usd": 0.006209,
+    "cache_hits": 28,
+    "input_tokens": 4979,
+    "output_tokens": 2458,
+    "estimated_cost_usd": 0.005924,
     "errors": [
+      "AI summary failure: Invalid/short JSON",
       "AI summary failure: Invalid/short JSON",
       "AI summary failure: Invalid/short JSON"
     ],
