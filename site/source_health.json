@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-06T21:37:40.775357+00:00",
+  "snapshot_generated_at": "2026-12-13T21:52:34.291381+00:00",
   "validation_status": "passed_with_warnings",
   "structural_integrity": "passed",
   "scientific_verification": "not_independently_verified",
@@ -55,9 +55,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 28,
+      "published_papers": 29,
       "fresh_papers": 24,
-      "reused_papers": 4,
+      "reused_papers": 5,
       "result_state": "searched_with_results"
     },
     "IGBT": {
@@ -93,7 +93,7 @@
       "successful": 4,
       "failed": 0,
       "skipped": 0,
-      "accepted_candidates": 15,
+      "accepted_candidates": 16,
       "search_state": "searched",
       "providers": {
         "Crossref": {
@@ -109,8 +109,8 @@
           "skipped": 0
         }
       },
-      "published_papers": 16,
-      "fresh_papers": 13,
+      "published_papers": 17,
+      "fresh_papers": 14,
       "reused_papers": 3,
       "result_state": "searched_with_results"
     },
@@ -142,42 +142,42 @@
       "result_state": "searched_with_results"
     }
   },
-  "records": 155,
+  "records": 167,
   "counts_by_kind": {
     "official": 7,
-    "paper": 132,
-    "news": 16
+    "paper": 134,
+    "news": 26
   },
   "source_evidence_tiers": {
     "manufacturer_statement": 7,
-    "journal_metadata": 132,
-    "news_index": 16
+    "journal_metadata": 134,
+    "news_index": 26
   },
   "relevance": {
-    "높음": 27,
-    "보통": 86,
-    "낮음": 42,
+    "높음": 28,
+    "보통": 94,
+    "낮음": 45,
     "미분류": 0
   },
   "category_counts": {
     "GaN": {
-      "news": 7,
+      "news": 5,
       "paper": 29,
       "official": 3
     },
     "SiC": {
-      "news": 6,
-      "paper": 28,
+      "news": 17,
+      "paper": 29,
       "official": 2
     },
     "IGBT": {
-      "news": 3,
+      "news": 4,
       "paper": 57,
       "official": 1
     },
     "SJ MOSFET": {
       "news": 0,
-      "paper": 16,
+      "paper": 17,
       "official": 1
     },
     "SGT": {
@@ -186,12 +186,13 @@
       "official": 0
     }
   },
-  "reused_metadata": 46,
+  "reused_metadata": 47,
   "benchmark": {
     "products": 22,
     "datasheet_table_verified": 1
   },
   "archived_weeks": [
+    "2026-W51",
     "2026-W50",
     "2026-W49",
     "2026-W48",
@@ -199,12 +200,13 @@
     "2026-W46"
   ],
   "files_sha256": {
-    "data.json": "62cb7a6d7e2c7470ab801b93fdfbc6604be6bb663bf47d146f71573c788f9ca7",
-    "reports/index.json": "158d4be2425167b1cdbd78a79235e7a312a2a7d631d4f143a41af4b102c1b869",
+    "data.json": "afaab9b7e88376c2d99dad7fad7a99366aebdacdabda76af9ab7e54f13824f77",
+    "reports/index.json": "04a614578c592896e7522be50cd4766bf706a4f8987de420e36f053dc4f85f34",
     "benchmark.json": "3172e6ec3fe49961f694380957e5435b0ea26a7cea53aee03b482eee2d24ce4f",
     "financials.json": "8bb8a588b0375f02beda3e4783fb2d10adcd5497201296b41a49f2c0b36d44b7"
   },
   "archives_sha256": {
+    "reports/2026-W51.json": "2f326a305480c177dac8fae60ec5dd199ca03f4d2d9df8813cf8bc7f45eb45fb",
     "reports/2026-W50.json": "fb784796523ab218c282f6b201f37acd39866beafe5d45161270b53dd6966c10",
     "reports/2026-W49.json": "66c4ee2b6d9c4d0c6f6b2b85b3ed042e37840dc369a4a9ca5e86f53c02272af8",
     "reports/2026-W48.json": "5229e352720ecfef3c0fad70bf7e07986340f72e8dd7c541300489e7e29288b3",
@@ -212,10 +214,10 @@
     "reports/2026-W46.json": "5b7dae1590cbde6d16104d583a39854f9e3a5b5503e4bb28adf30b77c7469e8d"
   },
   "warnings": [
-    "collection/AI warnings reported: 3",
+    "collection/AI warnings reported: 4",
     "benchmark: 1/22 datasheet-table verified",
-    "46 paper metadata items reused from prior successful collection",
-    "news technical-keyword relevance low: 16 items; not a credibility rating"
+    "47 paper metadata items reused from prior successful collection",
+    "news technical-keyword relevance low: 19 items; not a credibility rating"
   ],
   "errors": [],
   "interpretation": "Integrity checks verify published metadata consistency only; manufacturer statements, journal metadata, news-index titles and AI summaries are not independently validated scientific claims."

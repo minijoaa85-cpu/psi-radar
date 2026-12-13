@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "2.1",
-  "generated_at": "2026-12-06T21:37:40.775357+00:00",
+  "generated_at": "2026-12-13T21:52:34.291381+00:00",
   "benchmark_reviewed_on": "2026-11-12",
   "categories": [
     {
@@ -88,20 +88,8 @@
       ],
       "articles": [
         {
-          "title": "Selective Gate Pad Dielectric Engineering for Low-Leakage p-GaN Enhancement-Mode HEMTs on Engineered Substrates",
-          "date": "2026-12-02",
-          "source": "ECS Journal of Solid State Science and Technology",
-          "url": "https://doi.org/10.1149/2162-8777/aec98c",
-          "source_level": "research",
-          "summary": "공개 논문 메타데이터를 확인했습니다. 실험 결과와 데이터는 원문에서 검토해야 합니다.",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "metadata_only"
-        },
-        {
           "title": "200V p-GaN HEMTs의 문턱전압 불안정성에 대한 바이어스 조건별 조사",
-          "date": "2026-11-27",
+          "date": "2026-12-01",
           "source": "Semiconductor Science and Technology",
           "url": "https://doi.org/10.1088/1361-6641/aec784",
           "source_level": "research",
@@ -112,101 +100,85 @@
           "evidence_status": "metadata_only"
         },
         {
-          "title": "미쓰비시 전기, 레이더 시스템용 고주파 GaN 증폭기 출시",
-          "date": "2026-12-04",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXVVeV95bDBWNzBkdmgxcXhrS2txSEQzN1NwcGRZQWNIY2xjazFJcE9OZUZrbkJrTzFZd2t6WW12WGwxUDVROENkbmVMejFOQ1ZnUWVyXzJYcWRNV3dZWWhNbS1qdTJSZ0IzdlhEdjU0SlBJTHZ3WDZrenlEWmRZNFlySWxjWnlhUVlEV0RMRmxPV3NlcVM4a19Sb0FYbmM?oc=5",
+          "title": "엔지니어드 기판 기반 저누설 p-GaN E-mode HEMT를 위한 선택적 게이트 패드 유전체 공학",
+          "date": "2026-12-01",
+          "source": "ECS Journal of Solid State Science and Technology",
+          "url": "https://doi.org/10.1149/2162-8777/aec98c",
+          "source_level": "research",
+          "summary": "공개 논문 메타데이터를 확인했습니다. 실험 결과와 데이터는 원문에서 검토해야 합니다.",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "metadata_only"
+        },
+        {
+          "title": "Power Integrations: GaN 기회는 여전히 가격을 정당화해야 한다",
+          "date": "2026-12-11",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdW9qOHhRbW1VYkhoZ0FYdHFRcndPanJuMFIzYk9JMnN4WGZqM2xnVTgyRW5neFlRS3ZScXVaZ0tfOVR6UFJERDNxbXM1WmFDOXRhSmpMRTdFZHpEbVJ4Wko3RUxkUDcwRzd6dmlwNnk3MEZYYXFXS3V3LWFBcTMxLXZvbldDSXhVZkFOdXJobGlnejZ5bGN6b2ZqZlM1SkFsT1RnRWJ6blFYWWs?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: 미쓰비시 전기, 레이더 시스템용 고주파 GaN 증폭기 출시",
+          "summary": "제목 기준: Power Integrations: GaN 기회는 여전히 가격을 정당화해야 한다",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "USI, PCB 내장형 SiC 및 GaN 장치용 프리몰드 전력 플랫폼 개발",
+          "date": "2026-12-10",
+          "source": "EE Times Asia",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjZCWnIySFNNQWJyZmNyaF9ZY3I0S2VkdV9SQWtBZ1dtYng5bmRpQVhUMXZLZm1TSXF5bWJqQ0dfYk5hOXQyTVlKZUZKWURtakRUYks5VjcxRkRQellzVVRQYzRsNnpNVEd5VWJLTEtVZ2J6WWk3bHhQSU5zMXRNdWg1WnAwSjFYU00yTjd0dWFka290bTFhZDdhNHZsLTg?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: USI, PCB 내장형 SiC 및 GaN 장치용 프리몰드 전력 플랫폼 개발",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Alpha and Omega Semiconductor의 AI PSU용 실리콘 카바이드(SiC) MOSFET 및 GaN FET",
+          "date": "2026-12-09",
+          "source": "EE Times",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOG5aRVBSV3RnMlJNcU1zdmhZWlVXLU5LaTdvbnpBMXpJZ1FNVUhIRnpLbkpBbEt3N1didW1FaFhIeGdyU2RIcUx3Q0tYTXhSVnRUQVYtVVZQMUY5UzF4Mnc1QTdTOGwzcWhfeWFia044VnpCUE5vRE9yMkFjVTZzdHhSSXZOTFotNWN3T1NrSmh0aERNQjFOcEtYXzZhTDVZS1h4T0RBLVJYQkZsRmRSeE1oY3VfNG95QmU0NQ?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Alpha and Omega Semiconductor의 AI PSU용 실리콘 카바이드(SiC) MOSFET 및 GaN FET",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "AIXTRON, Renesas의 GaN 확장 지원 위해 G10-GaN 클러스터 제공",
+          "date": "2026-12-08",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY3F0TkhMYWRaRS0zZ2JnbXVwOFhzTmhCZGx1cGVqbVNsaHBESTNCd2xQVUVKQU1HN3NSOXFnaWcyR2hLOHF3QjlsUml3eGpxbl9YeXBvZ0R3MkdDOFF0MEY4eUpQWjZ3aGt2YXo4b1VhMVF4ZlJpLVVSbUhpbEcxN1JoNG5HVGJRT2YtZlg2RDZPME5KVlJOSHV3czJiTHBUdkF6ZzBQTWxzelpTa3kxZDhnUXlQWmQ3YmtPNjRrQ3hrUk1kYlcza1BNM0k4MkJzaUVUUEIxR2FrTGdyaTFnVHZOUGRfSHFMUEE?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: AIXTRON, Renesas의 GaN 확장 지원 위해 G10-GaN 클러스터 제공",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "미쓰비시 전기, GaN 레이더 증폭기 샘플 출하",
+          "date": "2026-12-08",
+          "source": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlVWa2VVbjJ3Ml9UR2NCeGlYRW9Ebm4wOEpRX3BOMFZiMEFtdnRERTJwbVcxdWJ5dDlseXFFdHBjaWFoZlJtU05XdkJtLTVhX1g1ZTRZRHJIZjU1ZkFWMWVlVnpNLWxZNV91M3k5M2pxVjhsX0JSUm1yTjNaOTJwdTNza2YyWWwwTFNrLTNtUQ?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: 미쓰비시 전기, GaN 레이더 증폭기 샘플 출하",
           "topic_ids": [],
           "companies": [
             "mitsubishi"
-          ],
-          "change_candidate": true,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "HEMT: 고전자이동도 트랜지스터 작동 원리 (2DEG, GaN) - CASRAI",
-          "date": "2026-12-04",
-          "source": "CASRAI",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE04cHBwV3Z1U0FBS2l0Q0xtcWt2Y1o2OEg3RVFXYVVEb2dPTXBIU3hIR2dydUhpX2kwVGhBcG1IUVVOdG5E?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: HEMT: 고전자이동도 트랜지스터 작동 원리 (2DEG, GaN) - CASRAI",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "미쓰비시전기, 200W S-밴드 및 20W L/S-밴드 GaN 레이더 증폭기 샘플 출하",
-          "date": "2026-12-04",
-          "source": "EEHerald",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2dUel9VbF9Cb0plTEV2UWZ5cFhzZ01JX2ljX3lrRE94ZVVBY0gtNlRhX0JvcnU3UmluOWFtUkVQUE9FMG5NdUFmTHZPeVRSajRhU2czOUxfUk4xTDZIM2NCNkJIaGdpam56bjNhOU5oRnNTejFIV2d4cmxrTHdDc3pxRi1XSklvZUhtOEtVR1J2NG5rdnFMLThFbUJxd24zZ2hIbnFibkw5U25D?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: 미쓰비시전기, 200W S-밴드 및 20W L/S-밴드 GaN 레이더 증폭기 샘플 출하",
-          "topic_ids": [],
-          "companies": [
-            "mitsubishi"
-          ],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "Nexperia GANC050: MOSFET 호환 게이트를 갖춘 650V GaN 트랜지스터",
-          "date": "2026-12-03",
-          "source": "Foro3D",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzRpc2ZiMkhyNEl2OGJoSmxVLTFZNmxkZ0d0YWw5cE1VSlhOc0NtREl4eG45cTZ3VHI3U2tXcFJIcllGcTRYblZCQ3Q5UzZua2RSdERVbzdPaUhteld4OFFLRVRDZXUyRHRObU1hUWh0RWUzUmZuSThRQzZ6VWZidzIzdjhDUGdDUF9UWk5vRkdlM1FsQTU0SlVTbjkxSkhJSnM1MllzV0U1b0hqY1VYdldB?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: Nexperia GANC050: MOSFET 호환 게이트를 갖춘 650V GaN 트랜지스터",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "2027년 주요 GaN 및 GaAs 반도체 제조사: 고객, 5G 프로젝트 및 AI 칩 투자",
-          "date": "2026-12-03",
-          "source": "TelecomLead",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQmVCMjMxWkptU2xNTjhWUDNtdzBVbFptR3FKeXpKcjhhRlQ3SXZLd1AtYVg5YUZOanc4V1pnQUtuTEhRcmVkOTdZVWoyWTktWXNUdFFVZTVYZzY5RmQ2Vm92dHV0Skx4Yy1tNzlWY3BtQURrSGI0OXh0dlgtenMzQS1KTWk5VVVRc1ZCdkVhaGItaWdwdTBjMTFUdHhKYVhBYjJIUWhOb1ZEWEdfZlZ5THh5Q044SUhGamU0eXY0WGMzWVduYlZFTk9vUVVsZDRKRVNJdmpKN2VCNEnSAeMBQVVfeXFMT3JFX09fU1R4d1dDNU9ROGFkNk14STdVTklzZU10OXh2cm1zRGFCSktFQ3dyMElNMkIxWGllVld2WThRQm9vOU9zbmlVWUduOGxrZF9qNWFlc3RSaThEcHVuX1A5WjRFR2pObkpEMnhSdllJSHpFazV0Vm5NQkFMb1EtWkVzR2hVeUJfRV9mMUtuYzIwQzRDWm92ZWF1c2ZtTzR4dWhyREFoMkRjLVZNLXRoZnZEQTZBZGdZdEk4MHhPZlNWdS16c3Q2NDVzSmtuUVN0dTJoUWhpLXVta1FMN0FRLXM?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: 2027년 주요 GaN 및 GaAs 반도체 제조사: 고객, 5G 프로젝트 및 AI 칩 투자",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "Tech Forum 2027: SiC와 GaN이 92% 데이터 센터 효율 목표로 800V HVDC 부상",
-          "date": "2026-12-02",
-          "source": "digitimes",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdTAzYUFhU0gzVlpFcUM5b1NUYXQ0SjAyX0tJN0pNcEYzeHM0ZDlxYkcwTkpvVUF1V2ZMUDlyYTd5Uld4RjRGVnkxT0w3cHJ3VUY2RDEzXzFaS21sb1ppdWtmb1kwN3dERmF6MXhpNkRKRnZaeGRCa1ZPMkpLMTNTNTViR0FEdUM0NGtxcHFXZw?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: Tech Forum 2027: SiC와 GaN이 92% 데이터 센터 효율 목표로 800V HVDC 부상",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "로옴, GaN 고주파 스위칭용 TP-PFC 컨트롤러 IC 개발",
-          "date": "2026-11-19",
-          "source": "GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUWlZelBnTnhSbGpiTVFJcC1RZ1lNNWd4Qkh4UnZLQVhvTEFHYllSS3FTQTFCV2Q3ekI2UTNneVR2akdHb2VWM2tmaTRBV2lnLUZIWXV5MUJpYW80LWUzUUc2NVlzXzh5NVlfSWctXzhDcVVROHNXcUhzd3FyZ2ZSNEpwci1YZHBfd3ZIUnVpMy1vVEJ6WGR1bUtLWFh2VmtmUExQTVFnaTFwbWY1WDFySWd0bFpQSzB1aDhsbzhXcmVLQ1JjMGRWV242SEFMel9ERFI5bjRB?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: 로옴, GaN 고주파 스위칭용 TP-PFC 컨트롤러 IC 개발",
-          "topic_ids": [],
-          "companies": [
-            "rohm"
           ],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         }
       ],
-      "article_count_sample": 9,
+      "article_count_sample": 7,
       "source_counts_sample": {
         "official": 0,
         "research": 2,
-        "news": 7
+        "news": 5
       },
       "products": [
         {
@@ -721,12 +693,6 @@
         {
           "id": "mitsubishi",
           "name": "Mitsubishi Electric",
-          "mention_count_sample": 2,
-          "official_count_sample": 0
-        },
-        {
-          "id": "rohm",
-          "name": "ROHM",
           "mention_count_sample": 1,
           "official_count_sample": 0
         }
@@ -761,6 +727,14 @@
           "complete_week": true,
           "week_to_date": "2026-12-06",
           "category_sample_count": 7,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W50",
+          "complete_week": true,
+          "week_to_date": "2026-12-13",
+          "category_sample_count": 5,
           "topic_title_matches": 0,
           "topic_official_matches": 0
         }
@@ -915,91 +889,133 @@
           "evidence_status": "metadata_only"
         },
         {
-          "title": "Wolfspeed launches premium 200mm SiC substrates as shares rise - scanx.trade",
-          "date": "2026-12-02",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ1lra0FLaGJ2Zk8zUlRwT09uc05TTHkxZmptX3BuZWJRMkVaVUVuc1VWR1N4djRWUHE5QTNkOGVBN3ZWRkZvSV80Z2pvWEhZaFNmRlFvSjlxczhjakJhNFQ4UDgyRUsyQWJLZVRGd0Z6Z3NJX08wMDlRVXJ2RHdsU3dWYXpySTFOY0E4a0tRY21udkQ2V2JDYnJ6R1BmQm5nZnQ3bTVJejctR3RrYUJoMkY3S1dHQmM?oc=5",
+          "title": "Aratas expands high load voltage SiC MOSFET relay family with two new additions - Engineer Live",
+          "date": "2026-12-09",
+          "source": "Engineer Live",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjFoVXc0Y2pMM3ptSVdNRHJqUV93YlpFSmx2Q3FiNHU4TW9yRzVmc2hkN1E5aTJoTXRmOG5wRWEtV0xXbnBjQy1wWGRVNFlxVWd0aDluRTlPbHZyVFUwckdpNTBmbmxrQVZzTmxvcEliYl96T2cxcWlZdWFaUW4waGVtc1dQbVZKZDhJd1FYYU94d2hvTTNLNEpJMlhIVnEzZ0tNcFBLOVE?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Wolfspeed launches premium 200mm SiC substrates as shares rise - scanx.trade",
+          "summary": "제목 기준: Aratas expands high load voltage SiC MOSFET relay family with two new additions - Engineer Live",
           "topic_ids": [],
-          "companies": [
-            "wolfspeed"
-          ],
+          "companies": [],
           "change_candidate": true,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Sumitomo Metal Mining Confirms Up to 11% Reduction in Power Loss in Power Semiconductor Using SiCkrest Bonded SiC Substrate - markets.businessinsider.com",
-          "date": "2026-12-01",
-          "source": "markets.businessinsider.com",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaUNxeEJkM05WWFhZVDRUSW02d0VZbk1hRFNOMUp5VE1ETUotTGhZdzkzVmdtdXBBLUtVRHhIRWNBWkc0aThBT1FtTEwwbEItQ0dQbkZwSDZFUm1SS094ZDI5d1RGMTdudUZ2WjlicnQ4YWtpXzlvOXh1QTYyUm50M2x3cnhkSVlmaHQtUzFPNmFITkFKVUEyY1BwZm5nSHZ5MThoaE5jV3F6N1dJTkNOaWVIMXg0b3Y2dS1LaU9jLWxwSUZiOWJtZl9wWkpoQ0FubzNxSlV2Q1JFUklMdldZYmNjU1FCM3BxUjc1NUhfOGlTQUpPT1ljTGljbEg3blZVd0Y2aXBRNHYtUEp0MlE?oc=5",
+          "title": "Silicon Carbide Semiconductor Market Forecast to Reach US$4.57 - openPR.com",
+          "date": "2026-12-13",
+          "source": "openPR.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmM2ekxMRWxqajNHQ003TkJkYjA2d1NQZ0J3anFpQTEyVTdYazBtMFc5UnhweXZGeWkzUlR2d1paa0FtNHdPZFl5eVQ4d2ltdUVfenozMExhN2EtOE52WllZUG9vN0Qwa0xIaEN3ZWJqQmtTemlnYzB2WE43M29fM3V0RlIwcjE4RGVnUVZ6eDJSSVpzMmgwc1NCaFFsOXM?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Sumitomo Metal Mining Confirms Up to 11% Reduction in Power Loss in Power Semiconductor Using SiCkrest Bonded SiC Substrate - markets.businessinsider.com",
+          "summary": "제목 기준: Silicon Carbide Semiconductor Market Forecast to Reach US$4.57 - openPR.com",
           "topic_ids": [],
           "companies": [],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "니덱 모빌리티, 하이브리드 차량 DC-DC 컨버터에 onsemi SiC JFET 채택",
-          "date": "2026-12-01",
-          "source": "Charged EVs",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTElWSE5iMlhwMzRQN0lmLWRLUl9RZkdHRkw1b2ZEOEtTWjF3bmJmT21XOTZLZm1TQTBaN3FzdGhQUXItRkJaeXdwSnh3UUlaa2ozaWg1M0UtWk90ZnpMdXotWGNaRkhYWlJoWjhtWVM3dDdDTG9TWWJnb0h3WDNoUzhqYXRMSWo1VmlQN01fNDVia1BWakYwU2NPcmtCVWZHYy1FSm9CbWpPVVN5?oc=5",
+          "title": "CUMI와 인피니언, 인도에 1억 4,100만 달러 규모의 실리콘 카바이드 웨이퍼 공장 계획",
+          "date": "2026-12-11",
+          "source": "New Electronics",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFFuQ1RrZzZuY1lSMXFJUFAybVRWbW05S0EtWHB1N3BIQlFiTmYzYWdkNlZORUQ3WGNRdVN0X2N6NE1fMVhJLUJwUUhWNlRfS2F5dUQzbGlVa21jXzFXM3NWQlBGWGFhNXZHTExqRU5VQzVPWGp3bThoQ2ZlLTE4QTFaR201Mmh4MXd3TUxOTlZJNjY0THdrNGRiQ190N25CMWhTQXR3OFNjdFNJbExFMUotbC1pNjdGWVVpRg?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: 니덱 모빌리티, 하이브리드 차량 DC-DC 컨버터에 onsemi SiC JFET 채택",
+          "summary": "제목 기준: CUMI와 인피니언, 인도에 1억 4,100만 달러 규모의 실리콘 카바이드 웨이퍼 공장 계획",
           "topic_ids": [],
           "companies": [
-            "onsemi"
+            "infineon"
           ],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "The Science Behind SiC-Based Chargers: Why They are 10 Years Ahead of Time - EVreporter",
-          "date": "2026-11-30",
-          "source": "EVreporter",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmRkTk94eVc3R3JOWjhnR0Rxdjd4bXNGaUVQR1ZrUVBvcElJVWh3SlhTX05HMHVnTjZ2aHlnTHlLMkRSREdkNEtLckpTZEh5M0RyWmhnSDluZ0dZOXdDRzViOFl0R3hsNTJTVnFsclFybVU4bElGWm4tQVhOb3ZsdHZac3lUQ1NaaTdBVUNhU1NOTzU5UzdwaTN4ZU93Zw?oc=5",
+          "title": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
+          "date": "2026-12-11",
+          "source": "Bisinfotech",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3VhbFFYX1lyand4VXlvaEFwV1Q3X3BKUGVKQ3Vscm1xWmQ3V2ltaGZXbk81ajNNSng4cFZ0dHYwM2NCUVZNbTV0cmJUTjdOMXpEODRvRTBLeUxQOFMyUXEwM0hvODVRNXlBaGpwMVV6M1p4SGFRODRLaXhhZjQyNDh2UTdDU0NWOFdXSTFpZFRFU3ktWW9BWk4xcENJaG9mb0VRcFEtRUFOanpfRTBZRGFFLTNzcWU2TTY4M2tpMUdhUElZYUhsbFcxY3JmZi1LZzNYNGdybmZTSE0yUnRXN25tSmEydw?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: The Science Behind SiC-Based Chargers: Why They are 10 Years Ahead of Time - EVreporter",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "Nidec Mobility Picks onsemi SiC JFET for EV Converters - Wisevoter",
-          "date": "2026-11-30",
-          "source": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHFqM0VGNEFCTk1lbVNLV1Jad2dMdVJVVkRRd1VuQmY3ODVBNm1uQXJLZVg3aW9IcVBBZ3FnS2s4WFVPbGg4WFpHc2dCRkMzdVNHTDJ0c1o5NDBiOGh5dWRka0FWcGVKWGVoX2JuMzd4UTNlY2FMczR0amF1NU9JUFlhdTk4eGxXYU9FRnNNUnM?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: Nidec Mobility Picks onsemi SiC JFET for EV Converters - Wisevoter",
+          "summary": "제목 기준: India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
           "topic_ids": [],
           "companies": [
-            "onsemi"
+            "infineon"
           ],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Toshiba Integrated Diode into SiC MOSFET - Power TechStream Blog - TechInsights",
-          "date": "2026-11-25",
-          "source": "TechInsights",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjgxRjhaTG4tQWo0TGVzYzBIRzV1eGVLS2FKZERwSFBRT2F1cUQxYVMzTkVDdF92LUxfYkI1WW1sTWxJdjZrMW5aTVBWNFJXaURFVWRiTy11MENVVXdNZEV3QTNhSTFUb1lmaVBMV0Qzc0h5bDhrTW4tZktsaW1IV202LXVqTEJhU2h2M2NQYWJrNDJvanc?oc=5",
+          "title": "CUMI partners with Infineon to manufacture silicon carbide (SiC) substrate wafers for compound semiconductors in India - Electronics Media",
+          "date": "2026-12-11",
+          "source": "Electronics Media",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjR0NTVyRURZQ2pXTHhYRUhVZDVtQXZCLVJpcjZRS29tM2RrcVBBWnlXRkYyMDZFUmFYYUVSeUZCODhrRTJfdEE4Q3VNNGVBUEpyS1ZVVWtUeU94NkRpT1F4NUVrNlY2azY4anlXNHMwc3R4TE41WlVlWE1qWGp3azh0YVFrMU4tNmZKYzRTVUtjRTBw?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Toshiba Integrated Diode into SiC MOSFET - Power TechStream Blog - TechInsights",
+          "summary": "제목 기준: CUMI partners with Infineon to manufacture silicon carbide (SiC) substrate wafers for compound semiconductors in India - Electronics Media",
           "topic_ids": [],
           "companies": [
-            "toshiba"
+            "infineon"
+          ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "CUMI and Infineon partner to establish silicon carbide wafer facility in India - Manufacturing Today India",
+          "date": "2026-12-11",
+          "source": "Manufacturing Today India",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CT0lqX0ZYQXdBOTJEQWFDSVZpOW9ZdGlnYW41ZWtiLW1XOHRFaDAwelpEVDRidmM5S0dWVFlyQzFCbkFvbWQ1RWp0LVpQWktEN0ZmVFVoSWNQZU9oMkZuYWtjdzBwMkdMdXY2bHVEcVp5MlE?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: CUMI and Infineon partner to establish silicon carbide wafer facility in India - Manufacturing Today India",
+          "topic_ids": [],
+          "companies": [
+            "infineon"
+          ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Infineon and CUMI plan $141 million silicon carbide wafer plant in India - MLQ.ai",
+          "date": "2026-12-11",
+          "source": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM20xUzA2MV82T3E0R2JLVGllNlc4YnFFcTVlaFRkMGdlOUpOSWdQcWNMaXh6ODdtclBXV3kycFVieDdoLVBvVjVIRzFGdk1saHl4MEtVU0Q4UUx3S1p5RGlMdGJGT1h6ckR2ZHRCaHZUZVMyR1llM2E2ODU1YWN0OTg1NW91QmZaNHoxcEZLbl9TZElVXzlN?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Infineon and CUMI plan $141 million silicon carbide wafer plant in India - MLQ.ai",
+          "topic_ids": [],
+          "companies": [
+            "infineon"
+          ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "CUMI Partners with Infineon to Manufacture Silicon Carbide Substrate Wafers for Compound Semiconductors in India - TheWire.in",
+          "date": "2026-12-11",
+          "source": "TheWire.in",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU0RjZGVKVGNmZlZseFkyLXZtNXN0eVJ1dC1ld2JhN1JHbTF2VHpPTGh0M3E5ZTZaTklMcGxFbU54aUNzY0l5ZkZDQlBtbUFkV3Exb0txd2RVODVnM3pTRDNvaXQwaWJZSVgtam9vSXJWeTVpTWtBZG5aWUJPaFRnRUdHUmZEVG9XdFkzOFc3Vk9FeDFPUjcwZXQtaURUOG5pejZVUEN3c0UxdHNwSktFbThsT042aHhtV3MwNGk0QnV1ZFNCcFRIMEhHenRUQzFFbW00VVdGMS04eHoyY1czLW5fVTUzM2RvcnpwdEZjb1VqV2ROLVNwS3Q0aTdNVF9mazVpazJ30gGGAkFVX3lxTFBTRGNkZUpUY2ZmVmx4WTItdm01c3R5UnV0LWV3YmE3UkdtMXZUek9MaHQzcTllNlpOSUxwbEVtTnhpQ3NjSXlmRkNCUG1tQWRXcTFvS3F3ZFU4NWczelNEM29pdDBpYllJWC1qb29JclZ5NWlNa0FkblpZQk9oVGdFR0dSZkRUb1d0WTM4VzdWT0V4MU9SNzBldC1pRFQ4bml6NlVQQ3dzRTF0c3BKS0VtOGxPTjZoeG1XczA0aTRCdXVkU0JwVEgwSEd6dFRDMUVtbTRVV0YxLTh4ejJjVzMtbl9VNTMzZG9yenB0RmNvVWpXZE4tU3BLdDRpN01UX2ZrNWlrMnc?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: CUMI Partners with Infineon to Manufacture Silicon Carbide Substrate Wafers for Compound Semiconductors in India - TheWire.in",
+          "topic_ids": [],
+          "companies": [
+            "infineon"
+          ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "CUMI Partners with Infineon to Establish India’s Advanced Silicon Carbide (SiC) Substrate Wafer Manufacturing Facility - ELE Times",
+          "date": "2026-12-11",
+          "source": "ELE Times",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbWd3Qi13NmFEWVc4bGhrOXlfcHZvdUlERzQtWmYyY19CaGhJd1hRcXFseXU5dnpxNlhXbkNMRFVydksySjBBNW1UcDBabHlERGtYU1FIbU9yX1hnQWdLU0ViQ2hlcDZSUEczd0NhUndwazhpTnN2N1FoeXB1V1lHeDd0Zk9tdUpmS193d1E4R0NuaHVNVWtURlFYTFZTLUVOaXlEX3Y5cmdVMHRFQkI1aXJNVjJYSUsxY0N5R3BzZ2FBMnZlRTVSazBORHhsTC1DZkpUZF9n?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: CUMI Partners with Infineon to Establish India’s Advanced Silicon Carbide (SiC) Substrate Wafer Manufacturing Facility - ELE Times",
+          "topic_ids": [],
+          "companies": [
+            "infineon"
           ],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         }
       ],
-      "article_count_sample": 9,
+      "article_count_sample": 12,
       "source_counts_sample": {
         "official": 0,
         "research": 3,
-        "news": 6
+        "news": 9
       },
       "products": [
         {
@@ -1139,21 +1155,9 @@
       ],
       "competitor_mentions": [
         {
-          "id": "onsemi",
-          "name": "onsemi",
-          "mention_count_sample": 2,
-          "official_count_sample": 0
-        },
-        {
-          "id": "toshiba",
-          "name": "Toshiba",
-          "mention_count_sample": 1,
-          "official_count_sample": 0
-        },
-        {
-          "id": "wolfspeed",
-          "name": "Wolfspeed",
-          "mention_count_sample": 1,
+          "id": "infineon",
+          "name": "Infineon",
+          "mention_count_sample": 7,
           "official_count_sample": 0
         }
       ],
@@ -1187,6 +1191,14 @@
           "complete_week": true,
           "week_to_date": "2026-12-06",
           "category_sample_count": 7,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W50",
+          "complete_week": true,
+          "week_to_date": "2026-12-13",
+          "category_sample_count": 17,
           "topic_title_matches": 0,
           "topic_official_matches": 0
         }
@@ -1330,18 +1342,6 @@
           "evidence_status": "metadata_only"
         },
         {
-          "title": "Super-Junction Insulated-Gate Bipolar Transistor with a Vertical Channel Arrangement and a Shielded Floating Charge-Carrier Accumulation Layer",
-          "date": "2026-11-07",
-          "source": "Doklady BGUIR",
-          "url": "https://doi.org/10.35596/1729-7648-2026-24-5-24-32",
-          "source_level": "research",
-          "summary": "공개 논문 메타데이터를 확인했습니다. 실험 결과와 데이터는 원문에서 검토해야 합니다.",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "metadata_only"
-        },
-        {
           "title": "IGBT Module Supplier Ranking: A Ranked Comparison for Industrial Buyers - EIN News",
           "date": "2026-12-04",
           "source": "EIN News",
@@ -1366,12 +1366,24 @@
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Chittaranjan Loco Works Orders ₹458.64 Crore Worth of IGBT-Based Propulsion Systems from MV Electrosystems and Hirect - https://smallcapspotlight.in/",
-          "date": "2026-12-02",
-          "source": "https://smallcapspotlight.in/",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSjgzX3IxN1RQXzZ4LTVHRWdtM2l0RnRsVU9XcWZ5c0dHR0tLMy0ta2VnU1NOVlhnaEY4LUJRWGQ0SzBmQ2JWSjkweFVaM0V0WExFMzhJT0k2MVc2Q1lfYlBueTE0UWlZNWVtTmFjVUJPOE5QWEdwZFVMSFVZdVByeVJSdUtOOVotN3BjaFlaVG1HSlVHYVVVdG9tTUlCZzlNNlZXTUp6ZFNoNi1YQU1IMHNJYi1xTTRTY1pkUTZjUEJzbEdWN182QWc2X3ZCTk1Nbk5HUzV3VXE3LTAwVl9XSkplUDhINk9mVDZ2YnljLXAyUQ?oc=5",
+          "title": "Insulated Gate Bipolar Transistor Market Size & Share, 2034 - Fortune Business Insights",
+          "date": "2026-11-23",
+          "source": "Fortune Business Insights",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUotbUpQUE11aFZyQUJPLWJWc1lvSlRrdl9RN1czYWRXbUhtVlI0RURHRld1NkFIdHhvOUQ5LWVsZW1NYmRhMVZXMmM1Y3JyeGJTdjZ2aTAzSmVKZnZpY0ZmTmwwMWtjZHpBd3dsSE5xdmxmLTZjMVpDVkVaVTlHUW5wQmlUSHI1ZkE?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Chittaranjan Loco Works Orders ₹458.64 Crore Worth of IGBT-Based Propulsion Systems from MV Electrosystems and Hirect - https://smallcapspotlight.in/",
+          "summary": "제목 기준: Insulated Gate Bipolar Transistor Market Size & Share, 2034 - Fortune Business Insights",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "DESAT Protection | Desaturation Detection in IGBT | Gate Driver | Power Electronics - YouTube",
+          "date": "2026-11-20",
+          "source": "YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Y0ZTRkRsWjBHTk53ZlNNdVN1dHJRTWs1RWxZU0EwTkUwOEFwVE9Xanh6ZHFJbmU3d1BseV9Wc3E0TnlfanFLSGtpZG8wZ1Z5eHdhT1FyWmlFaldK?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: DESAT Protection | Desaturation Detection in IGBT | Gate Driver | Power Electronics - YouTube",
           "topic_ids": [],
           "companies": [],
           "change_candidate": false,
@@ -1381,8 +1393,8 @@
       "article_count_sample": 5,
       "source_counts_sample": {
         "official": 0,
-        "research": 2,
-        "news": 3
+        "research": 1,
+        "news": 4
       },
       "products": [
         {
@@ -1553,6 +1565,14 @@
           "category_sample_count": 4,
           "topic_title_matches": 0,
           "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W50",
+          "complete_week": true,
+          "week_to_date": "2026-12-13",
+          "category_sample_count": 0,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
         }
       ],
       "datasheet_table_verified_count": 0,
@@ -1589,6 +1609,14 @@
               "confidence": "title_keyword_match"
             },
             {
+              "title": "Dual-Metric Prediction and Specification-Constrained Inverse Design of Silicon Superjunction VDMOS Using a Physics-Aided Ensemble Surrogate",
+              "date": "2026-12-08",
+              "source": "Micromachines",
+              "url": "https://doi.org/10.3390/mi17121423",
+              "kind": "paper_metadata",
+              "confidence": "title_keyword_match"
+            },
+            {
               "title": "슈퍼정션 소자의 출력 커패시턴스 히스테리시스의 물리적 기원과 완화 방안",
               "date": "2026-11-01",
               "source": "Semiconductor Science and Technology",
@@ -1609,14 +1637,6 @@
               "date": "2026-09-01",
               "source": "IEEE Transactions on Electron Devices",
               "url": "https://doi.org/10.1109/ted.2026.3718884",
-              "kind": "paper_metadata",
-              "confidence": "title_keyword_match"
-            },
-            {
-              "title": "4H–SiC superjunction MOSFET with N-PolySi/N–SiC heterojunction for low reverse conduction voltage",
-              "date": "2026-09-01",
-              "source": "Micro and Nanostructures",
-              "url": "https://doi.org/10.1016/j.micrna.2026.208758",
               "kind": "paper_metadata",
               "confidence": "title_keyword_match"
             }
@@ -1664,11 +1684,26 @@
           "evidence": []
         }
       ],
-      "articles": [],
-      "article_count_sample": 0,
+      "articles": [
+        {
+          "title": "Dual-Metric Prediction and Specification-Constrained Inverse Design of Silicon Superjunction VDMOS Using a Physics-Aided Ensemble Surrogate",
+          "date": "2026-12-08",
+          "source": "Micromachines",
+          "url": "https://doi.org/10.3390/mi17121423",
+          "source_level": "research",
+          "summary": "공개 논문 메타데이터를 확인했습니다. 실험 결과와 데이터는 원문에서 검토해야 합니다.",
+          "topic_ids": [
+            "sj-pillar"
+          ],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "metadata_only"
+        }
+      ],
+      "article_count_sample": 1,
       "source_counts_sample": {
         "official": 0,
-        "research": 0,
+        "research": 1,
         "news": 0
       },
       "products": [
@@ -1749,6 +1784,14 @@
           "week_to_date": "2026-12-06",
           "category_sample_count": 0,
           "topic_title_matches": 0,
+          "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W50",
+          "complete_week": true,
+          "week_to_date": "2026-12-13",
+          "category_sample_count": 1,
+          "topic_title_matches": 1,
           "topic_official_matches": 0
         }
       ],
@@ -1844,6 +1887,14 @@
           "week": "2026-W49",
           "complete_week": true,
           "week_to_date": "2026-12-06",
+          "category_sample_count": 0,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W50",
+          "complete_week": true,
+          "week_to_date": "2026-12-13",
           "category_sample_count": 0,
           "topic_title_matches": 0,
           "topic_official_matches": 0

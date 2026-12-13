@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_generated_at": "2026-12-06T21:37:40.775357+00:00",
+  "source_generated_at": "2026-12-13T21:52:34.291381+00:00",
   "benchmark_reviewed_on": "2026-11-12",
   "topics": [
     {
@@ -897,6 +897,18 @@
           ]
         },
         {
+          "id": "a80330af6b80",
+          "title": "Dual-Metric Prediction and Specification-Constrained Inverse Design of Silicon Superjunction VDMOS Using a Physics-Aided Ensemble Surrogate",
+          "date": "2026-12-08",
+          "kind": "paper_metadata",
+          "publisher": "Micromachines",
+          "url": "https://doi.org/10.3390/mi17121423",
+          "confidence": "title_keyword_match",
+          "matched_terms": [
+            "superjunction"
+          ]
+        },
+        {
           "id": "c20ea9d7d2e7",
           "title": "슈퍼정션 소자의 출력 커패시턴스 히스테리시스의 물리적 기원과 완화 방안",
           "date": "2026-11-01",
@@ -988,18 +1000,6 @@
           "kind": "paper_metadata",
           "publisher": "Key Engineering Materials",
           "url": "https://doi.org/10.4028/p-xxkc5i",
-          "confidence": "title_keyword_match",
-          "matched_terms": [
-            "superjunction"
-          ]
-        },
-        {
-          "id": "97302fdedd25",
-          "title": "슈퍼정션 및 실드 게이트 기술을 적용한 1200V SiC 트렌치 MOSFET의 전력 손실 저감",
-          "date": "2026-04-01",
-          "kind": "paper_metadata",
-          "publisher": "Semiconductor Science and Technology",
-          "url": "https://doi.org/10.1088/1361-6641/ae5aca",
           "confidence": "title_keyword_match",
           "matched_terms": [
             "superjunction"
