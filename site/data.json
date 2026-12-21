@@ -1,568 +1,281 @@
 {
   "schema_version": 7,
-  "generated_at": "2026-12-13T21:52:34.291381+00:00",
-  "window_start": "2026-12-05",
-  "paper_window_start": "2026-10-29",
-  "focused_paper_window_start": "2025-12-13",
+  "generated_at": "2026-12-21T00:05:07.263770+00:00",
+  "window_start": "2026-12-13",
+  "paper_window_start": "2026-11-06",
+  "focused_paper_window_start": "2025-12-21",
   "mode": "live_metadata",
   "records": [
     {
-      "id": "3d3f55b770cc",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Silicon Carbide Semiconductor Market Forecast to Reach US$4.57 - openPR.com",
-      "date": "2026-12-13",
-      "source": "openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmM2ekxMRWxqajNHQ003TkJkYjA2d1NQZ0J3anFpQTEyVTdYazBtMFc5UnhweXZGeWkzUlR2d1paa0FtNHdPZFl5eVQ4d2ltdUVfenozMExhN2EtOE52WllZUG9vN0Qwa0xIaEN3ZWJqQmtTemlnYzB2WE43M29fM3V0RlIwcjE4RGVnUVZ6eDJSSVpzMmgwc1NCaFFsOXM?oc=5",
-      "topics": [
-        "재무·시장"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 20,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 20,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족",
-        "시장·유통 정보 포함 가능성"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "시장·시스템 적용 후보",
-      "monitoring_priority_score": 37,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "60fa8edba00e",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI and Infineon plan $141 million silicon carbide wafer facility in India - New Electronics",
-      "date": "2026-12-11",
-      "source": "New Electronics",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFFuQ1RrZzZuY1lSMXFJUFAybVRWbW05S0EtWHB1N3BIQlFiTmYzYWdkNlZORUQ3WGNRdVN0X2N6NE1fMVhJLUJwUUhWNlRfS2F5dUQzbGlVa21jXzFXM3NWQlBGWGFhNXZHTExqRU5VQzVPWGp3bThoQ2ZlLTE4QTFaR201Mmh4MXd3TUxOTlZJNjY0THdrNGRiQ190N25CMWhTQXR3OFNjdFNJbExFMUotbC1pNjdGWVVpRg?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: CUMI와 인피니언이 인도에 실리콘 카바이드 웨이퍼 생산 시설을 구축할 계획임을 알 수 있다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "title_ko": "CUMI와 인피니언, 인도에 1억 4,100만 달러 규모의 실리콘 카바이드 웨이퍼 공장 계획",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "ea3b03f637ee",
-      "kind": "news",
-      "category": "SiC",
-      "title": "India Moves Upstream: How the $141M CUMI-Infineon Silicon Carbide Wafer Manufacturing Deal Reshapes Global Power Electronics - Bisinfotech",
-      "date": "2026-12-11",
-      "source": "Bisinfotech",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQV3VhbFFYX1lyand4VXlvaEFwV1Q3X3BKUGVKQ3Vscm1xWmQ3V2ltaGZXbk81ajNNSng4cFZ0dHYwM2NCUVZNbTV0cmJUTjdOMXpEODRvRTBLeUxQOFMyUXEwM0hvODVRNXlBaGpwMVV6M1p4SGFRODRLaXhhZjQyNDh2UTdDU0NWOFdXSTFpZFRFU3ktWW9BWk4xcENJaG9mb0VRcFEtRUFOanpfRTBZRGFFLTNzcWU2TTY4M2tpMUdhUElZYUhsbFcxY3JmZi1LZzNYNGdybmZTSE0yUnRXN25tSmEydw?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "5a22176d0d3d",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI partners with Infineon to manufacture silicon carbide (SiC) substrate wafers for compound semiconductors in India - Electronics Media",
-      "date": "2026-12-11",
-      "source": "Electronics Media",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjR0NTVyRURZQ2pXTHhYRUhVZDVtQXZCLVJpcjZRS29tM2RrcVBBWnlXRkYyMDZFUmFYYUVSeUZCODhrRTJfdEE4Q3VNNGVBUEpyS1ZVVWtUeU94NkRpT1F4NUVrNlY2azY4anlXNHMwc3R4TE41WlVlWE1qWGp3azh0YVFrMU4tNmZKYzRTVUtjRTBw?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "92b8a6dca00e",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI and Infineon partner to establish silicon carbide wafer facility in India - Manufacturing Today India",
-      "date": "2026-12-11",
-      "source": "Manufacturing Today India",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CT0lqX0ZYQXdBOTJEQWFDSVZpOW9ZdGlnYW41ZWtiLW1XOHRFaDAwelpEVDRidmM5S0dWVFlyQzFCbkFvbWQ1RWp0LVpQWktEN0ZmVFVoSWNQZU9oMkZuYWtjdzBwMkdMdXY2bHVEcVp5MlE?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "e5cd22f1370a",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Infineon and CUMI plan $141 million silicon carbide wafer plant in India - MLQ.ai",
-      "date": "2026-12-11",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM20xUzA2MV82T3E0R2JLVGllNlc4YnFFcTVlaFRkMGdlOUpOSWdQcWNMaXh6ODdtclBXV3kycFVieDdoLVBvVjVIRzFGdk1saHl4MEtVU0Q4UUx3S1p5RGlMdGJGT1h6ckR2ZHRCaHZUZVMyR1llM2E2ODU1YWN0OTg1NW91QmZaNHoxcEZLbl9TZElVXzlN?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "ca3d57cc0c5a",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI Partners with Infineon to Manufacture Silicon Carbide Substrate Wafers for Compound Semiconductors in India - TheWire.in",
-      "date": "2026-12-11",
-      "source": "TheWire.in",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU0RjZGVKVGNmZlZseFkyLXZtNXN0eVJ1dC1ld2JhN1JHbTF2VHpPTGh0M3E5ZTZaTklMcGxFbU54aUNzY0l5ZkZDQlBtbUFkV3Exb0txd2RVODVnM3pTRDNvaXQwaWJZSVgtam9vSXJWeTVpTWtBZG5aWUJPaFRnRUdHUmZEVG9XdFkzOFc3Vk9FeDFPUjcwZXQtaURUOG5pejZVUEN3c0UxdHNwSktFbThsT042aHhtV3MwNGk0QnV1ZFNCcFRIMEhHenRUQzFFbW00VVdGMS04eHoyY1czLW5fVTUzM2RvcnpwdEZjb1VqV2ROLVNwS3Q0aTdNVF9mazVpazJ30gGGAkFVX3lxTFBTRGNkZUpUY2ZmVmx4WTItdm01c3R5UnV0LWV3YmE3UkdtMXZUek9MaHQzcTllNlpOSUxwbEVtTnhpQ3NjSXlmRkNCUG1tQWRXcTFvS3F3ZFU4NWczelNEM29pdDBpYllJWC1qb29JclZ5NWlNa0FkblpZQk9oVGdFR0dSZkRUb1d0WTM4VzdWT0V4MU9SNzBldC1pRFQ4bml6NlVQQ3dzRTF0c3BKS0VtOGxPTjZoeG1XczA0aTRCdXVkU0JwVEgwSEd6dFRDMUVtbTRVV0YxLTh4ejJjVzMtbl9VNTMzZG9yenB0RmNvVWpXZE4tU3BLdDRpN01UX2ZrNWlrMnc?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
-      "id": "9640b2018a9b",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI Partners with Infineon to Establish India’s Advanced Silicon Carbide (SiC) Substrate Wafer Manufacturing Facility - ELE Times",
-      "date": "2026-12-11",
-      "source": "ELE Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbWd3Qi13NmFEWVc4bGhrOXlfcHZvdUlERzQtWmYyY19CaGhJd1hRcXFseXU5dnpxNlhXbkNMRFVydksySjBBNW1UcDBabHlERGtYU1FIbU9yX1hnQWdLU0ViQ2hlcDZSUEczd0NhUndwazhpTnN2N1FoeXB1V1lHeDd0Zk9tdUpmS193d1E4R0NuaHVNVWtURlFYTFZTLUVOaXlEX3Y5cmdVMHRFQkI1aXJNVjJYSUsxY0N5R3BzZ2FBMnZlRTVSazBORHhsTC1DZkpUZF9n?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
-      "summary_status": "뉴스 색인·원문 검증 전",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "relevance_score": 51,
-      "relevance_level": "보통",
-      "technical_relevance_score": 51,
-      "technical_relevance_level": "보통",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "소자·공정 연구 후보",
-      "monitoring_priority_score": 53,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
-    },
-    {
-      "id": "51bb6b4f7032",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI Shares Surge 15% on Infineon SiC Substrate Partnership; Roughly ¥23 Billion to Fund India's Largest Plant - BigGo Finance",
-      "date": "2026-12-11",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14MHdHVlBNaWJtOEEwZld5MWlwNGZFZTlyQjNQNnBma3Bmd0RxM2c1d1BQRjRWSFBrTWtiSnNNLVRvYk1IdEttcVh4bDJibkZWN3owaWZNWUFTalJuOE1BOVZBYXYzanc2S2xIRFdlVzl5NldhSlE?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
-      "summary_status": "뉴스 색인·원문 검증 전",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "relevance_score": 27,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 27,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "시장·시스템 적용 후보",
-      "monitoring_priority_score": 35,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
-    },
-    {
-      "id": "3abd70e1f20f",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI And Infineon Partner To Produce SiC Substrate Wafers - Electronics For You BUSINESS",
-      "date": "2026-12-11",
-      "source": "Electronics For You BUSINESS",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb09nUmo2S1J6Y0RHNFduaGR5QWVLR1J1b0NtUzduc0liR20tNjBpSkhLWC02YkEweHNSSkhVMnhlVXU1Si11MjJ0SUNkX0JIRXpxaExRM0s2VUhNaWZLcElQSG9WZXhiYVJ0dVJBbXhCMnR2TjFlQldBaTBscHFfTFl1ZG9uZ0xzR1QtQmhpZW1NNE9vNnNvZ2ZhNldqbWF1UlZUT3doSlhkQQ?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
-      "summary_status": "뉴스 색인·원문 검증 전",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "relevance_score": 27,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 27,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 23,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
-    },
-    {
-      "id": "e94fd60bbb46",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI and Infineon to build India's largest SiC substrate wafer fab - digitimes",
-      "date": "2026-12-11",
-      "source": "digitimes",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkFlaklEYjlhb0E0dko3UlhjZHlkQXhxVVVZUXQ5TVBlMEtUUVQxc2tzSmJtOUc0alZiWjN1T2NBRjd2MG9xZWltQXNDQkExQnJULUdwUl9ENGM2cGtEN04tdE9Gd1BEMDcxaGJIbWItLWRpRElOM01ZNEtFNDRBWWN4NXFIa0xCZXFtd3NfMUw?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
-      "summary_status": "뉴스 색인·원문 검증 전",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "relevance_score": 27,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 27,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 23,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
-    },
-    {
-      "id": "5c5d95948e7e",
-      "kind": "news",
-      "category": "SiC",
-      "title": "CUMI, Infineon Partner for SiC Wafer Manufacturing Facility in India - Machine Maker",
-      "date": "2026-12-11",
-      "source": "Machine Maker",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1RuemJHdndjYWhONGZHX0lKNFByekpwWDRTZ3lEU1MxMVdsMHdzY3g1SjQzV0ZibW03dW1DRUM3Tk1EbF9ONVllR1RUSUpMSWgzTWQ2dGp4OFhtbWw2aVVjcFJiSWE2MVgwN3ZnLWlYcXY1TG4taFlJNDc2RlFCMHpKRFFLNjZ4VF80a0dCS3l5SzNlZlUycDFJQkpRa2RzdmRB?oc=5",
-      "topics": [
-        "공정·구조"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
-      "summary_status": "뉴스 색인·원문 검증 전",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "infineon"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "infineon": "news_index_unverified"
-      },
-      "device_mentions": [
-        "SiC"
-      ],
-      "relevance_score": 27,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 27,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Process / Materials"
-      ],
-      "relevance_reasons": [
-        "Process / Materials"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 23,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
-    },
-    {
-      "id": "a46921452eb6",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Silicon Carbide Devices for Data Centers Market Size, Growth and Scope Research Report 2026 to 2035 - Insightace Analytic",
-      "date": "2026-12-11",
-      "source": "Insightace Analytic",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1FXOS0xVFFiUmE4REVTZXNJREZvWURabktFVnJlZ1Q4cmd5cXdESkl5Mzh4UF93YXllamJVOXJ0S2UyZHMxczZlcWw1aHpuekN2TWNCSFBEVTl4bVgyODlLLV9UU0VnWDJiX2xuS2gyVUQ0OE5xQ1c0TU5YQTBicVo5YVQwd1RsdTFYcEpPamxjZzJ5MTNSdjFn?oc=5",
-      "topics": [
-        "데이터센터",
-        "재무·시장"
-      ],
-      "score": 55,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: 본 보고서는 2026년부터 2035년까지 데이터 센터용 실리콘 카바이드 디바이스 시장의 규모와 성장, 범위에 대해 다룬다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "relevance_score": 26,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 26,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Data Center / Power Conversion"
-      ],
-      "relevance_reasons": [
-        "Data Center / Power Conversion",
-        "시장·유통 정보 포함 가능성"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "시장·시스템 적용 후보",
-      "monitoring_priority_score": 37,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC"
-      ],
-      "title_ko": "데이터 센터용 실리콘 카바이드 디바이스 시장 규모, 성장 및 범위 연구 보고서 2026~2035 - Insightace Analytic",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "03179296a039",
+      "id": "d81542503745",
       "kind": "news",
       "category": "GaN",
-      "title": "Power Integrations: The GaN Opportunity Still Has To Earn Its Price (NASDAQ:POWI) - Seeking Alpha",
-      "date": "2026-12-11",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdW9qOHhRbW1VYkhoZ0FYdHFRcndPanJuMFIzYk9JMnN4WGZqM2xnVTgyRW5neFlRS3ZScXVaZ0tfOVR6UFJERDNxbXM1WmFDOXRhSmpMRTdFZHpEbVJ4Wko3RUxkUDcwRzd6dmlwNnk3MEZYYXFXS3V3LWFBcTMxLXZvbldDSXhVZkFOdXJobGlnejZ5bGN6b2ZqZlM1SkFsT1RnRWJ6blFYWWs?oc=5",
+      "title": "Gallium Nitride: The Chip Material Powering Military Radars Explained - NextGen Defense",
+      "date": "2026-12-20",
+      "source": "NextGen Defense",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUhidHY4cHdDa1RhT3JqUXJoYWZ5WXVIZzRXTzBIZGIwQVkyeFhpTFVaRG1lU1lQS0xXWnpHb0NKaktrU3kxblZpUDhtWlI3Rmc3RUZNYzY3WE1wWGNIcGJBMFQwa0J3QkJUN3ljWHJYc2Z0emhuNVFER3ZQVXRUdkpUUHZmVTZHZHBEZlVJR3dZMXlLZkl5dXF3MWg?oc=5",
       "topics": [
         "일반 기술"
       ],
       "score": 50,
       "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: Power Integrations의 GaN 기술 기회가 아직 가격 경쟁력을 확보하지 못했다는 점을 시사한다.",
+      "summary_ko": "제목에서 확인되는 정보: 질화 갈륨이 군사 레이더에 사용되는 칩 소재임을 설명하고 있다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ],
+      "title_ko": "군사 레이더를 구동하는 칩 소재, 질화 갈륨 설명 - NextGen Defense",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "d9dd0340addb",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Infineon Rides Tech Rebound as Munich Court Seals GaN Import Ban Against Innoscience - AD HOC NEWS",
+      "date": "2026-12-20",
+      "source": "AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNREpEaXI4Z3U2UTZyMWJvekJhZTBHbTVZODVTaDhHbEdXR1hRNDRZMFVqbE9yMTlnLUx5WUxkdmp0OGVaY3paSzNmbE5qUTFETmt3MjEteTRDbEhoM0c4RW1YR2UyLVZ6X0xwSFBuTzZrSHJyT2Ezb3lyS1FZWnAtUTNneDVjal92LUFzYl9tU21HdEJ3LUhOazlFWXJ0Z0d6WlZSZkJUWW5Ub1NQelJIYWJGYlBhbGJBYTdHejVHejRScm1TTC1CYUJ2WnZVZEpELW50a0tzajZBbjR5VV9yRm5FZkFERU5UeFg4cw?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 인피니언이 뮌헨 법원의 Innoscience에 대한 GaN 수입 금지 결정으로 기술 반등을 기대하고 있다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "infineon",
+        "innoscience"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "infineon": "news_index_unverified",
+        "innoscience": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "인피니언, 뮌헨 법원 GaN 수입 금지 결정에 기술 반등 기대",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "c3ac1457a47a",
+      "kind": "news",
+      "category": "SiC",
+      "title": "India to get new high-quality silicon carbide wafer manufacturing facility for semiconductors - Cityairnews",
+      "date": "2026-12-19",
+      "source": "Cityairnews",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOTI4Znl2Y0hzWDMwaWVwNHRHSlk5VDI0azFRb2ZwVk1jaGVoTFNWZ0lneUI0a2ZCTVRrTU1jRnhhTlFYNTl4TVJEVVhoc2xEM2FWVHFJdXQ4X3JxWDBaM3I5MGQzdWRwSUpGVGJ2dlVZR0RhaklTR19GcVYzd0NTcHlKNmdhNUdjTWk4cjg3dG5FZVdZTHdjMVBGUUNUVWRiMi1zY3Vid3JERjExQVo0dUZqbkd0bDUwTjQ5MnlPbzRiRnljcGZFRw?oc=5",
+      "topics": [
+        "공정·구조"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 51,
+      "relevance_level": "보통",
+      "technical_relevance_score": 51,
+      "technical_relevance_level": "보통",
+      "relevance_topics": [
+        "Process / Materials"
+      ],
+      "relevance_reasons": [
+        "Process / Materials"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "4836b3e4286a",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Micron and Wolfspeed Announce $600 Million 300mm SiC Collaboration for AI Data Center Packaging - EEHerald",
+      "date": "2026-12-19",
+      "source": "EEHerald",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0dQaEo4TFJvc0tEQmFMTTBOR1FCbE5acUlNTlJoODIyWFZDRlR5dkZCbHlOajV3Wm8zSldIWDJtWHd4ZnZEVzg5M1pJM2Y2UkNmQ1Q3d09Ld2hKZkhlM3BHWDMyWnlpMXIzVVRYN1gxRXhJa0RZc2dsbjZVRVRXdXB2dzVNMkJRYXYydFY4TG5id0gtdjk4RDM0SjVhRnc?oc=5",
+      "topics": [
+        "데이터센터"
+      ],
+      "score": 55,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 마이크론과 울프스피드가 AI 데이터 센터 패키징을 위한 300mm SiC 협력에 6억 달러를 투자한다고 발표했다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "wolfspeed"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "wolfspeed": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 22,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 22,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_reasons": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "시장·시스템 적용 후보",
+      "monitoring_priority_score": 27,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "마이크론과 울프스피드, AI 데이터 센터 패키징용 300mm SiC 협력에 6억 달러 투자 발표",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "2c5c33eea515",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Infineon GaN Patent Confirmed Valid: prohibits Innoscience GaN products sale due to patent infringement - Bisinfotech",
+      "date": "2026-12-19",
+      "source": "Bisinfotech",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHpkcndRTUtEQkd1ZXduc0dnYTgzRlBmSXQ4Y2ozTDRWZ2JOZnJfc0w1a3draVdzWWNPaUdydkgxWG1jaHhCSHFfbmxmVUJueFFqOTdpWkpLWEd5Wk5QRHBTR2V4SGQyZEJDQTl1bVdHbV83OE5EWk83UXkxNjZJaEpqX3JWUnMwdHdZS29DZW55bWlxLTZ3eThWSTJ5MHVaNlktY3pLcHFyMzBHNGxQb0piS1BqdnNpNnVldU1SS0ZCX2xyTElkTXh0TQ?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 인피니언의 GaN 관련 특허가 유효하다고 확인되어 이노사이언스의 GaN 제품 판매가 특허 침해로 인해 금지되었다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "infineon",
+        "innoscience"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "infineon": "news_index_unverified",
+        "innoscience": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "인피니언 GaN 특허 유효 확인: 특허 침해로 인해 이노사이언스 GaN 제품 판매 금지",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "ad484848f608",
+      "kind": "paper",
+      "category": "GaN",
+      "title": "A Causal Framework for GaN Power HEMT Reliability: Degradation Mechanisms, Indicators, Mitigation and Lifetime Modelling",
+      "date": "2026-12-18",
+      "source": "Electronics",
+      "url": "https://doi.org/10.3390/electronics15245969",
+      "doi": "10.3390/electronics15245969",
+      "topics": [
+        "신뢰성"
+      ],
+      "score": 60,
+      "abstract": "Gallium nitride (GaN) high-electron-mobility transistors switch power converters in the megahertz range, but degrade by mechanisms unlike those of silicon carbide (SiC) MOSFETs. This review organises the evidence in a causal chain (stressor, mechanism, state change, failure mode). For charge trapping, the chain separates reversible filling from irreversible defect generation, which alone accumulates, as package fatigue does. Graded link by link across 288 references, no complete pathway from stressor to failure is demonstrated, and most rest on a single study at their weakest link. First, dynamic on-state resistance was non-monotonic under off-state bias in the 650 V class and, in single p-GaN studies, under hard switching, surge, short circuit and power cycling, so monitoring should not rely on it alone. Second, chip-scale packages, which the lateral geometry allows, move the failure site to the solder. In tests that differ in method and temperature swing, wire-bonded devices survived millions of power cycles and chip-scale joints, mostly from one manufacturer, hundreds to thousands of thermal cycles. Third, published lifetime projections, from tens to about 1010 years, extrapolate far beyond the tests and lack independent validation. Fourth, standards define how to measure dynamic on-state resistance but set no acceptance criterion. An experimental agenda proposes an experiment for each open question.",
+      "summary_ko": "GaN HEMT는 SiC MOSFET과 다른 열화 메커니즘을 가지며, 동적 RDS(on)는 단독 모니터링 지표로 적합하지 않다. 칩 스케일 패키지는 고장 위치를 솔더로 이동시키며, 수명 예측은 실험 범위를 크게 벗어나 독립 검증이 부족하다.",
+      "summary_status": "AI 초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "Crossref journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "Crossref",
+      "relevance_score": 79,
+      "relevance_level": "높음",
+      "technical_relevance_score": 79,
+      "technical_relevance_level": "높음",
+      "relevance_topics": [
+        "Dynamic / Switching",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Dynamic / Switching",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ],
+      "title_ko": "GaN 전력 HEMT 신뢰성에 대한 인과적 프레임워크: 열화 메커니즘, 지표, 완화 및 수명 모델링",
+      "physics_ko": "GaN HEMT의 열화는 전하 트래핑에서 가역적 충전과 비가역적 결함 생성으로 구분되며, 이는 Gate Oxide와 E-mode 특성에 영향을 준다."
+    },
+    {
+      "id": "f70b536650b9",
+      "kind": "news",
+      "category": "GaN",
+      "title": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band - Semiconductor Today",
+      "date": "2026-12-18",
+      "source": "Semiconductor Today",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY2RieHAwUnRPb3RDUFZHUGFIU0VjV0ZOcE9aMmMxXzZRUTlhYXhVXzhHeWF1Z3VFMjAwLUVUSC1pWFZTLXdiQ0xXMmZYdTJscEV1aF9FSWs5X1BudUxMdXZaYWd4UGZTSlhzbXhzYWJ2SlRlWnRGWi1qY1Izdk90UHpR?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: IVWorks의 선택적 재성장 기술이 Ka-대역에서 최소 NF 0.2dB 이하의 GaN RF 트랜지스터를 가능하게 한다.",
       "summary_status": "AI 제목 기반·원문 미검증",
       "evidence": "Google News RSS index",
       "relevance_score": 16,
@@ -584,24 +297,391 @@
       "device_mentions": [
         "GaN"
       ],
-      "title_ko": "Power Integrations: GaN 기회는 여전히 가격을 정당화해야 한다",
+      "title_ko": "IVWorks의 선택적 재성장 기술로 Ka-대역에서 NF 0.2dB 미만 GaN RF 트랜지스터 구현",
       "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
     },
     {
-      "id": "a829c3d99481",
+      "id": "2d62ae7de525",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Infineon: Munich Regional Court upholds sales ban on Innoscience GaN products - www.marketscreener.com",
+      "date": "2026-12-18",
+      "source": "www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQaUF1cnVxa2N1bXV4Vk9GOHQ0TTVJM1BkbTdfZTl3Z1dSODJJR2RybEFveG9SbGVod1h5UklHX0FxdloxdnpDTWxzb0V6TEJYQTVSaDJBNXo4ZllwR3k5VDFCa0NEdXMzVjEyYVg4YmRBV0x2NVJtVVljdjVtSGV5ZnRrTkZSc3BSbl9nSWpLbHY3dzV2d2kwSjljdlJIUG5MUXJZcUZ0NHBIZ1RidnZKSnB0dkJzMUR1emM2VzN2YlppWU02bFZ3SVpaWmxjcTc3ZGlmV194bTh4Ym4xUnBJSEhPSnhqcnNzYnA3VkZVWEZOQ0xUUWFTRm9pSW9QUE9iUTB6T21wVnhaNmJhcDN0QTlsTkxKOEtvbkNiWU40SE5NR1RMVzFhVjZJd1ppTlVCX05wSXJvRGhKRldvYUJIOVQ2LWUxcjA?oc=5",
+      "topics": [
+        "재무·시장"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목에서 확인되는 정보: 뮌헨 지방 법원이 이노사이언스의 GaN 제품에 대한 판매 금지 조치를 유지했다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "infineon",
+        "innoscience"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "infineon": "news_index_unverified",
+        "innoscience": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "인피니언: 뮌헨 지방 법원, 이노사이언스 GaN 제품 판매 금지 유지",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+    },
+    {
+      "id": "a0c122f6ad11",
       "kind": "news",
       "category": "SiC",
-      "title": "Disruptive Technology: ROHM Generation 4 SiC MOSFET - TechInsights",
-      "date": "2026-12-10",
-      "source": "TechInsights",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWU5XQlZjMjlPSkhLV3I2dE9ldWVPMXduU2JlRDFidHUtRXFDT0lhTWk0SVB5T0lBV2tGTmhfNURpM3ZrUl9DSWFwSG5kUi1QbFUtNkZ3MG8tY3ZLcVhSbEF0d3NRNDlodlVMLXlNdG8yZkxDLVIxc01CWl84R19JN252X25McGk1aDJPTQ?oc=5",
+      "title": "Micron and Wolfspeed strike $600m SiC deal for AI packaging ... - eeNews Europe",
+      "date": "2026-12-18",
+      "source": "eeNews Europe",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWFRTElWUUVMbUJTdXp4b0V6RkJUR29GY0RyU0ZYVzdMOHU0cVJUV2QwTS1tMmVJNUExclRmU3VSRm0tRnNsd3Q5X1dpX2VPVDRONDBHSXZ3Wlc2b1pYOEh0eUtvc3hlTlJKNk85SlZWM21tQVJPZjRQQ3gtOU9MNTVkVFZTUVlHM2U4M28tWk1rY1k1ZXc?oc=5",
       "topics": [
         "일반 기술"
       ],
       "score": 40,
       "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: ROHM의 4세대 SiC MOSFET 기술에 관한 내용임을 알 수 있다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
+      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
+      "summary_status": "뉴스 색인·원문 검증 전",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "wolfspeed"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "wolfspeed": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
+    },
+    {
+      "id": "5334e13eff90",
+      "kind": "paper",
+      "category": "SiC",
+      "title": "Boosting reliability in SiC JBS diodes via surface-activated bonding-assisted smart-cut SiC-on-dummy SiC substrates",
+      "date": "2026-12-17",
+      "source": "Communications Materials",
+      "url": "https://doi.org/10.1038/s43246-026-01441-1",
+      "doi": "10.1038/s43246-026-01441-1",
+      "topics": [
+        "신뢰성",
+        "공정·구조"
+      ],
+      "score": 50,
+      "abstract": "The high cost and defect density of large-diameter SiC wafers limit the scalability of SiC power electronics. Here, we report a 6-inch SiC-on-dummy-SiC bonded substrate (engineered SiC substrate) fabricated by surface-activated bonding and ion-cut layer transfer (smart-cut), and demonstrate junction barrier Schottky (JBS) diodes on this platform. Statistical analysis across 557 devices shows 5.6% higher breakdown voltage (1710 V), low specific on-resistance (6.29 mΩ·cm 2), and 12.3% lower reverse leakage relative to bulk-SiC controls. TEM and Raman characterization show that the as-bonded interface contains amorphous and cubic-stacking-related regions, develops a more ordered mixed 3 C/4H-SiC structure during device processing, and exhibits more continuous local lattice ordering with 4H-SiC signatures after 1000 h high-temperature reverse-bias (HTRB) stress. Across 80 devices, after 1000 h HTRB and 10,000 intermittent operation cycles, device parameters drift <1%, with reverse leakage decreasing by 29%, accompanying the observed interfacial structural changes. These results demonstrate the potential of bonded SiC-on-dummy-SiC substrates for high-voltage power electronics by combining improved reverse-blocking performance, long-term reliability, and compatibility with wafer-scale device fabrication.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 70,
+      "relevance_level": "높음",
+      "technical_relevance_score": 70,
+      "technical_relevance_level": "높음",
+      "relevance_topics": [
+        "Device Structure",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Device Structure",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 53,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "27eb18899655",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Infineon launches fifth-generation 100 V GaN transistor for power conversion applications - New Electronics",
+      "date": "2026-12-17",
+      "source": "New Electronics",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbWdVYTB0Q3pyTWc1elBmYWNWMGgwVmhhd2s0M2E1THRaV0NaMWI5MXVMd1piTWpUYWxhVlFZSkxIbmtSYnhqUkhyeHgwemZTQ1F4VGs2NFNfYTRqNzUyUTZQc284S0t3RkdtQ0RHSXBhSmV4Mkc3Z0pPYTJ1ZzFLaEpOQ3U2WmFXZWZjY0tMeVZReEpqZk8xVlVlcGc0R2V1WENXeHdTZEhGRjJNcEQ2bE02b1RzUlNjYUVlMVJxUWNJd01vOTJYdVRTdWY2SjI5MmlJSDJ4LXBsSXVMVTZvdg?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
+      "summary_status": "뉴스 색인·원문 검증 전",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "infineon"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "infineon": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ],
+      "relevance_score": 46,
+      "relevance_level": "보통",
+      "technical_relevance_score": 46,
+      "technical_relevance_level": "보통",
+      "relevance_topics": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_reasons": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "제품·양산 발표 후보",
+      "monitoring_priority_score": 82,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
+    },
+    {
+      "id": "f9732d02c6a1",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Infineon introduces next-generation medium-voltage GaN portfolio with CoolGaN™ Transistor 100 V G5 for high efficiency power conversion - EEJournal",
+      "date": "2026-12-17",
+      "source": "EEJournal",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeVNQUmZSVDBNNUx3MXVjeUNQMU9yVXJRT19rWmRqT1dyU3FqXzlkU2J4LXRNOWZYZFpVNXhGNktkQ1g3emJxT2NXQWpVcFk4OFhVckRwQUxjVE1Eb24yOVVxdVRVX2VlQ21VOXNoNTZ4Wi11RFNRRElOb1pBSEV1Z0xsV2FKUkRUZ3dHWUJKbFRqd0xsLVNBMzJMWTFJWUZySlVwRUNjZEN3Zk1JVmVIbGNVVERaeTBQTU9PVzVtcnFPQTBQM2Y3T2twNHJJODl5ajc1M0ZTODdsbktBWGVoa2pDX3JoMTMtcGhSUHQxNDFYOTZuckxINGJKZTlXb09qWDY4YzhR?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 22,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 22,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_reasons": [
+        "Data Center / Power Conversion"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "시장·시스템 적용 후보",
+      "monitoring_priority_score": 52,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [
+        "infineon"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "infineon": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
+      "id": "4360610a1b2b",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Next-Gen GaN Devices Target Demanding Power Apps - Electronic Design",
+      "date": "2026-12-17",
+      "source": "Electronic Design",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLV9fQW9MLVRYOGROOWtUZUo5OXN0YU5vM1FZVXAzQnBDZGFCVllLUzVuVXJPTFZtX0d2dl9UaW9uMzh1R2tRR2tWS0JpUFhlMGRPMVdkdm1sakl4SVUxckYwMm02bzNNLW5Na0tWRjVVemFqdmNHYUZ3cnp0WEc2Z3M2S2dja2ZmZTBhOGNpVHM1OWVPWGxXUnNnUUdla1hCZmJCWnZ3Y3A2UF9FdHY5bzg1NVhGZkhHTEY4UGRELTA3YmdjU083am1sYUxIS2Qxcmd6RlhBMjc2VUxy?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
+      "id": "5f34f3285232",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Infineon launches next-gen medium-voltage GaN portfolio - Semiconductor Today",
+      "date": "2026-12-17",
+      "source": "Semiconductor Today",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekxyNUY5TkV0WEZwRVRTb19iaVhRdFZEZzZuS3ZEOWE5TFkzd0hjLTFVaERZZ2xhQ21VdDFTSWFoMERJVUZ3ekZLcmVqNmZzSVI4Um1IOXlvR1gwNkNWUC1CR0Y3eG5ubTFJc21HbFdkV2t2bnM1NVBhNXh0WTVsNEV5bw?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 40,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [
+        "infineon"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "infineon": "news_index_unverified"
+      },
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
+      "id": "8ae9bc6c559a",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Free Energy: SiC and LMR Batteries Enable Trains to Run Indefinitely Without Fueling or Charging - Electronic Design",
+      "date": "2026-12-17",
+      "source": "Electronic Design",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPY3M5SzZoMmF0UExKVk5YdFpTUDVoSnM5QlE2Umt6TUxTY2wyZDRLWktsWnpRbVJGcUVodjFWbkdBSXBMaERzQm5TcjRtUkhqeWRpREpUQTFFS241X1JUYUJhbktRQTRBTUF3U3pBQkNDVlo0N1J6elhydmZ5MWd3NFE4SUN5TUgyTmxkVE1qejBITGRibnhMaWFtNjZqN0NxTmhuTFItSFpyLXBQN2FsQTBKQjl3VDVDSWdXSC1vMjdRVllHMm82V0FzUzBhSUh6NF9jYThxb1lCSUZGZjVQN0dtSDc0eXNMMlJ0RkhEQzZxbmdSdkl2UzNuZklLUXRDcGpDVnJWcGtMNlJrcm84?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "78d6100220dd",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Navitas Semiconductor Announces $100 Million SiC Capacity Agreement - The Globe and Mail",
+      "date": "2026-12-17",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONU5Xb3NZcm1QaWRoc1VSTnJjdUU0aWM5MTNkamRLemQ2QV84T1BpRV8tOTRjMWVoZjBtN2tTQkNGWXBkSUowVll2T0NfTG1nbU1mR19HUHVzZS0tWXFxbXp0LS1YS3FiLS1VdjNid0JkRF9oU3h5a2pVYTFsbFlRNTg2VzZkbU81U1psSHl5U1pmVE1tMjJ4UUtkVzE0Z0NGdkFtZHBFS0RwalJWbXZjeEtUa1VFLWl0NEdPY19yZXc3VUF3M0JGTUF6am1HTUx3SXA0SGpWcDduVFFnTXAtTnJ1cUstQQ?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
+      "summary_status": "뉴스 색인·원문 검증 전",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "navitas"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "navitas": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 40,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
+    },
+    {
+      "id": "65e8117369a8",
+      "kind": "news",
+      "category": "SiC",
+      "title": "NoMIS Power Selected for PowerAmerica Award to Bring 6.5 kV SiC MOSFETs and JBSFETs to U.S. Manufacturing - PR Newswire",
+      "date": "2026-12-16",
+      "source": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNDd5bW10eldMQ2IyUW5hWjYzOGlHVzhDaGk0X1lmSDVKZ2dMY2dQaEtnTzZhX01iWE50N3kxZk5faFRKTFljYlJ2V3UtTnhfbDV6eXJkRWxucFpPaUdEQ3RMTVJtOG5MY0FKSDJhWjhYcWk0YUExbDZSRTJDTmdLcWdlZllEOVhiS29MMi1VUkJ0YUY3cFd5RllmcmZVdjZNSWY1MFNvb1J6dVFHZGJCVlVIa2FRUGxqMVBvZTFWN281Mk9zSmNMRkh5WkVyLWlPdlNGYjhWSEVad2tkcWdzY2pJNmVKNW0wQ0pEZ185UW4?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
       "evidence": "Google News RSS index",
       "relevance_score": 40,
       "relevance_level": "낮음",
@@ -616,27 +696,252 @@
       "monitoring_priority_score": 45,
       "monitoring_method": "title-signal-v1",
       "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "24dab5cafd4a",
+      "kind": "paper",
+      "category": "GaN",
+      "title": "Identifiability and held-out prediction of coupled threshold-voltage kinetics in p-GaN gate HEMTs under gate and drain stress",
+      "date": "2026-12-16",
+      "source": "Journal of Physics D Applied Physics",
+      "url": "https://doi.org/10.1088/1361-6463/aecf8e",
+      "doi": "10.1088/1361-6463/aecf8e",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "abstract": "Threshold-voltage instability in p-GaN gate high-electron-mobility transistors is usually modelled by fitting trapping kinetics to single-stress transients, and the fitted models are rarely tested outside the calibration set. We develop a kinetic model with three charge populations, namely barrier electrons, gate-stack holes and drain-induced charge, linked by barrier feedback and a weighted gate–drain coupling, with all parameters bounded by physical ranges, and test it on two published datasets. For a fully depleted device, the model calibrated on gate stress, drain stress and two alternating gate–drain conditions predicts a third alternating condition, which was never fitted, with a root-mean-square error of 9.6 mV, against 64 to 124 mV for superposition, uniform coupling and models lacking either coupling mechanism. Leave-one-condition-out validation shows that transfer outside the calibrated gate-bias range is weaker and, at the highest bias, not better than superposition. Single-stress transients do not determine the coupling: converged parameter sets that are statistically indistinguishable on these data predict the alternating stress with errors from 9.6 to 146 mV, and adding two alternating-stress curves to the calibration removes this ambiguity. For a Schottky-gate device, the stress kinetics transfer to a temperature that was not fitted (coefficient of determination 0.93), whereas first-order release cannot describe the recovery, which indicates transport-limited detrapping.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "OpenAlex journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "OpenAlex",
+      "relevance_score": 33,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 33,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 23,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
+      "id": "f859777d5a60",
+      "kind": "news",
+      "category": "GaN",
+      "title": "Advancing GaN and SiC Power Devices With Plasma ALD - AZoM",
+      "date": "2026-12-16",
+      "source": "AZoM",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XUV9BYk5DWHc1RUpGV2w1MmNOWDRyZWNEYUN3Tm8yV3NqVnJ1ZXVvOFI4QVlVaEpRakF2akxMTC1SNW9SM21yOEo0NVdwS2FJdVAzeDRkUnUzLTVjMnc?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN",
+        "SiC"
+      ]
+    },
+    {
+      "id": "69476667f43a",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Wolfspeed (WOLF) Rallies on BorgWarner SiC Deal; Valuation Hinges on Sales Multiple - GuruFocus",
+      "date": "2026-12-16",
+      "source": "GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUWlBS1ctSjU0dkhFSXYyNlczTXpuTG1fcGU3dUNManNLbXExNlA5c1pYR0U2Q0VELTZHWi10SjlWUXFXTzNpYXRsRmI2M3E4T1dUb1RSRHNEQmNiQ1VfYTVzVFo4Q0tnMDZwaHFuVWtLOWJEUlFIR0pObVlsczhQakJiTHBDb3U0Tng2WW1vcU1iVGZEQXAtYURPNmVBcEFtYjJGTjdVX3k3blpUMlVSMHpBb091ZHVxWWtJ?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "제목만 확보한 공개 뉴스입니다. 기업의 기술·제품 발표 여부는 원문에서 확인해야 합니다.",
+      "summary_status": "뉴스 색인·원문 검증 전",
+      "evidence": "Google News RSS index",
       "companies": [
-        "rohm"
+        "wolfspeed"
       ],
       "company_attribution": "title_mention_only",
       "company_source_status": {
-        "rohm": "news_index_unverified"
+        "wolfspeed": "news_index_unverified"
       },
       "device_mentions": [
         "SiC"
       ],
-      "title_ko": "혁신 기술: ROHM 4세대 SiC MOSFET - TechInsights",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
     },
     {
-      "id": "bf610f147532",
+      "id": "aaeb1081483c",
+      "kind": "news",
+      "category": "GaN",
+      "title": "ChipsK to Mass-Produce Korea's First 700V GaN Power Chips - THE ELEC, Korea Electronics Industry Media",
+      "date": "2026-12-15",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DYVRzSXhhWEhfb2MwajM3TWJCbzNoblc4bER3Q2syRFJma0pPNGxXeHdWVnFubGhTUGdKOHJNUXpoSlBkS0NZVXRQS1dla3pZSXBxUkRPZHpEZkxXQV93ZUlRbUNnbG8?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 50,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 40,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 40,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 45,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "GaN"
+      ]
+    },
+    {
+      "id": "e9a73e338fb9",
       "kind": "news",
       "category": "SiC",
-      "title": "CUMI ties up with Germany’s Infineon for $141 million SiC wafer unit in India - The Times of India",
-      "date": "2026-12-10",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeDRXOEZ1NkpjVzFHVERJSEJjQ2hRUmpZT3BzbGd5MlpRMU1ZNmE4czFEWkEtei1jbW5rZmNsR1gtTGdfZHQyU3pQWlZ4VUtNVXBlMkdZVjdmcHE4VW1zRWE3TUtaNFRtTVdNdnNJbkFrZ3ZOS1JIZnZBUkNVNWp0eW05TExJQjBkTm1pWFd5SE0yUTVUZHlZX0lzNWVMMTJfSjkzM2ZsOE81MXc4TjB4TkpoUmtvYkZpYjlNM3FQT0NzUXUxUGh3LVRvRV92cGpBRkpQVno1YnMzczhXM1B0emtjVVPSAfgBQVVfeXFMTnA4R2t2RFFYb2NsbTNBYVlRRGNLNmJZdEg1d0daWkphemd4VF9mZzBYWWd4Z0w1cDlOMll0OUpyRjhya1h3LTRzNlR1STJ3RWJWZ1N5Uk9aQ25ONXRFMF9xY09qR1o2d0JhS1RLVGpGMUhwbmlVdnpRUXJZYzJWeW1DYU1SZENTRjlQZ1ZFQ1pVZEZfSEFTTHFkM3Y1a1FNV2pnNExPMGZvTWJSeDRQT0JidllNd3J1TGp2cy0xTVpSV240X3BhUFNqb2VLWWsyZ2tHbzNNTS1QVUh4RURoX2pkWEVic0VadXdDZEZMeEZCaGY2b0ZJVTU?oc=5",
+      "title": "Navitas to co-invest $100 million in X-FAB US SiC manufacturing - electronics.economictimes.indiatimes.com",
+      "date": "2026-12-15",
+      "source": "electronics.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTzRldWtuTmtOT2VfaFpHeEdBXzlIX3VVSWZsN25KNEQ4VHNkSk1PSjhlM25pdTg4eEkwMnpRemgycXFSUldlMGh0a2RqTnY0OVJYejFUaEVSX3lPcUhnMGRnUHJfSFBYcHg4ZTVjaTNXTlVqdUlPcUg1TkNLMkdqYU5JM1NQWmsyZUx2ZFN2TjBtdnVSM1VYOHFfZXJxa0psazgxOElVLVJ2WkpyOURUak04LUpDbDFtUHYxZWxiSW56dkcxanB2TVctRDNiajEtdmVvT0xIT0o4MmNUS0HSAd4BQVVfeXFMUE80ZXVrbk5rTk9lX2haR3hHQV85SF91VUlmbDduSjREOFRzZEpNT0o4ZTNuaXU4OHhJMDJ6UXpoMnFxUlJXZTBodGtkak52NDlSWHoxVGhFUl95T3FIZzBkZ1ByX0hQWHB4OGU1Y2kzV05VanVJT3FINU5DSzJHamFOSTNTUFprMmVMdmRTdk4wbXZ1UjNVWDhxX2VycWtKbGs4MThJVS1SdlpKcjlEVGpNOC1KQ2wxbVB2MWVsYkluenZHMWpwdk1XLUQzYmoxLXZlb09MSE9KODJjVEtB?oc=5",
+      "topics": [
+        "일반 기술"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 16,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 16,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [],
+      "relevance_reasons": [
+        "제목·초록에서 소자·공정 물리 키워드 부족"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "ae46f9dbefcb",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Japan SiC Wafer Polishing Market | Global Market Forecast - openPR.com",
+      "date": "2026-12-15",
+      "source": "openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbzFxQ1dRMHJyRjNxR3N0ZHZtZ1hLcS1pVmJBUFRiekU3bWY2VmpTQUJRVDlaT3Q5UnM2NmxNRFlZV1pTZHdWSG9fM3BWLTk3aElwa2hfbHVySHI1bUpHdE16SFNOOWF4Y05ZcWVVZmczQldsMXNObkxlU0NHaGJnSnItSFZWRk9PR2Z0VG1xVmtGUzhDa3c?oc=5",
+      "topics": [
+        "공정·구조",
+        "재무·시장"
+      ],
+      "score": 40,
+      "lookback_days": 7,
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
+      "evidence": "Google News RSS index",
+      "relevance_score": 7,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 7,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Process / Materials"
+      ],
+      "relevance_reasons": [
+        "Process / Materials",
+        "시장·유통 정보 포함 가능성"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "시장·시스템 적용 후보",
+      "monitoring_priority_score": 15,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "7e289d93ef26",
+      "kind": "news",
+      "category": "SiC",
+      "title": "CUMI and Infineon plan $141 million SiC wafer plant in India - TNGlobal",
+      "date": "2026-12-14",
+      "source": "TNGlobal",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcE5qcGhTakVvX0FVV0p5Mk82OWFRNlVCR1Fldmk2VDhVckY3OThoenI2bEFpSjFKaEdaLW9aUTB2czZVR3pmLVZaQWViX0tUOWxVaXZfTHVaSkhNam1rQWtiZGVCY0JCV0Q0WmU1T0hpX3VPMHZfWmpFejFGcmtVdF9WMTROREpZZlBv?oc=5",
       "topics": [
         "공정·구조"
       ],
@@ -672,20 +977,20 @@
       "evidence_tier": "뉴스 제목 색인(원문 미검증)"
     },
     {
-      "id": "9e01dfe41ed2",
+      "id": "44dc57a8ed7d",
       "kind": "news",
       "category": "GaN",
-      "title": "USI Develops Pre-mold Power Platform for PCB-embedded SiC and GaN Devices - EE Times Asia",
-      "date": "2026-12-10",
-      "source": "EE Times Asia",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjZCWnIySFNNQWJyZmNyaF9ZY3I0S2VkdV9SQWtBZ1dtYng5bmRpQVhUMXZLZm1TSXF5bWJqQ0dfYk5hOXQyTVlKZUZKWURtakRUYks5VjcxRkRQellzVVRQYzRsNnpNVEd5VWJLTEtVZ2J6WWk3bHhQSU5zMXRNdWg1WnAwSjFYU00yTjd0dWFka290bTFhZDdhNHZsLTg?oc=5",
+      "title": "What Makes GaN Chargers So Much Smaller Than Older Power Adapters? - BGR",
+      "date": "2026-12-14",
+      "source": "BGR",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdjV6RWR2Q1ZRNUpiUFJkUExLeG8zZjlpUWxRQ3FDQVU3S2plX29HSzEzMGRWMHNzMUJQd1ZTcmhZZktETVMteEJMaC0zdGNLZjBSeXNtZkEtVlkzNXRUcjZVNklLSFpwa1dneFpIeWFVb3kwQk5FMFBkeS0zWFp5S0dRYi1GS0J2MUxuMHZZU19fLW8?oc=5",
       "topics": [
         "일반 기술"
       ],
       "score": 50,
       "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: USI가 PCB에 내장 가능한 SiC 및 GaN 전력 반도체 장치를 위한 프리몰드 전력 플랫폼을 개발했다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
+      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
+      "summary_status": "제목 기반·검증 전",
       "evidence": "Google News RSS index",
       "relevance_score": 16,
       "relevance_level": "낮음",
@@ -704,25 +1009,69 @@
       "company_attribution": "not_attributed",
       "company_source_status": {},
       "device_mentions": [
-        "GaN",
-        "SiC"
-      ],
-      "title_ko": "USI, PCB 내장형 SiC 및 GaN 장치용 프리몰드 전력 플랫폼 개발",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+        "GaN"
+      ]
     },
     {
-      "id": "2280e616d127",
-      "kind": "news",
+      "id": "59031463e173",
+      "kind": "paper",
       "category": "SiC",
-      "title": "Aratas expands high load voltage SiC MOSFET relay family with two new additions - Engineer Live",
-      "date": "2026-12-09",
-      "source": "Engineer Live",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbjFoVXc0Y2pMM3ptSVdNRHJqUV93YlpFSmx2Q3FiNHU4TW9yRzVmc2hkN1E5aTJoTXRmOG5wRWEtV0xXbnBjQy1wWGRVNFlxVWd0aDluRTlPbHZyVFUwckdpNTBmbmxrQVZzTmxvcEliYl96T2cxcWlZdWFaUW4waGVtc1dQbVZKZDhJd1FYYU94d2hvTTNLNEpJMlhIVnEzZ0tNcFBLOVE?oc=5",
+      "title": "4H-SiC Planar Split-Gate MOSFET with Recessed Gate and Shield Region",
+      "date": "2026-12-13",
+      "source": "Electronics",
+      "url": "https://doi.org/10.3390/electronics15245851",
+      "doi": "10.3390/electronics15245851",
+      "topics": [
+        "신뢰성",
+        "공정·구조"
+      ],
+      "score": 40,
+      "abstract": "In this paper, we propose an improved 4H-SiC planar split-gate MOSFET with recessed gate and shield region (RGS-MOS). The device features a deep trench on the P-base and JFET region and a shallow trench between adjacent deep trenches. A P-shield region is formed at the bottom of the shallow trench to shield the split-gate corner electric field. Numerical simulations have been completed to compare the RGS-MOS with the split-gate MOSFET (SG-MOS). The peak oxide electric field of RGS-MOS is suppressed to below 3 MV/cm, while the specific on-resistance (Ron,sp) of RGS-MOS is slightly decreased compared with that of SG-MOS due to the elevated doping concentration of the JFET region. The RGS-MOS retains the excellent switching characteristics of the split-gate structure while significantly improving device reliability, implying its potential as a promising candidate for high-frequency applications.",
+      "summary_ko": "공개 초록을 확인해 주요 결론을 검토하세요.",
+      "summary_status": "초록 기반·원문 미검증",
+      "lookback_days": 365,
+      "evidence": "Crossref journal metadata",
+      "source_type": "journal",
+      "metadata_provider": "Crossref",
+      "relevance_score": 55,
+      "relevance_level": "보통",
+      "technical_relevance_score": 55,
+      "technical_relevance_level": "보통",
+      "relevance_topics": [
+        "Device Structure",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_reasons": [
+        "Device Structure",
+        "Process / Materials",
+        "Reliability"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "일반 메타데이터",
+      "monitoring_priority_score": 23,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "학술 서지 메타데이터(본문 미검증)",
+      "companies": [],
+      "company_attribution": "not_attributed",
+      "company_source_status": {},
+      "device_mentions": [
+        "SiC"
+      ]
+    },
+    {
+      "id": "f0c6af792025",
+      "kind": "news",
+      "category": "IGBT",
+      "title": "Power Integrations Launches First Compact, Plug-and-Play Gate Driver for High-Voltage IGBT Modules - Bisinfotech",
+      "date": "2026-12-10",
+      "source": "Bisinfotech",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZnVqSVJsTXlIQjIydnBfMHpHY1pOcGgxUnVmRGpLQTRJRElleFVVRXgwTUUwQ0Zremc0YWh2aURzOE04cERGZEZHT0Zvc3JfbWZlamxBczhzOS15dEtITEMwZWEzSDktRTVmdW1Eb0wzaFRScThydEsxMkg5NDhjZEtaTW1naVlaN3RaaVBHVFI5OWpIOGJBX0o5TG1HVUdxX3ltYzZ2OHZTSXMwd0hOLTNLN3RHNmszOG9ZMXhVTTdocjVy?oc=5",
       "topics": [
         "일반 기술"
       ],
-      "score": 40,
-      "lookback_days": 7,
+      "score": 30,
+      "lookback_days": 30,
       "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
       "summary_status": "제목 기반·검증 전",
       "evidence": "Google News RSS index",
@@ -735,36 +1084,48 @@
         "제목·초록에서 소자·공정 물리 키워드 부족"
       ],
       "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 45,
+      "monitoring_signal": "제품·양산 발표 후보",
+      "monitoring_priority_score": 70,
       "monitoring_method": "title-signal-v1",
       "evidence_tier": "뉴스 제목 색인(원문 미검증)",
       "companies": [],
       "company_attribution": "not_attributed",
       "company_source_status": {},
       "device_mentions": [
-        "SiC"
+        "IGBT"
       ]
     },
     {
-      "id": "986d1855108e",
+      "id": "a829c3d99481",
       "kind": "news",
-      "category": "GaN",
-      "title": "Alpha and Omega Semiconductor's Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications - EE Times",
-      "date": "2026-12-09",
-      "source": "EE Times",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOG5aRVBSV3RnMlJNcU1zdmhZWlVXLU5LaTdvbnpBMXpJZ1FNVUhIRnpLbkpBbEt3N1didW1FaFhIeGdyU2RIcUx3Q0tYTXhSVnRUQVYtVVZQMUY5UzF4Mnc1QTdTOGwzcWhfeWFia044VnpCUE5vRE9yMkFjVTZzdHhSSXZOTFotNWN3T1NrSmh0aERNQjFOcEtYXzZhTDVZS1h4T0RBLVJYQkZsRmRSeE1oY3VfNG95QmU0NQ?oc=5",
+      "category": "SiC",
+      "title": "Disruptive Technology: ROHM Generation 4 SiC MOSFET - TechInsights",
+      "date": "2026-12-10",
+      "source": "TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWU5XQlZjMjlPSkhLV3I2dE9ldWVPMXduU2JlRDFidHUtRXFDT0lhTWk0SVB5T0lBV2tGTmhfNURpM3ZrUl9DSWFwSG5kUi1QbFUtNkZ3MG8tY3ZLcVhSbEF0d3NRNDlodlVMLXlNdG8yZkxDLVIxc01CWl84R19JN252X25McGk1aDJPTQ?oc=5",
       "topics": [
         "일반 기술"
       ],
-      "score": 50,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: Alpha and Omega Semiconductor가 AI PSU 애플리케이션을 위한 SiC MOSFET과 GaN FET 제품을 제공한다.",
+      "score": 40,
+      "lookback_days": 30,
+      "summary_ko": "제목에서 확인되는 정보: ROHM의 4세대 SiC MOSFET 기술에 관한 내용임을 알 수 있다.",
       "summary_status": "AI 제목 기반·원문 미검증",
       "evidence": "Google News RSS index",
-      "relevance_score": 16,
+      "companies": [
+        "rohm"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "rohm": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "title_ko": "혁신 기술: ROHM 4세대 SiC MOSFET - TechInsights",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가",
+      "relevance_score": 40,
       "relevance_level": "낮음",
-      "technical_relevance_score": 16,
+      "technical_relevance_score": 40,
       "technical_relevance_level": "낮음",
       "relevance_topics": [],
       "relevance_reasons": [
@@ -772,18 +1133,9 @@
       ],
       "relevance_method": "metadata-rule-v2",
       "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
+      "monitoring_priority_score": 45,
       "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN",
-        "SiC"
-      ],
-      "title_ko": "Alpha and Omega Semiconductor의 AI PSU용 실리콘 카바이드(SiC) MOSFET 및 GaN FET",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)"
     },
     {
       "id": "a80330af6b80",
@@ -831,124 +1183,6 @@
       ]
     },
     {
-      "id": "44e37066dbbe",
-      "kind": "news",
-      "category": "GaN",
-      "title": "AIXTRON supports Renesas’ GaN expansion with G10-GaN cluster to address growing AI data center demand - TradingView",
-      "date": "2026-12-08",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY3F0TkhMYWRaRS0zZ2JnbXVwOFhzTmhCZGx1cGVqbVNsaHBESTNCd2xQVUVKQU1HN3NSOXFnaWcyR2hLOHF3QjlsUml3eGpxbl9YeXBvZ0R3MkdDOFF0MEY4eUpQWjZ3aGt2YXo4b1VhMVF4ZlJpLVVSbUhpbEcxN1JoNG5HVGJRT2YtZlg2RDZPME5KVlJOSHV3czJiTHBUdkF6ZzBQTWxzelpTa3kxZDhnUXlQWmQ3YmtPNjRrQ3hrUk1kYlcza1BNM0k4MkJzaUVUUEIxR2FrTGdyaTFnVHZOUGRfSHFMUEE?oc=5",
-      "topics": [
-        "데이터센터"
-      ],
-      "score": 65,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: AIXTRON이 Renesas의 GaN 확장에 G10-GaN 클러스터를 지원하여 증가하는 AI 데이터 센터 수요에 대응한다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "relevance_score": 22,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 22,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [
-        "Data Center / Power Conversion"
-      ],
-      "relevance_reasons": [
-        "Data Center / Power Conversion"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "시장·시스템 적용 후보",
-      "monitoring_priority_score": 27,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "GaN"
-      ],
-      "title_ko": "AIXTRON, Renesas의 GaN 확장 지원 위해 G10-GaN 클러스터 제공",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "417ad512bf41",
-      "kind": "news",
-      "category": "GaN",
-      "title": "Mitsubishi Electric Ships GaN Radar Amplifier Samples - Wisevoter",
-      "date": "2026-12-08",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlVWa2VVbjJ3Ml9UR2NCeGlYRW9Ebm4wOEpRX3BOMFZiMEFtdnRERTJwbVcxdWJ5dDlseXFFdHBjaWFoZlJtU05XdkJtLTVhX1g1ZTRZRHJIZjU1ZkFWMWVlVnpNLWxZNV91M3k5M2pxVjhsX0JSUm1yTjNaOTJwdTNza2YyWWwwTFNrLTNtUQ?oc=5",
-      "topics": [
-        "일반 기술"
-      ],
-      "score": 50,
-      "lookback_days": 7,
-      "summary_ko": "제목에서 확인되는 정보: 미쓰비시 전기가 GaN 기반 레이더 증폭기 샘플을 출하했다는 내용이다.",
-      "summary_status": "AI 제목 기반·원문 미검증",
-      "evidence": "Google News RSS index",
-      "companies": [
-        "mitsubishi"
-      ],
-      "company_attribution": "title_mention_only",
-      "company_source_status": {
-        "mitsubishi": "news_index_unverified"
-      },
-      "device_mentions": [
-        "GaN"
-      ],
-      "relevance_score": 16,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 16,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 15,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "title_ko": "미쓰비시 전기, GaN 레이더 증폭기 샘플 출하",
-      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
-    },
-    {
-      "id": "8225322cc40b",
-      "kind": "news",
-      "category": "SiC",
-      "title": "Silicon Carbide Market Growth Accelerates As Electrification And Power Efficiency Gain Momentum - SNS Insider",
-      "date": "2026-12-07",
-      "source": "SNS Insider",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQkhUQjF3NjJoZl85c2NLdXhlUXJDaFFrd0ozMmQzV3VTd2FnSUNHa0x3TmVCcWo0NXZ1Tl9yM0RHSjE1VERabTFLczM4S1B4UmZ2OUM5OE04MU1ZOGRhMG8wUy1ZZHYw?oc=5",
-      "topics": [
-        "재무·시장"
-      ],
-      "score": 40,
-      "lookback_days": 7,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
-      "evidence": "Google News RSS index",
-      "relevance_score": 40,
-      "relevance_level": "낮음",
-      "technical_relevance_score": 40,
-      "technical_relevance_level": "낮음",
-      "relevance_topics": [],
-      "relevance_reasons": [
-        "제목·초록에서 소자·공정 물리 키워드 부족"
-      ],
-      "relevance_method": "metadata-rule-v2",
-      "monitoring_signal": "시장·시스템 적용 후보",
-      "monitoring_priority_score": 57,
-      "monitoring_method": "title-signal-v1",
-      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "SiC"
-      ]
-    },
-    {
       "id": "871d4fcee03c",
       "kind": "news",
       "category": "IGBT",
@@ -985,12 +1219,12 @@
       ]
     },
     {
-      "id": "b2668a0eefcf",
+      "id": "fa4bb2192a2d",
       "kind": "news",
       "category": "IGBT",
-      "title": "IGBT Shortage Returns: Delivery Lead Times Extended to 52 Weeks - eu.36kr.com",
+      "title": "IGBT Shortage Returns: Delivery Lead Times Extended to 52 Weeks - 36Kr",
       "date": "2026-12-02",
-      "source": "eu.36kr.com",
+      "source": "36Kr",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWOHVXRkRadW5mc0piSlV1SmIyMkJSaXEydFdEY0FuMFlDM0dhbDQ4c2tJbk1KV3RLelJiUE5lekpueDE4Qm9UelhWT3U5eHQ0SHo0?oc=5",
       "topics": [
         "일반 기술"
@@ -1019,6 +1253,55 @@
       "device_mentions": [
         "IGBT"
       ]
+    },
+    {
+      "id": "84fa97e59ee2",
+      "kind": "news",
+      "category": "SiC",
+      "title": "Global Silicon Carbide (SiC) Single Crystal Substrates Market Report 2026 | Capitalize on EV Demand as Wolfspeed, STMicroelectronics and ROHM Target a $4.42B Market by 2030 - Yahoo Finance UK",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOekdFRGYyUFJzdkZyUDBGaDBraVVFRElhRDdtUWNoREN6QTNncW9tbm9NZ3FVeWZQcmdPN1BNOVFXSFVET3FwQUxGUkItMk1sek1SZXdIbG5QQ2NMRjNwVkM4UlVfbzdPcnRXMGJvVGZTbFltNDNQUTVVMGRJSTdiNDVvODJtemFqenc?oc=5",
+      "topics": [
+        "재무·시장"
+      ],
+      "score": 40,
+      "lookback_days": 30,
+      "summary_ko": "제목에서 확인되는 정보: Wolfspeed, STMicroelectronics, ROHM 등이 2030년까지 44억 2천만 달러 시장을 목표로 EV 수요에 주목하고 있다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
+      "evidence": "Google News RSS index",
+      "companies": [
+        "st",
+        "rohm",
+        "wolfspeed"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "st": "news_index_unverified",
+        "rohm": "news_index_unverified",
+        "wolfspeed": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 31,
+      "relevance_level": "낮음",
+      "technical_relevance_score": 31,
+      "technical_relevance_level": "낮음",
+      "relevance_topics": [
+        "Process / Materials"
+      ],
+      "relevance_reasons": [
+        "Process / Materials",
+        "시장·유통 정보 포함 가능성"
+      ],
+      "relevance_method": "metadata-rule-v2",
+      "monitoring_signal": "소자·공정 연구 후보",
+      "monitoring_priority_score": 33,
+      "monitoring_method": "title-signal-v1",
+      "evidence_tier": "뉴스 제목 색인(원문 미검증)",
+      "title_ko": "글로벌 실리콘 카바이드(SiC) 단결정 기판 시장 보고서 2026",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
     },
     {
       "id": "6b611b95d954",
@@ -1171,6 +1454,8 @@
       "evidence": "OpenAlex journal metadata",
       "source_type": "journal",
       "metadata_provider": "OpenAlex",
+      "title_ko": "엔지니어드 기판 기반 저누설 p-GaN E-mode HEMT를 위한 선택적 게이트 패드 유전체 공학",
+      "physics_ko": "게이트 유전체가 문턱 전압 이동과 인터페이스 트랩 불안정을 유발하는 문제를 게이트 패드에 국한된 유전체 적용으로 분리하여 해결하였다.",
       "relevance_score": 33,
       "relevance_level": "낮음",
       "technical_relevance_score": 33,
@@ -1191,9 +1476,7 @@
       "company_source_status": {},
       "device_mentions": [
         "GaN"
-      ],
-      "title_ko": "엔지니어드 기판 기반 저누설 p-GaN E-mode HEMT를 위한 선택적 게이트 패드 유전체 공학",
-      "physics_ko": "게이트 유전체가 문턱 전압 이동과 인터페이스 트랩 불안정을 유발하는 문제를 게이트 패드에 국한된 유전체 적용으로 분리하여 해결하였다."
+      ]
     },
     {
       "id": "db48951a7919",
@@ -1240,7 +1523,7 @@
       "kind": "news",
       "category": "IGBT",
       "title": "Insulated Gate Bipolar Transistor Market Size & Share, 2034 - Fortune Business Insights",
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "source": "Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUotbUpQUE11aFZyQUJPLWJWc1lvSlRrdl9RN1czYWRXbUhtVlI0RURHRld1NkFIdHhvOUQ5LWVsZW1NYmRhMVZXMmM1Y3JyeGJTdjZ2aTAzSmVKZnZpY0ZmTmwwMWtjZHpBd3dsSE5xdmxmLTZjMVpDVkVaVTlHUW5wQmlUSHI1ZkE?oc=5",
       "topics": [
@@ -1273,24 +1556,34 @@
       ]
     },
     {
-      "id": "9613c7eba322",
+      "id": "aba62c71f285",
       "kind": "news",
-      "category": "IGBT",
-      "title": "DESAT Protection | Desaturation Detection in IGBT | Gate Driver | Power Electronics - YouTube",
-      "date": "2026-11-20",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Y0ZTRkRsWjBHTk53ZlNNdVN1dHJRTWs1RWxZU0EwTkUwOEFwVE9Xanh6ZHFJbmU3d1BseV9Wc3E0TnlfanFLSGtpZG8wZ1Z5eHdhT1FyWmlFaldK?oc=5",
+      "category": "SiC",
+      "title": "ROHM's Wang Tianyu: Fifth-Generation SiC Shifts to Planar Structure, Mass Production Set for 2027 - Gasgoo",
+      "date": "2026-11-23",
+      "source": "Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOG54U2VkZDVDRHpaR09LMGx3bUJ0RFMxWkhsQmcza3BZZUpXM2dhcWRwcWt0UTg5QVlPU2FwREdOckZoT0NvSWFRV3hMbkluLTZrZnNIVGJCcmg3Z19lM3hhZkJCTlR3eHlSQnhRZlA1RnlyX3RnVG9uRTNOLW1tME9BLVFQUW1zajBEdHNpeEp6U3BjeWpOaDJxS2kwUWVhMnBPOEh6TWpVRC1JNjZsWGhMc3lsdjhmTlRTM2lUZXNWeFN2SkwteFN1T1pZVkxwd2RPVEtZREJXTklybEJNYmZyT1ZBZ0lQZmVlLQ?oc=5",
       "topics": [
         "일반 기술"
       ],
-      "score": 30,
+      "score": 40,
       "lookback_days": 30,
-      "summary_ko": "공개 뉴스 색인에서 확인했습니다. 제목과 원문을 검토해 기술적 의미를 판단하세요.",
-      "summary_status": "제목 기반·검증 전",
+      "summary_ko": "제목에서 확인되는 정보: 로옴의 왕톈위는 5세대 SiC가 평면 구조로 전환되며 2027년에 양산이 시작될 예정임을 밝혔다.",
+      "summary_status": "AI 제목 기반·원문 미검증",
       "evidence": "Google News RSS index",
-      "relevance_score": 40,
+      "companies": [
+        "rohm"
+      ],
+      "company_attribution": "title_mention_only",
+      "company_source_status": {
+        "rohm": "news_index_unverified"
+      },
+      "device_mentions": [
+        "SiC"
+      ],
+      "relevance_score": 16,
       "relevance_level": "낮음",
-      "technical_relevance_score": 40,
+      "technical_relevance_score": 16,
       "technical_relevance_level": "낮음",
       "relevance_topics": [],
       "relevance_reasons": [
@@ -1298,15 +1591,11 @@
       ],
       "relevance_method": "metadata-rule-v2",
       "monitoring_signal": "일반 메타데이터",
-      "monitoring_priority_score": 45,
+      "monitoring_priority_score": 40,
       "monitoring_method": "title-signal-v1",
       "evidence_tier": "뉴스 제목 색인(원문 미검증)",
-      "companies": [],
-      "company_attribution": "not_attributed",
-      "company_source_status": {},
-      "device_mentions": [
-        "IGBT"
-      ]
+      "title_ko": "로옴 왕톈위: 5세대 SiC, 평면 구조로 전환하며 2027년 양산 예정",
+      "physics_ko": "원문 검토 전에는 Device Physics 분석 불가"
     },
     {
       "id": "b678a901006f",
@@ -4113,7 +4402,8 @@
       "company_source_status": {},
       "device_mentions": [
         "GaN"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "ed247f99f04f",
@@ -4155,7 +4445,8 @@
       "company_source_status": {},
       "device_mentions": [
         "GaN"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "official-500b632deffbbfb9",
@@ -6632,7 +6923,8 @@
       "company_source_status": {},
       "device_mentions": [
         "SiC"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "442ff5f80ebe",
@@ -6676,7 +6968,8 @@
       "company_source_status": {},
       "device_mentions": [
         "SiC"
-      ]
+      ],
+      "stale_reused": true
     },
     {
       "id": "beb55aa4751c",
@@ -7370,9 +7663,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 29,
+      "published_papers": 31,
       "fresh_papers": 24,
-      "reused_papers": 5,
+      "reused_papers": 7,
       "result_state": "searched_with_results"
     },
     "SiC": {
@@ -7397,9 +7690,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 29,
+      "published_papers": 31,
       "fresh_papers": 24,
-      "reused_papers": 5,
+      "reused_papers": 7,
       "result_state": "searched_with_results"
     },
     "IGBT": {
@@ -7491,36 +7784,36 @@
       "name": "Infineon",
       "region": "Europe",
       "tier": "core",
-      "items": 12,
-      "news": 12,
+      "items": 7,
+      "news": 7,
       "papers": 0,
       "official": 0,
       "by_device": {
-        "GaN": 0,
-        "SiC": 12,
+        "GaN": 6,
+        "SiC": 1,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": "2026-12-11"
+      "last_date": "2026-12-20"
     },
     "st": {
       "id": "st",
       "name": "STMicroelectronics",
       "region": "Europe",
       "tier": "core",
-      "items": 2,
-      "news": 0,
+      "items": 3,
+      "news": 1,
       "papers": 0,
       "official": 2,
       "by_device": {
         "GaN": 2,
-        "SiC": 1,
+        "SiC": 2,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": "2026-06-26"
+      "last_date": "2026-12-02"
     },
     "onsemi": {
       "id": "onsemi",
@@ -7545,13 +7838,13 @@
       "name": "ROHM",
       "region": "Japan",
       "tier": "core",
-      "items": 5,
-      "news": 1,
+      "items": 7,
+      "news": 3,
       "papers": 0,
       "official": 4,
       "by_device": {
         "GaN": 0,
-        "SiC": 3,
+        "SiC": 5,
         "IGBT": 1,
         "SGT": 0,
         "SJ MOSFET": 1
@@ -7563,18 +7856,18 @@
       "name": "Mitsubishi Electric",
       "region": "Japan",
       "tier": "priority",
-      "items": 1,
-      "news": 1,
+      "items": 0,
+      "news": 0,
       "papers": 0,
       "official": 0,
       "by_device": {
-        "GaN": 1,
+        "GaN": 0,
         "SiC": 0,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": "2026-12-08"
+      "last_date": ""
     },
     "fuji": {
       "id": "fuji",
@@ -7617,18 +7910,18 @@
       "name": "Innoscience",
       "region": "China",
       "tier": "priority",
-      "items": 1,
-      "news": 0,
+      "items": 4,
+      "news": 3,
       "papers": 0,
       "official": 1,
       "by_device": {
-        "GaN": 1,
+        "GaN": 4,
         "SiC": 0,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": "2026-10-28"
+      "last_date": "2026-12-20"
     },
     "sanan": {
       "id": "sanan",
@@ -7689,18 +7982,18 @@
       "name": "Navitas",
       "region": "US",
       "tier": "priority",
-      "items": 0,
-      "news": 0,
+      "items": 1,
+      "news": 1,
       "papers": 0,
       "official": 0,
       "by_device": {
         "GaN": 0,
-        "SiC": 0,
+        "SiC": 1,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": ""
+      "last_date": "2026-12-17"
     },
     "epc": {
       "id": "epc",
@@ -7725,29 +8018,28 @@
       "name": "Wolfspeed",
       "region": "US",
       "tier": "priority",
-      "items": 0,
-      "news": 0,
+      "items": 4,
+      "news": 4,
       "papers": 0,
       "official": 0,
       "by_device": {
         "GaN": 0,
-        "SiC": 0,
+        "SiC": 4,
         "IGBT": 0,
         "SGT": 0,
         "SJ MOSFET": 0
       },
-      "last_date": ""
+      "last_date": "2026-12-19"
     }
   },
   "counts": {
-    "GaN": 37,
-    "SiC": 48,
+    "GaN": 46,
+    "SiC": 46,
     "IGBT": 62,
     "SJ MOSFET": 18,
     "SGT": 2
   },
   "errors": [
-    "Crossref SiC HTTP 429",
     "AI summary failure: Invalid/short JSON",
     "AI summary failure: Invalid/short JSON",
     "AI summary failure: Invalid/short JSON"
@@ -7770,10 +8062,10 @@
     "failure_reasons": {
       "Invalid/short JSON": 3
     },
-    "cache_hits": 29,
-    "input_tokens": 4852,
-    "output_tokens": 2404,
-    "estimated_cost_usd": 0.005787,
+    "cache_hits": 31,
+    "input_tokens": 5032,
+    "output_tokens": 2472,
+    "estimated_cost_usd": 0.005968,
     "errors": [
       "AI summary failure: Invalid/short JSON",
       "AI summary failure: Invalid/short JSON",

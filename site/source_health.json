@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_generated_at": "2026-12-13T21:52:34.291381+00:00",
+  "snapshot_generated_at": "2026-12-21T00:05:07.263770+00:00",
   "validation_status": "passed_with_warnings",
   "structural_integrity": "passed",
   "scientific_verification": "not_independently_verified",
@@ -28,9 +28,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 29,
+      "published_papers": 31,
       "fresh_papers": 24,
-      "reused_papers": 5,
+      "reused_papers": 7,
       "result_state": "searched_with_results"
     },
     "SiC": {
@@ -55,9 +55,9 @@
           "skipped": 0
         }
       },
-      "published_papers": 29,
+      "published_papers": 31,
       "fresh_papers": 24,
-      "reused_papers": 5,
+      "reused_papers": 7,
       "result_state": "searched_with_results"
     },
     "IGBT": {
@@ -142,32 +142,32 @@
       "result_state": "searched_with_results"
     }
   },
-  "records": 167,
+  "records": 174,
   "counts_by_kind": {
     "official": 7,
-    "paper": 134,
-    "news": 26
+    "paper": 138,
+    "news": 29
   },
   "source_evidence_tiers": {
     "manufacturer_statement": 7,
-    "journal_metadata": 134,
-    "news_index": 26
+    "journal_metadata": 138,
+    "news_index": 29
   },
   "relevance": {
-    "높음": 28,
-    "보통": 94,
-    "낮음": 45,
+    "높음": 30,
+    "보통": 90,
+    "낮음": 54,
     "미분류": 0
   },
   "category_counts": {
     "GaN": {
-      "news": 5,
-      "paper": 29,
+      "news": 12,
+      "paper": 31,
       "official": 3
     },
     "SiC": {
-      "news": 17,
-      "paper": 29,
+      "news": 13,
+      "paper": 31,
       "official": 2
     },
     "IGBT": {
@@ -186,12 +186,13 @@
       "official": 0
     }
   },
-  "reused_metadata": 47,
+  "reused_metadata": 51,
   "benchmark": {
     "products": 22,
     "datasheet_table_verified": 1
   },
   "archived_weeks": [
+    "2026-W52",
     "2026-W51",
     "2026-W50",
     "2026-W49",
@@ -200,12 +201,13 @@
     "2026-W46"
   ],
   "files_sha256": {
-    "data.json": "afaab9b7e88376c2d99dad7fad7a99366aebdacdabda76af9ab7e54f13824f77",
-    "reports/index.json": "04a614578c592896e7522be50cd4766bf706a4f8987de420e36f053dc4f85f34",
+    "data.json": "671aa8c7fdefa3bbb25155caa277027e526cef1dbf38e349a51ad6547abbffa2",
+    "reports/index.json": "71a29d554c2865eb95cad773da274ff0ff684df7d1bbda205f889d6f4be8cf06",
     "benchmark.json": "3172e6ec3fe49961f694380957e5435b0ea26a7cea53aee03b482eee2d24ce4f",
     "financials.json": "8bb8a588b0375f02beda3e4783fb2d10adcd5497201296b41a49f2c0b36d44b7"
   },
   "archives_sha256": {
+    "reports/2026-W52.json": "e4864357665acbe160cc56b32f2d8f63916d1515ba83ef08325a711e719c958b",
     "reports/2026-W51.json": "2f326a305480c177dac8fae60ec5dd199ca03f4d2d9df8813cf8bc7f45eb45fb",
     "reports/2026-W50.json": "fb784796523ab218c282f6b201f37acd39866beafe5d45161270b53dd6966c10",
     "reports/2026-W49.json": "66c4ee2b6d9c4d0c6f6b2b85b3ed042e37840dc369a4a9ca5e86f53c02272af8",
@@ -214,10 +216,10 @@
     "reports/2026-W46.json": "5b7dae1590cbde6d16104d583a39854f9e3a5b5503e4bb28adf30b77c7469e8d"
   },
   "warnings": [
-    "collection/AI warnings reported: 4",
+    "collection/AI warnings reported: 3",
     "benchmark: 1/22 datasheet-table verified",
-    "47 paper metadata items reused from prior successful collection",
-    "news technical-keyword relevance low: 19 items; not a credibility rating"
+    "51 paper metadata items reused from prior successful collection",
+    "news technical-keyword relevance low: 27 items; not a credibility rating"
   ],
   "errors": [],
   "interpretation": "Integrity checks verify published metadata consistency only; manufacturer statements, journal metadata, news-index titles and AI summaries are not independently validated scientific claims."

@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:52:34.291381+00:00",
+  "generated_at": "2026-12-21T00:05:07.263770+00:00",
   "reports": [
+    {
+      "week": "2026-W52",
+      "week_start": "2026-12-21",
+      "generated_at": "2026-12-21T00:05:07.263770+00:00",
+      "new_items_count": 0,
+      "published_this_week_count": 0,
+      "research_reference_count": 138,
+      "baseline": false,
+      "file": "reports/2026-W52.json"
+    },
     {
       "week": "2026-W51",
       "week_start": "2026-12-14",
