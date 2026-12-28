@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_generated_at": "2026-12-21T00:05:07.263770+00:00",
+  "source_generated_at": "2026-12-28T00:28:51.148857+00:00",
   "benchmark_reviewed_on": "2026-11-12",
   "topics": [
     {
@@ -909,6 +909,18 @@
           ]
         },
         {
+          "id": "76b0bfaf7cd5",
+          "title": "향상된 파괴전압 및 역회복 성능을 갖는 저손실 슈퍼정션 SiC MOSFET",
+          "date": "2026-11-01",
+          "kind": "paper_metadata",
+          "publisher": "Semiconductor Science and Technology",
+          "url": "https://doi.org/10.1088/1361-6641/aeba0c",
+          "confidence": "title_keyword_match",
+          "matched_terms": [
+            "superjunction"
+          ]
+        },
+        {
           "id": "c20ea9d7d2e7",
           "title": "슈퍼정션 소자의 출력 커패시턴스 히스테리시스의 물리적 기원과 완화 방안",
           "date": "2026-11-01",
@@ -992,18 +1004,6 @@
             "charge imbalance",
             "superjunction"
           ]
-        },
-        {
-          "id": "ebdf7b7a858e",
-          "title": "Anomalous Reverse Recovery of Body Diode in 4H-SiC Superjunction DMOSFET",
-          "date": "2026-05-21",
-          "kind": "paper_metadata",
-          "publisher": "Key Engineering Materials",
-          "url": "https://doi.org/10.4028/p-xxkc5i",
-          "confidence": "title_keyword_match",
-          "matched_terms": [
-            "superjunction"
-          ]
         }
       ],
       "products": [
@@ -1026,6 +1026,18 @@
       "simple": "바디다이오드 역회복",
       "why": "Qrr 수치 외에 전류·dI/dt·Tj·복구 파형의 부드러움을 확인해야 합니다.",
       "article_candidates": [
+        {
+          "id": "76b0bfaf7cd5",
+          "title": "향상된 파괴전압 및 역회복 성능을 갖는 저손실 슈퍼정션 SiC MOSFET",
+          "date": "2026-11-01",
+          "kind": "paper_metadata",
+          "publisher": "Semiconductor Science and Technology",
+          "url": "https://doi.org/10.1088/1361-6641/aeba0c",
+          "confidence": "title_keyword_match",
+          "matched_terms": [
+            "역회복"
+          ]
+        },
         {
           "id": "f4e19675847b",
           "title": "Improvement of Reverse Recovery Characteristic by Extra Etching in Source Electrode for Superjunction MOSFET",
@@ -1083,7 +1095,20 @@
       "name": "Breakdown · Edge",
       "simple": "항복 전압과 종단 구조",
       "why": "Wafer Edge와 Pillar Charge Balance의 내압 경향은 구분해 검토합니다.",
-      "article_candidates": [],
+      "article_candidates": [
+        {
+          "id": "76b0bfaf7cd5",
+          "title": "향상된 파괴전압 및 역회복 성능을 갖는 저손실 슈퍼정션 SiC MOSFET",
+          "date": "2026-11-01",
+          "kind": "paper_metadata",
+          "publisher": "Semiconductor Science and Technology",
+          "url": "https://doi.org/10.1088/1361-6641/aeba0c",
+          "confidence": "title_keyword_match",
+          "matched_terms": [
+            "breakdown voltage"
+          ]
+        }
+      ],
       "products": [
         {
           "id": "sj-toshiba-095",

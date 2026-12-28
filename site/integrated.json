@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "2.1",
-  "generated_at": "2026-12-21T00:05:07.263770+00:00",
+  "generated_at": "2026-12-28T00:28:51.148857+00:00",
   "benchmark_reviewed_on": "2026-11-12",
   "categories": [
     {
@@ -102,20 +102,8 @@
         {
           "title": "Identifiability and held-out prediction of coupled threshold-voltage kinetics in p-GaN gate HEMTs under gate and drain stress",
           "date": "2026-12-16",
-          "source": "Journal of Physics D Applied Physics",
+          "source": "Journal of Physics D: Applied Physics",
           "url": "https://doi.org/10.1088/1361-6463/aecf8e",
-          "source_level": "research",
-          "summary": "공개 논문 메타데이터를 확인했습니다. 실험 결과와 데이터는 원문에서 검토해야 합니다.",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "metadata_only"
-        },
-        {
-          "title": "200V p-GaN HEMTs의 문턱전압 불안정성에 대한 바이어스 조건별 조사",
-          "date": "2026-12-01",
-          "source": "Semiconductor Science and Technology",
-          "url": "https://doi.org/10.1088/1361-6641/aec784",
           "source_level": "research",
           "summary": "공개 논문 메타데이터를 확인했습니다. 실험 결과와 데이터는 원문에서 검토해야 합니다.",
           "topic_ids": [],
@@ -136,12 +124,12 @@
           "evidence_status": "metadata_only"
         },
         {
-          "title": "Infineon launches fifth-generation 100 V GaN transistor for power conversion applications - New Electronics",
-          "date": "2026-12-17",
-          "source": "New Electronics",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbWdVYTB0Q3pyTWc1elBmYWNWMGgwVmhhd2s0M2E1THRaV0NaMWI5MXVMd1piTWpUYWxhVlFZSkxIbmtSYnhqUkhyeHgwemZTQ1F4VGs2NFNfYTRqNzUyUTZQc284S0t3RkdtQ0RHSXBhSmV4Mkc3Z0pPYTJ1ZzFLaEpOQ3U2WmFXZWZjY0tMeVZReEpqZk8xVlVlcGc0R2V1WENXeHdTZEhGRjJNcEQ2bE02b1RzUlNjYUVlMVJxUWNJd01vOTJYdVRTdWY2SjI5MmlJSDJ4LXBsSXVMVTZvdg?oc=5",
+          "title": "인피니언, 차세대 중전압 갈륨 나이트라이드 제품군 출시",
+          "date": "2026-12-23",
+          "source": "Gasgoo",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNF9yckplU2NXR1RDSnlMcWZINmZONl9Vbm5pdWt2UXJickU0UGk3Mm1KVVRldG1US2YtQ3VndFRjWDZHT1I0S1ZhcGFlOGs3Q3Y1Vl93Q1dYTTJweTdjN2RPdnBwQ29tYThTYUhWRFh2eTlRREI3TEJBa0E1QW5CRGViejdOMUg4MkxoZ0hmM3ZOY19adlJld2RjN1J1Y2ZPU182M2Z5VVhBSVBBeVJLdVFaaWFnRzRPNnprTmRpMURRYWgtcVo3X3hiS0QtWFhKbVVManpjOWdGVnppS0Nr?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Infineon launches fifth-generation 100 V GaN transistor for power conversion applications - New Electronics",
+          "summary": "제목 기준: 인피니언, 차세대 중전압 갈륨 나이트라이드 제품군 출시",
           "topic_ids": [],
           "companies": [
             "infineon"
@@ -150,12 +138,12 @@
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Infineon introduces next-generation medium-voltage GaN portfolio with CoolGaN™ Transistor 100 V G5 for high efficiency power conversion - EEJournal",
-          "date": "2026-12-17",
-          "source": "EEJournal",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeVNQUmZSVDBNNUx3MXVjeUNQMU9yVXJRT19rWmRqT1dyU3FqXzlkU2J4LXRNOWZYZFpVNXhGNktkQ1g3emJxT2NXQWpVcFk4OFhVckRwQUxjVE1Eb24yOVVxdVRVX2VlQ21VOXNoNTZ4Wi11RFNRRElOb1pBSEV1Z0xsV2FKUkRUZ3dHWUJKbFRqd0xsLVNBMzJMWTFJWUZySlVwRUNjZEN3Zk1JVmVIbGNVVERaeTBQTU9PVzVtcnFPQTBQM2Y3T2twNHJJODl5ajc1M0ZTODdsbktBWGVoa2pDX3JoMTMtcGhSUHQxNDFYOTZuckxINGJKZTlXb09qWDY4YzhR?oc=5",
+          "title": "Infineon Launches Fifth-Generation 100V GaN Transistors - THE ELEC, Korea Electronics Industry Media",
+          "date": "2026-12-22",
+          "source": "THE ELEC, Korea Electronics Industry Media",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vSURWTTBwSjBpSGM2S0swVkZKSFFyRjhGU3dpRnV2bmxnYlh0TXd3OS1iUUxOYjF3RDRwNUQtazROaUJJejZYS3lwOXB4a1pfXzhBSVNtbmVNSTBmQi1WWV94UEVnREk?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Infineon introduces next-generation medium-voltage GaN portfolio with CoolGaN™ Transistor 100 V G5 for high efficiency power conversion - EEJournal",
+          "summary": "제목 기준: Infineon Launches Fifth-Generation 100V GaN Transistors - THE ELEC, Korea Electronics Industry Media",
           "topic_ids": [],
           "companies": [
             "infineon"
@@ -164,85 +152,90 @@
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Infineon launches next-gen medium-voltage GaN portfolio - Semiconductor Today",
-          "date": "2026-12-17",
-          "source": "Semiconductor Today",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekxyNUY5TkV0WEZwRVRTb19iaVhRdFZEZzZuS3ZEOWE5TFkzd0hjLTFVaERZZ2xhQ21VdDFTSWFoMERJVUZ3ekZLcmVqNmZzSVI4Um1IOXlvR1gwNkNWUC1CR0Y3eG5ubTFJc21HbFdkV2t2bnM1NVBhNXh0WTVsNEV5bw?oc=5",
+          "title": "EPC, 모터 드라이브 및 DC-DC 컨버터용 100V EPC2375 GaN FET 양산 시작",
+          "date": "2026-12-26",
+          "source": "Charged EVs",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHZ3ZFJPTmZKaXpRUGNOakFDYzBoU3RkcjRiXzBQMmpBdnVqTmtLTkZVVkVOQVR0WW9RODdtdzh2MEF6dkpxTU9LSlRwSG55OUxYR194VVdvRS1rQXJvMnFoR0RWTVliTlk2aWZHVFFnRjVSYUpsSWw5ZkdqaXFydldJdUdqdi1td3N1eEF0UWpCR0VtdUI3bHp4UXloaEI4Nm41NzRVV1F0TGtER29Rc0ZyT3FDS3J4MzdDNlFqMA?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Infineon launches next-gen medium-voltage GaN portfolio - Semiconductor Today",
-          "topic_ids": [],
-          "companies": [
-            "infineon"
-          ],
-          "change_candidate": true,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "군사 레이더를 구동하는 칩 소재, 질화 갈륨 설명 - NextGen Defense",
-          "date": "2026-12-20",
-          "source": "NextGen Defense",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUhidHY4cHdDa1RhT3JqUXJoYWZ5WXVIZzRXTzBIZGIwQVkyeFhpTFVaRG1lU1lQS0xXWnpHb0NKaktrU3kxblZpUDhtWlI3Rmc3RUZNYzY3WE1wWGNIcGJBMFQwa0J3QkJUN3ljWHJYc2Z0emhuNVFER3ZQVXRUdkpUUHZmVTZHZHBEZlVJR3dZMXlLZkl5dXF3MWg?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: 군사 레이더를 구동하는 칩 소재, 질화 갈륨 설명 - NextGen Defense",
+          "summary": "제목 기준: EPC, 모터 드라이브 및 DC-DC 컨버터용 100V EPC2375 GaN FET 양산 시작",
           "topic_ids": [],
           "companies": [],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "인피니언, 뮌헨 법원 GaN 수입 금지 결정에 기술 반등 기대",
-          "date": "2026-12-20",
-          "source": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNREpEaXI4Z3U2UTZyMWJvekJhZTBHbTVZODVTaDhHbEdXR1hRNDRZMFVqbE9yMTlnLUx5WUxkdmp0OGVaY3paSzNmbE5qUTFETmt3MjEteTRDbEhoM0c4RW1YR2UyLVZ6X0xwSFBuTzZrSHJyT2Ezb3lyS1FZWnAtUTNneDVjal92LUFzYl9tU21HdEJ3LUhOazlFWXJ0Z0d6WlZSZkJUWW5Ub1NQelJIYWJGYlBhbGJBYTdHejVHejRScm1TTC1CYUJ2WnZVZEpELW50a0tzajZBbjR5VV9yRm5FZkFERU5UeFg4cw?oc=5",
+          "title": "EPC, AI 데이터 센터 및 산업용 모터 구동 전력 시스템용 EPC2375 100V GaN FET 양산 발표",
+          "date": "2026-12-21",
+          "source": "Milwaukee Journal Sentinel",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM1NKR1hRYlZpYU5HdFQ4c0NlX0x6UmwwTDN6aGNxU0dvY0pvN0ZYd2psMENOeXJpR3p5OFhpZ2t0YlpIb2owbkVOSlhUQW1TbzAyaE5MZVhvUEFhRnJobmYwdWZpZ0x6WGI0QjVXSmMzX2dsOVpTSmx6NHV3RG1sX3psZDNFY3J2c1M4amoteHRCaEM2RGFMSXFrTTVhTFhET2tJN2FXdTR5cW9qVFZoVnpzc0hQek1yS2ttaVk1Tng3NnVLbW1WQXpndEEwajNLVWIwT2NzSDdvU1JMa0lQMVBwUmQtR1BVWkdNYUJ2dkNza2p0VlZiR203RQ?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: 인피니언, 뮌헨 법원 GaN 수입 금지 결정에 기술 반등 기대",
+          "summary": "제목 기준: EPC, AI 데이터 센터 및 산업용 모터 구동 전력 시스템용 EPC2375 100V GaN FET 양산 발표",
           "topic_ids": [],
-          "companies": [
-            "infineon",
-            "innoscience"
-          ],
-          "change_candidate": false,
+          "companies": [],
+          "change_candidate": true,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "인피니언 GaN 특허 유효 확인: 특허 침해로 인해 이노사이언스 GaN 제품 판매 금지",
-          "date": "2026-12-19",
+          "title": "EPC, 전력 변환용 GaN FET 대량 생산 예정",
+          "date": "2026-12-24",
           "source": "Bisinfotech",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHpkcndRTUtEQkd1ZXduc0dnYTgzRlBmSXQ4Y2ozTDRWZ2JOZnJfc0w1a3draVdzWWNPaUdydkgxWG1jaHhCSHFfbmxmVUJueFFqOTdpWkpLWEd5Wk5QRHBTR2V4SGQyZEJDQTl1bVdHbV83OE5EWk83UXkxNjZJaEpqX3JWUnMwdHdZS29DZW55bWlxLTZ3eThWSTJ5MHVaNlktY3pLcHFyMzBHNGxQb0piS1BqdnNpNnVldU1SS0ZCX2xyTElkTXh0TQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeDBUOGNwMEpDZlBDRy1fdXlJQU1mZFExX0YzcXp5RTRTOHlOZjhtaGdkM2FGRGJEaVJTME8zakZZdUwwWlZ5NFFvVloxWWsxMlNQMmhvckVlWFZqVmRGRFFYRkRVVEx0SDdfREFyTEY5Uml3UjdpOFFoZ0pVRXNHYk1mZ3VOaHl5MVl3?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: 인피니언 GaN 특허 유효 확인: 특허 침해로 인해 이노사이언스 GaN 제품 판매 금지",
-          "topic_ids": [],
-          "companies": [
-            "infineon",
-            "innoscience"
-          ],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "IVWorks의 선택적 재성장 기술로 Ka-대역에서 NF 0.2dB 미만 GaN RF 트랜지스터 구현",
-          "date": "2026-12-18",
-          "source": "Semiconductor Today",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY2RieHAwUnRPb3RDUFZHUGFIU0VjV0ZOcE9aMmMxXzZRUTlhYXhVXzhHeWF1Z3VFMjAwLUVUSC1pWFZTLXdiQ0xXMmZYdTJscEV1aF9FSWs5X1BudUxMdXZaYWd4UGZTSlhzbXhzYWJ2SlRlWnRGWi1qY1Izdk90UHpR?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: IVWorks의 선택적 재성장 기술로 Ka-대역에서 NF 0.2dB 미만 GaN RF 트랜지스터 구현",
+          "summary": "제목 기준: EPC, 전력 변환용 GaN FET 대량 생산 예정",
           "topic_ids": [],
           "companies": [],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "인피니언: 뮌헨 지방 법원, 이노사이언스 GaN 제품 판매 금지 유지",
-          "date": "2026-12-18",
-          "source": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQaUF1cnVxa2N1bXV4Vk9GOHQ0TTVJM1BkbTdfZTl3Z1dSODJJR2RybEFveG9SbGVod1h5UklHX0FxdloxdnpDTWxzb0V6TEJYQTVSaDJBNXo4ZllwR3k5VDFCa0NEdXMzVjEyYVg4YmRBV0x2NVJtVVljdjVtSGV5ZnRrTkZSc3BSbl9nSWpLbHY3dzV2d2kwSjljdlJIUG5MUXJZcUZ0NHBIZ1RidnZKSnB0dkJzMUR1emM2VzN2YlppWU02bFZ3SVpaWmxjcTc3ZGlmV194bTh4Ym4xUnBJSEhPSnhqcnNzYnA3VkZVWEZOQ0xUUWFTRm9pSW9QUE9iUTB6T21wVnhaNmJhcDN0QTlsTkxKOEtvbkNiWU40SE5NR1RMVzFhVjZJd1ppTlVCX05wSXJvRGhKRldvYUJIOVQ2LWUxcjA?oc=5",
+          "title": "Innoscience INN650D080BS 650V 60mΩ GaN - TechInsights",
+          "date": "2026-12-23",
+          "source": "TechInsights",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kazBWSF8xZ1NWSkFIMmZXNkFzTmNDVUJlVmc4bkNTMWdPcDIycVczU2ZUYWFJajhYeWwtNGI3SUw4V19QX19raXlHcmdkX2h1VFJFTGpZQkl4YWE1c1ZNRFhQN1Iwd3R1bFcwQkF0Nm1tc0hFeDFSMExaOXlFSHc?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: 인피니언: 뮌헨 지방 법원, 이노사이언스 GaN 제품 판매 금지 유지",
+          "summary": "제목 기준: Innoscience INN650D080BS 650V 60mΩ GaN - TechInsights",
           "topic_ids": [],
           "companies": [
-            "infineon",
             "innoscience"
           ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Cyient-Navitas roll out first commercial 650V-class GaN in India: Adam Anders - DQ",
+          "date": "2026-12-22",
+          "source": "DQ",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3VWYWVlMTN3bXk4MmxxNkZ5RUhVV0JXTWRZdWdSaHh3UWxKNzR4U1l6OWQwQkFTYmJDdUVMUk5CZW1iWnRTZ25NdUNJZVl3Vi0xb3IxN05aZjdxcEdJQTc2dHRIUnNxcXcwaXFmT0d0YUhydjFtREg2WFp1NjZxS1hBTE1UWVZBVERnUmlveldIQV95LVJLRTlTMThWZDJVMXVFLTFHOUJOZlhSbUtEOUJzMHFqTDRPQVBRNGdqb1hSQdIBwgFBVV95cUxNd3VWYWVlMTN3bXk4MmxxNkZ5RUhVV0JXTWRZdWdSaHh3UWxKNzR4U1l6OWQwQkFTYmJDdUVMUk5CZW1iWnRTZ25NdUNJZVl3Vi0xb3IxN05aZjdxcEdJQTc2dHRIUnNxcXcwaXFmT0d0YUhydjFtREg2WFp1NjZxS1hBTE1UWVZBVERnUmlveldIQV95LVJLRTlTMThWZDJVMXVFLTFHOUJOZlhSbUtEOUJzMHFqTDRPQVBRNGdqb1hSQQ?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Cyient-Navitas roll out first commercial 650V-class GaN in India: Adam Anders - DQ",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Innoscience and Uniontec Intelligent target $138bn humanoid robotics market with GaN technology - Semiconductor Today",
+          "date": "2026-12-22",
+          "source": "Semiconductor Today",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWpqTUs4UVlWWUIyNnJTeHF4bmNuNGlOeFBnNDZScHNRejh4Z0gyVUN1MTQwcXZ3bGNuOTZSUXRHLW5KQ0ZwNWRTZFRQcnBpaWlIaDN5ckY2NWFOa0xOcmxnb2dlRzJ5UjE0UEJVTFZxSF95X1p0THFUTW9YdUExZUFpRjhrZG8?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Innoscience and Uniontec Intelligent target $138bn humanoid robotics market with GaN technology - Semiconductor Today",
+          "topic_ids": [],
+          "companies": [
+            "innoscience"
+          ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Yonsei University develops tunable optical memory semiconductor using gallium nitride - DongA Science",
+          "date": "2026-12-21",
+          "source": "DongA Science",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EbEZGSFByVGFfTEJ4bW1YSlgzV21yanlDeVJyNGJZeThOVjdpNWdlN0xET1NTUjBxT0U5NU1yeFZ2bXJLUWlMOU12aGZNd2IxbVN3SQ?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Yonsei University develops tunable optical memory semiconductor using gallium nitride - DongA Science",
+          "topic_ids": [],
+          "companies": [],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         }
@@ -250,8 +243,8 @@
       "article_count_sample": 12,
       "source_counts_sample": {
         "official": 0,
-        "research": 4,
-        "news": 8
+        "research": 3,
+        "news": 9
       },
       "products": [
         {
@@ -766,13 +759,13 @@
         {
           "id": "infineon",
           "name": "Infineon",
-          "mention_count_sample": 6,
+          "mention_count_sample": 2,
           "official_count_sample": 0
         },
         {
           "id": "innoscience",
           "name": "Innoscience",
-          "mention_count_sample": 3,
+          "mention_count_sample": 2,
           "official_count_sample": 0
         }
       ],
@@ -822,6 +815,14 @@
           "complete_week": true,
           "week_to_date": "2026-12-20",
           "category_sample_count": 14,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W52",
+          "complete_week": true,
+          "week_to_date": "2026-12-27",
+          "category_sample_count": 11,
           "topic_title_matches": 0,
           "topic_official_matches": 0
         }
@@ -974,7 +975,7 @@
           "evidence_status": "metadata_only"
         },
         {
-          "title": "Radio-frequency reflectometry in silicon carbide large-area transistors",
+          "title": "Radio-frequency reflectometry in a silicon carbide large-area transistor",
           "date": "2026-11-30",
           "source": "Quantum Science and Technology",
           "url": "https://doi.org/10.1088/2058-9565/aec479",
@@ -986,52 +987,24 @@
           "evidence_status": "metadata_only"
         },
         {
-          "title": "마이크론과 울프스피드, AI 데이터 센터 패키징용 300mm SiC 협력에 6억 달러 투자 발표",
-          "date": "2026-12-19",
-          "source": "EEHerald",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0dQaEo4TFJvc0tEQmFMTTBOR1FCbE5acUlNTlJoODIyWFZDRlR5dkZCbHlOajV3Wm8zSldIWDJtWHd4ZnZEVzg5M1pJM2Y2UkNmQ1Q3d09Ld2hKZkhlM3BHWDMyWnlpMXIzVVRYN1gxRXhJa0RZc2dsbjZVRVRXdXB2dzVNMkJRYXYydFY4TG5id0gtdjk4RDM0SjVhRnc?oc=5",
+          "title": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices - EE Times Asia",
+          "date": "2026-12-24",
+          "source": "EE Times Asia",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRV93Q29PbE91QUJxaFRTdklZMG53dlFuZDhMaDJBbkQ5X3lBa2NONVFlRU9mQmw1cXZTMVBQOXhiR3kwTzBjaHd5bGEtOHpLZ0k3VG5VQ1kwUFd3QnBnVEZKTzVVcXc5QUQ5UkJhaGJrNV9ob0JYczRXVDd0X3N2V3lKWUJfSU83NkdjY1h3VF9rT3FsZWlmMEg2ckp0NXlEVTk3N05YN2FfMDNFd0ZMRFhTU2RQdXdtTGRsUHpMWXI?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: 마이크론과 울프스피드, AI 데이터 센터 패키징용 300mm SiC 협력에 6억 달러 투자 발표",
+          "summary": "제목 기준: FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices - EE Times Asia",
           "topic_ids": [],
-          "companies": [
-            "wolfspeed"
-          ],
+          "companies": [],
           "change_candidate": true,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Navitas Semiconductor Announces $100 Million SiC Capacity Agreement - The Globe and Mail",
-          "date": "2026-12-17",
-          "source": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONU5Xb3NZcm1QaWRoc1VSTnJjdUU0aWM5MTNkamRLemQ2QV84T1BpRV8tOTRjMWVoZjBtN2tTQkNGWXBkSUowVll2T0NfTG1nbU1mR19HUHVzZS0tWXFxbXp0LS1YS3FiLS1VdjNid0JkRF9oU3h5a2pVYTFsbFlRNTg2VzZkbU81U1psSHl5U1pmVE1tMjJ4UUtkVzE0Z0NGdkFtZHBFS0RwalJWbXZjeEtUa1VFLWl0NEdPY19yZXc3VUF3M0JGTUF6am1HTUx3SXA0SGpWcDduVFFnTXAtTnJ1cUstQQ?oc=5",
+          "title": "Key facts: Micron buys 9.6% Wolfspeed stake; pact covers silicon carbide for AI packaging - TradingView",
+          "date": "2026-12-25",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcDM0Q0hsZlBEOWpZRDVJd183ZXpsRVpWZTA3bHkzQ2tzOHdfTld2cmxhRVVfMTg0OE9PT2xBanotRllYTjBJeG1MVjl6QVAwNWlwUkxmOURYcXlnMXhiSGYtR3plWWlPRmU2VjRMb0YyTkdtZUZ4QWxuWUtUNExWWW9HcUZDMkRUX3Zad2hhVE9zRUJJN0hKVXFNNlpzT3NHTlExVUN0MzQ2RzRid2tRSjhDSm9zbnNiWWpOTFhQdk1JeGF6QUs0NjZKdEU4cGVYdzVnTll4cXlaX3BYRG9aQ3RB?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Navitas Semiconductor Announces $100 Million SiC Capacity Agreement - The Globe and Mail",
-          "topic_ids": [],
-          "companies": [
-            "navitas"
-          ],
-          "change_candidate": true,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "India to get new high-quality silicon carbide wafer manufacturing facility for semiconductors - Cityairnews",
-          "date": "2026-12-19",
-          "source": "Cityairnews",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOTI4Znl2Y0hzWDMwaWVwNHRHSlk5VDI0azFRb2ZwVk1jaGVoTFNWZ0lneUI0a2ZCTVRrTU1jRnhhTlFYNTl4TVJEVVhoc2xEM2FWVHFJdXQ4X3JxWDBaM3I5MGQzdWRwSUpGVGJ2dlVZR0RhaklTR19GcVYzd0NTcHlKNmdhNUdjTWk4cjg3dG5FZVdZTHdjMVBGUUNUVWRiMi1zY3Vid3JERjExQVo0dUZqbkd0bDUwTjQ5MnlPbzRiRnljcGZFRw?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: India to get new high-quality silicon carbide wafer manufacturing facility for semiconductors - Cityairnews",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "Micron and Wolfspeed strike $600m SiC deal for AI packaging ... - eeNews Europe",
-          "date": "2026-12-18",
-          "source": "eeNews Europe",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWFRTElWUUVMbUJTdXp4b0V6RkJUR29GY0RyU0ZYVzdMOHU0cVJUV2QwTS1tMmVJNUExclRmU3VSRm0tRnNsd3Q5X1dpX2VPVDRONDBHSXZ3Wlc2b1pYOEh0eUtvc3hlTlJKNk85SlZWM21tQVJPZjRQQ3gtOU9MNTVkVFZTUVlHM2U4M28tWk1rY1k1ZXc?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: Micron and Wolfspeed strike $600m SiC deal for AI packaging ... - eeNews Europe",
+          "summary": "제목 기준: Key facts: Micron buys 9.6% Wolfspeed stake; pact covers silicon carbide for AI packaging - TradingView",
           "topic_ids": [],
           "companies": [
             "wolfspeed"
@@ -1040,36 +1013,12 @@
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Free Energy: SiC and LMR Batteries Enable Trains to Run Indefinitely Without Fueling or Charging - Electronic Design",
-          "date": "2026-12-17",
-          "source": "Electronic Design",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPY3M5SzZoMmF0UExKVk5YdFpTUDVoSnM5QlE2Umt6TUxTY2wyZDRLWktsWnpRbVJGcUVodjFWbkdBSXBMaERzQm5TcjRtUkhqeWRpREpUQTFFS241X1JUYUJhbktRQTRBTUF3U3pBQkNDVlo0N1J6elhydmZ5MWd3NFE4SUN5TUgyTmxkVE1qejBITGRibnhMaWFtNjZqN0NxTmhuTFItSFpyLXBQN2FsQTBKQjl3VDVDSWdXSC1vMjdRVllHMm82V0FzUzBhSUh6NF9jYThxb1lCSUZGZjVQN0dtSDc0eXNMMlJ0RkhEQzZxbmdSdkl2UzNuZklLUXRDcGpDVnJWcGtMNlJrcm84?oc=5",
+          "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide - TIKR.com",
+          "date": "2026-12-25",
+          "source": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQnpsc1RKVnE5NmdPamxWMVNsWG1EUmF4a1dLMUlCZy1KZUJRdHc0YlBPMFI5MFVBWmVneGNib0kwQVIyU3FrOGR6RFczT3VNNHN5WWhKOVU5ZDY5UFF6bDJkOGYwT3huVTJZUzdxcXBsNFV0aUV6NE9keU9kSVdiRUVsbFF4RERUNkEtcVdzazU0NVNxdy0zdXJQTTdlSVNMa21kX1NCY3J5U3VGSlNYR0IyZGl2N3hJUDVuOUpiY2pocUVGMnZHWDI3NjM2WVN3d09vREFSNFY?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Free Energy: SiC and LMR Batteries Enable Trains to Run Indefinitely Without Fueling or Charging - Electronic Design",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "NoMIS Power Selected for PowerAmerica Award to Bring 6.5 kV SiC MOSFETs and JBSFETs to U.S. Manufacturing - PR Newswire",
-          "date": "2026-12-16",
-          "source": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNDd5bW10eldMQ2IyUW5hWjYzOGlHVzhDaGk0X1lmSDVKZ2dMY2dQaEtnTzZhX01iWE50N3kxZk5faFRKTFljYlJ2V3UtTnhfbDV6eXJkRWxucFpPaUdEQ3RMTVJtOG5MY0FKSDJhWjhYcWk0YUExbDZSRTJDTmdLcWdlZllEOVhiS29MMi1VUkJ0YUY3cFd5RllmcmZVdjZNSWY1MFNvb1J6dVFHZGJCVlVIa2FRUGxqMVBvZTFWN281Mk9zSmNMRkh5WkVyLWlPdlNGYjhWSEVad2tkcWdzY2pJNmVKNW0wQ0pEZ185UW4?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: NoMIS Power Selected for PowerAmerica Award to Bring 6.5 kV SiC MOSFETs and JBSFETs to U.S. Manufacturing - PR Newswire",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "Wolfspeed (WOLF) Rallies on BorgWarner SiC Deal; Valuation Hinges on Sales Multiple - GuruFocus",
-          "date": "2026-12-16",
-          "source": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUWlBS1ctSjU0dkhFSXYyNlczTXpuTG1fcGU3dUNManNLbXExNlA5c1pYR0U2Q0VELTZHWi10SjlWUXFXTzNpYXRsRmI2M3E4T1dUb1RSRHNEQmNiQ1VfYTVzVFo4Q0tnMDZwaHFuVWtLOWJEUlFIR0pObVlsczhQakJiTHBDb3U0Tng2WW1vcU1iVGZEQXAtYURPNmVBcEFtYjJGTjdVX3k3blpUMlVSMHpBb091ZHVxWWtJ?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: Wolfspeed (WOLF) Rallies on BorgWarner SiC Deal; Valuation Hinges on Sales Multiple - GuruFocus",
+          "summary": "제목 기준: Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide - TIKR.com",
           "topic_ids": [],
           "companies": [
             "wolfspeed"
@@ -1078,12 +1027,64 @@
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "Navitas to co-invest $100 million in X-FAB US SiC manufacturing - electronics.economictimes.indiatimes.com",
-          "date": "2026-12-15",
-          "source": "electronics.economictimes.indiatimes.com",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTzRldWtuTmtOT2VfaFpHeEdBXzlIX3VVSWZsN25KNEQ4VHNkSk1PSjhlM25pdTg4eEkwMnpRemgycXFSUldlMGh0a2RqTnY0OVJYejFUaEVSX3lPcUhnMGRnUHJfSFBYcHg4ZTVjaTNXTlVqdUlPcUg1TkNLMkdqYU5JM1NQWmsyZUx2ZFN2TjBtdnVSM1VYOHFfZXJxa0psazgxOElVLVJ2WkpyOURUak04LUpDbDFtUHYxZWxiSW56dkcxanB2TVctRDNiajEtdmVvT0xIT0o4MmNUS0HSAd4BQVVfeXFMUE80ZXVrbk5rTk9lX2haR3hHQV85SF91VUlmbDduSjREOFRzZEpNT0o4ZTNuaXU4OHhJMDJ6UXpoMnFxUlJXZTBodGtkak52NDlSWHoxVGhFUl95T3FIZzBkZ1ByX0hQWHB4OGU1Y2kzV05VanVJT3FINU5DSzJHamFOSTNTUFprMmVMdmRTdk4wbXZ1UjNVWDhxX2VycWtKbGs4MThJVS1SdlpKcjlEVGpNOC1KQ2wxbVB2MWVsYkluenZHMWpwdk1XLUQzYmoxLXZlb09MSE9KODJjVEtB?oc=5",
+          "title": "India to Enter the Silicon Carbide Era with RIR Power Electronics - TechInsights",
+          "date": "2026-12-23",
+          "source": "TechInsights",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHhQNEl4YUtHaDRkQ3l3WmZUVHdhOTNzYnctVTdJdUdqRXMxRTRWRHdOVnJjWHk4czMwb19EYTJyRHJxOThwbzZmWUlYUkl2NEtDWDFuYUdqbHpVdGNvRzNST2dxaTVDLWRmdUZ1UWp5NkhsTl9FUTJvajRjZW1uclhJQkFSWkxYcTNPLU9URG0?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Navitas to co-invest $100 million in X-FAB US SiC manufacturing - electronics.economictimes.indiatimes.com",
+          "summary": "제목 기준: India to Enter the Silicon Carbide Era with RIR Power Electronics - TechInsights",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Infineon secures 200mm SiC supply - Electronics Weekly",
+          "date": "2026-12-23",
+          "source": "Electronics Weekly",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQamlVX3YyWE1PbXNSbWFYcEVwZHJlV0ROQVVWS1lDeVZEWEFFeGd6eGJOZGpGbE5pZXQ2X3VzVkpiRHRfXzc3TXcwMktaTUxwRm1sY0tVbHVQMVY1V0hKLUEtS0RyNjdVNmdidUNGaU1rT2JEWFo3Wk9GNlU0cmJxU3ZQTVBKWTFaMTZmN2ZEQWJ6UDNx?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Infineon secures 200mm SiC supply - Electronics Weekly",
+          "topic_ids": [],
+          "companies": [
+            "infineon"
+          ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "로옴 IR 미팅: SiC 손실 종료, 2028 회계연도 영업이익 880억 엔 전망",
+          "date": "2026-12-23",
+          "source": "Smartkarma",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFduQ1VDNmFkc3JpLWxiM0pYMzB3c3lNOXAydXlaWVFuWWgwcjFsUDF3aWxfZ0lwWTJsM01hTjRDODhVR3RjTjVTMzVhczBSbU8zLTZPUUxxSFJ2UUREenU1NVpQWkhxb2J3LTZrS2Vud3BzbjN6ODBZRG1lWXpHdloxV3ZpZ05GdEtDUUwyWnBSa1k2ZmxDbEZ0NHlTazNIS0lNQ0dXSEdqcUxwVExyaHdVb09tSWU1VEF1M2F3?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: 로옴 IR 미팅: SiC 손실 종료, 2028 회계연도 영업이익 880억 엔 전망",
+          "topic_ids": [],
+          "companies": [
+            "rohm"
+          ],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Silicon Carbide: The Chip Material Powering Military Electronics Explained - NextGen Defense",
+          "date": "2026-12-22",
+          "source": "NextGen Defense",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JYnVOMlFUT25iNURLQjNzZnBlTkxzUzMtUlNUTHR3V0d2T213MmkzQ1ozSy05Z0RqSXI0c3J4WEVyVXZnSVEzd2h6Tl9vQVdDdEh5dU1DX3BJODdCN2c?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Silicon Carbide: The Chip Material Powering Military Electronics Explained - NextGen Defense",
+          "topic_ids": [],
+          "companies": [],
+          "change_candidate": false,
+          "evidence_status": "title_not_verified"
+        },
+        {
+          "title": "Taiwan's Formosa Chemicals & Fibre advances silicon carbide wafers; 6-inch and 8-inch products to be submitted for customer validation next year, 12-inch thermal wafers target advanced packaging - BigGo Finance",
+          "date": "2026-12-22",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93VkRJbDF2OUx3VGpaNE9XQVNIT1poTzFTMk1PUWpMNURwc2hNVm9oVmN4SWg0ak9XNHhHMEI5cWFjZGw0ckpWVmc4NGtTU3RGMkxfQzJfRmJqOElkZmJ3aVFRaFdyaXN3eTBGRGtmMGc0bmVzdFE?oc=5",
+          "source_level": "news",
+          "summary": "제목 기준: Taiwan's Formosa Chemicals & Fibre advances silicon carbide wafers; 6-inch and 8-inch products to be submitted for customer validation next year, 12-inch thermal wafers target advanced packaging - BigGo Finance",
           "topic_ids": [],
           "companies": [],
           "change_candidate": false,
@@ -1236,12 +1237,18 @@
         {
           "id": "wolfspeed",
           "name": "Wolfspeed",
-          "mention_count_sample": 3,
+          "mention_count_sample": 2,
           "official_count_sample": 0
         },
         {
-          "id": "navitas",
-          "name": "Navitas",
+          "id": "infineon",
+          "name": "Infineon",
+          "mention_count_sample": 1,
+          "official_count_sample": 0
+        },
+        {
+          "id": "rohm",
+          "name": "ROHM",
           "mention_count_sample": 1,
           "official_count_sample": 0
         }
@@ -1292,6 +1299,14 @@
           "complete_week": true,
           "week_to_date": "2026-12-20",
           "category_sample_count": 11,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W52",
+          "complete_week": true,
+          "week_to_date": "2026-12-27",
+          "category_sample_count": 10,
           "topic_title_matches": 0,
           "topic_official_matches": 0
         }
@@ -1435,59 +1450,39 @@
           "evidence_status": "metadata_only"
         },
         {
-          "title": "Power Integrations Launches First Compact, Plug-and-Play Gate Driver for High-Voltage IGBT Modules - Bisinfotech",
-          "date": "2026-12-10",
-          "source": "Bisinfotech",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZnVqSVJsTXlIQjIydnBfMHpHY1pOcGgxUnVmRGpLQTRJRElleFVVRXgwTUUwQ0Zremc0YWh2aURzOE04cERGZEZHT0Zvc3JfbWZlamxBczhzOS15dEtITEMwZWEzSDktRTVmdW1Eb0wzaFRScThydEsxMkg5NDhjZEtaTW1naVlaN3RaaVBHVFI5OWpIOGJBX0o5TG1HVUdxX3ltYzZ2OHZTSXMwd0hOLTNLN3RHNmszOG9ZMXhVTTdocjVy?oc=5",
+          "title": "후지전기, 약 15% 전력 손실 감소 IGBT 모듈 출시",
+          "date": "2026-12-23",
+          "source": "International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRd1JuTzlYdjdpdnpyaF9mN19ic0dad1JsVXNzdTN1YTQyS0tmb1NZamttZ015YWFfOGFTcGFwNHZMX0t4c3dRd1VhMjlyYTJkYlpyS0VCWEREYXZHd3NpclhzSXUyWm5CUmRnUzVRX3ZobVJjSWc?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: Power Integrations Launches First Compact, Plug-and-Play Gate Driver for High-Voltage IGBT Modules - Bisinfotech",
+          "summary": "제목 기준: 후지전기, 약 15% 전력 손실 감소 IGBT 모듈 출시",
           "topic_ids": [],
-          "companies": [],
+          "companies": [
+            "fuji"
+          ],
           "change_candidate": true,
           "evidence_status": "title_not_verified"
         },
         {
-          "title": "IGBT Module Supplier Ranking: A Ranked Comparison for Industrial Buyers - EIN News",
-          "date": "2026-12-04",
-          "source": "EIN News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjZDX1IxRUNFZDI2MGlaWnQ3c0lpQVdIOTZ5dVpNbGFTUHlFWFhFTkdSTi0tUjlxZXJuMjhpQWVHcllJMGYtSXN6cy16S3JPRjI5RHc0M19NWmdzb0FhTXBReHlaZjdadXB4WW02UDFsQnU1clk0ZjdJV3puSGNrUGRGSnBtV3p3cTVkdVB6a09YUDdYdFFoNjgySG5SMnlZQl9MaDJUcUJ4ZEpPcnRqZTFn?oc=5",
+          "title": "Infineon EDT3 Automotive IGBT from FS1150R08A8P3LMC 750 V HybridPACK Drive G2 Module - TechInsights",
+          "date": "2026-12-23",
+          "source": "TechInsights",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelhUcEl1dHVQVmdTeGE3cy1RaTFUUG5LS3RqS1F5MHM3UmtIT0Y5dTFmR0Z1YkViWTNuTEVzYk5LTjAxejBqbksyY1JmbXpFNTE5QzR3eGdSZHQtUVFYcGlLcGhOdVRjYTBLSUpNLW1fdnhKUXdWSXBIZHFmeDF3LXhvTXZjdVh1QnFpU0IyTEpXRnVpdkZaRlozM2xHMkRUTkxqbE9JTDdlQjM1em0ya1RwUQ?oc=5",
           "source_level": "news",
-          "summary": "제목 기준: IGBT Module Supplier Ranking: A Ranked Comparison for Industrial Buyers - EIN News",
+          "summary": "제목 기준: Infineon EDT3 Automotive IGBT from FS1150R08A8P3LMC 750 V HybridPACK Drive G2 Module - TechInsights",
           "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "IGBT Shortage Returns: Delivery Lead Times Extended to 52 Weeks - 36Kr",
-          "date": "2026-12-02",
-          "source": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWOHVXRkRadW5mc0piSlV1SmIyMkJSaXEydFdEY0FuMFlDM0dhbDQ4c2tJbk1KV3RLelJiUE5lekpueDE4Qm9UelhWT3U5eHQ0SHo0?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: IGBT Shortage Returns: Delivery Lead Times Extended to 52 Weeks - 36Kr",
-          "topic_ids": [],
-          "companies": [],
-          "change_candidate": false,
-          "evidence_status": "title_not_verified"
-        },
-        {
-          "title": "Insulated Gate Bipolar Transistor Market Size & Share, 2034 - Fortune Business Insights",
-          "date": "2026-11-30",
-          "source": "Fortune Business Insights",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMUotbUpQUE11aFZyQUJPLWJWc1lvSlRrdl9RN1czYWRXbUhtVlI0RURHRld1NkFIdHhvOUQ5LWVsZW1NYmRhMVZXMmM1Y3JyeGJTdjZ2aTAzSmVKZnZpY0ZmTmwwMWtjZHpBd3dsSE5xdmxmLTZjMVpDVkVaVTlHUW5wQmlUSHI1ZkE?oc=5",
-          "source_level": "news",
-          "summary": "제목 기준: Insulated Gate Bipolar Transistor Market Size & Share, 2034 - Fortune Business Insights",
-          "topic_ids": [],
-          "companies": [],
+          "companies": [
+            "infineon"
+          ],
           "change_candidate": false,
           "evidence_status": "title_not_verified"
         }
       ],
-      "article_count_sample": 5,
+      "article_count_sample": 3,
       "source_counts_sample": {
         "official": 0,
         "research": 1,
-        "news": 4
+        "news": 2
       },
       "products": [
         {
@@ -1625,7 +1620,20 @@
       "companies": [
         "ROHM"
       ],
-      "competitor_mentions": [],
+      "competitor_mentions": [
+        {
+          "id": "fuji",
+          "name": "Fuji Electric",
+          "mention_count_sample": 1,
+          "official_count_sample": 0
+        },
+        {
+          "id": "infineon",
+          "name": "Infineon",
+          "mention_count_sample": 1,
+          "official_count_sample": 0
+        }
+      ],
       "weekly_observations": [
         {
           "week": "2026-W46",
@@ -1674,6 +1682,14 @@
           "category_sample_count": 0,
           "topic_title_matches": 0,
           "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W52",
+          "complete_week": true,
+          "week_to_date": "2026-12-27",
+          "category_sample_count": 2,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
         }
       ],
       "datasheet_table_verified_count": 0,
@@ -1718,6 +1734,14 @@
               "confidence": "title_keyword_match"
             },
             {
+              "title": "향상된 파괴전압 및 역회복 성능을 갖는 저손실 슈퍼정션 SiC MOSFET",
+              "date": "2026-11-01",
+              "source": "Semiconductor Science and Technology",
+              "url": "https://doi.org/10.1088/1361-6641/aeba0c",
+              "kind": "paper_metadata",
+              "confidence": "title_keyword_match"
+            },
+            {
               "title": "슈퍼정션 소자의 출력 커패시턴스 히스테리시스의 물리적 기원과 완화 방안",
               "date": "2026-11-01",
               "source": "Semiconductor Science and Technology",
@@ -1732,14 +1756,6 @@
               "url": "https://doi.org/10.1016/j.pedc.2026.100153",
               "kind": "paper_metadata",
               "confidence": "title_keyword_match"
-            },
-            {
-              "title": "Improvement of Reverse Recovery Characteristic by Extra Etching in Source Electrode for Superjunction MOSFET",
-              "date": "2026-09-01",
-              "source": "IEEE Transactions on Electron Devices",
-              "url": "https://doi.org/10.1109/ted.2026.3718884",
-              "kind": "paper_metadata",
-              "confidence": "title_keyword_match"
             }
           ]
         },
@@ -1748,8 +1764,16 @@
           "name": "Qrr · Softness",
           "simple": "바디다이오드 역회복",
           "why": "Qrr 수치 외에 전류·dI/dt·Tj·복구 파형의 부드러움을 확인해야 합니다.",
-          "evidence_count_sample": 3,
+          "evidence_count_sample": 4,
           "evidence": [
+            {
+              "title": "향상된 파괴전압 및 역회복 성능을 갖는 저손실 슈퍼정션 SiC MOSFET",
+              "date": "2026-11-01",
+              "source": "Semiconductor Science and Technology",
+              "url": "https://doi.org/10.1088/1361-6641/aeba0c",
+              "kind": "paper_metadata",
+              "confidence": "title_keyword_match"
+            },
             {
               "title": "Improvement of Reverse Recovery Characteristic by Extra Etching in Source Electrode for Superjunction MOSFET",
               "date": "2026-09-01",
@@ -1781,8 +1805,17 @@
           "name": "Breakdown · Edge",
           "simple": "항복 전압과 종단 구조",
           "why": "Wafer Edge와 Pillar Charge Balance의 내압 경향은 구분해 검토합니다.",
-          "evidence_count_sample": 0,
-          "evidence": []
+          "evidence_count_sample": 1,
+          "evidence": [
+            {
+              "title": "향상된 파괴전압 및 역회복 성능을 갖는 저손실 슈퍼정션 SiC MOSFET",
+              "date": "2026-11-01",
+              "source": "Semiconductor Science and Technology",
+              "url": "https://doi.org/10.1088/1361-6641/aeba0c",
+              "kind": "paper_metadata",
+              "confidence": "title_keyword_match"
+            }
+          ]
         }
       ],
       "articles": [
@@ -1902,6 +1935,14 @@
           "category_sample_count": 0,
           "topic_title_matches": 0,
           "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W52",
+          "complete_week": true,
+          "week_to_date": "2026-12-27",
+          "category_sample_count": 0,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
         }
       ],
       "datasheet_table_verified_count": 0,
@@ -2012,6 +2053,14 @@
           "week": "2026-W51",
           "complete_week": true,
           "week_to_date": "2026-12-20",
+          "category_sample_count": 0,
+          "topic_title_matches": 0,
+          "topic_official_matches": 0
+        },
+        {
+          "week": "2026-W52",
+          "complete_week": true,
+          "week_to_date": "2026-12-27",
           "category_sample_count": 0,
           "topic_title_matches": 0,
           "topic_official_matches": 0
